@@ -1,63 +1,63 @@
 {
-  "date": "2026-11-27",
-  "generated_at": "2026-11-27T17:03:08+00:00",
+  "date": "2026-11-28",
+  "generated_at": "2026-11-28T15:52:52+00:00",
   "trends": [
-    "[tech] Show HN: bouncemarket – a live prediction market game for a bouncing ball",
-    "[tech] Credit card skimming scripts using WebRTC found on popular shopping sites",
-    "[tech] First images of the impact of DART asteroid deflection experiment",
-    "[tech] False Computer-Checked Proofs",
-    "[tech] Kimi for Science: More scientific ideas, made possible",
-    "[tech] The group chat where your AI talks behind your back",
-    "[tech] A Deterministic Subexponential-Time Algorithm for the Discrete Logarithm Problem [pdf]",
-    "[tech] AI made self-hosting fun again"
+    "[tech] Farewell",
+    "[tech] Audible removes download option for purchased audiobooks",
+    "[tech] Claude Code sabotage: preliminary benchmarking",
+    "[tech] Physics Breakthrough Simulator",
+    "[tech] GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+    "[tech] Show HN: Luciole Mono – terminal font designed for legibility",
+    "[tech] Unkernel: Real Linux kernel, compiled to WebAssembly",
+    "[tech] Diablo II"
   ],
   "ideas": [
     {
-      "name": "Asteroid Impact Tracker",
-      "problem": "Educators and space enthusiasts want an engaging way to visualize and understand the science behind asteroid deflection missions. Provides interactive simulations and data visualization based on real mission results.",
-      "monetization": "Freemium with premium educational content for schools (Subscription $10/month/school).",
-      "theme": "Science Education",
-      "trends_context": "[tech] Show HN: bouncemarket – a live prediction market game for a bouncing ball\n[tech] Credit card skimming scripts using WebRTC found on popular shopping sites\n[tech] First images of the impact of DART asteroid deflection experiment\n[tech] False Computer-Checked Proofs\n[tech] Kimi for Science: More scientific ideas, made possible\n[tech] The group chat where your AI talks behind your back\n[tech] A Deterministic Subexponential-Time Algorithm for the Discrete Logarithm Problem [pdf]\n[tech] AI made self-hosting fun again",
+      "name": "Audiobook Library Manager",
+      "problem": "Usuários de audiolivros enfrentam a perda de acesso a compras devido a remoções de plataformas. Este app permite gerenciar e fazer backup de audiolivros adquiridos.",
+      "monetization": "Freemium com limite de backup, assinatura premium para backups ilimitados e funcionalidades avançadas (ex: sincronização entre dispositivos).",
+      "theme": "Consumer Media",
+      "trends_context": "[tech] Farewell\n[tech] Audible removes download option for purchased audiobooks\n[tech] Claude Code sabotage: preliminary benchmarking\n[tech] Physics Breakthrough Simulator\n[tech] GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims\n[tech] Show HN: Luciole Mono – terminal font designed for legibility\n[tech] Unkernel: Real Linux kernel, compiled to WebAssembly\n[tech] Diablo II",
       "created_at": ""
     },
     {
-      "name": "WebRTC Skimming Detector",
-      "problem": "Online store owners are concerned about sophisticated credit card skimming attacks targeting their websites. This app scans for and alerts them to malicious WebRTC scripts and suspicious code patterns.",
-      "monetization": "SaaS B2B (Subscription $49/month for small businesses, $199/month for larger e-commerce platforms).",
-      "theme": "E-commerce Security",
-      "trends_context": "[tech] Show HN: bouncemarket – a live prediction market game for a bouncing ball\n[tech] Credit card skimming scripts using WebRTC found on popular shopping sites\n[tech] First images of the impact of DART asteroid deflection experiment\n[tech] False Computer-Checked Proofs\n[tech] Kimi for Science: More scientific ideas, made possible\n[tech] The group chat where your AI talks behind your back\n[tech] A Deterministic Subexponential-Time Algorithm for the Discrete Logarithm Problem [pdf]\n[tech] AI made self-hosting fun again",
+      "name": "Code Security Scanner",
+      "problem": "Desenvolvedores que utilizam modelos LLM de fontes não confiáveis correm risco de introduzir malware em seus projetos. Este app escaneia modelos baixados (GGUF, etc.) em busca de ameaças conhecidas.",
+      "monetization": "SaaS B2B com diferentes níveis de detecção e relatórios, ou uma versão para desenvolvedores independentes com limite de escaneamentos.",
+      "theme": "Developer Tools",
+      "trends_context": "[tech] Farewell\n[tech] Audible removes download option for purchased audiobooks\n[tech] Claude Code sabotage: preliminary benchmarking\n[tech] Physics Breakthrough Simulator\n[tech] GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims\n[tech] Show HN: Luciole Mono – terminal font designed for legibility\n[tech] Unkernel: Real Linux kernel, compiled to WebAssembly\n[tech] Diablo II",
       "created_at": ""
     },
     {
-      "name": "AI Behind the Scenes",
-      "problem": "Users of AI-powered group chats and assistants want transparency and understanding of how their AI agents communicate and learn from each other. This tool visualizes AI interactions and potential biases.",
-      "monetization": "Freemium with advanced analytics and custom AI interaction rules (Subscription $5/month).",
-      "theme": "AI Ethics",
-      "trends_context": "[tech] Show HN: bouncemarket – a live prediction market game for a bouncing ball\n[tech] Credit card skimming scripts using WebRTC found on popular shopping sites\n[tech] First images of the impact of DART asteroid deflection experiment\n[tech] False Computer-Checked Proofs\n[tech] Kimi for Science: More scientific ideas, made possible\n[tech] The group chat where your AI talks behind your back\n[tech] A Deterministic Subexponential-Time Algorithm for the Discrete Logarithm Problem [pdf]\n[tech] AI made self-hosting fun again",
-      "created_at": ""
-    },
-    {
-      "name": "Proof Checker Pro",
-      "problem": "Researchers and students working with formal proofs struggle with errors in computer-checked verification. This app provides advanced tools for identifying subtle logical flaws and inconsistencies in proofs.",
-      "monetization": "One-time purchase ($29.99) or Subscription for advanced features ($7.99/month).",
-      "theme": "Academic Tools",
-      "trends_context": "[tech] Show HN: bouncemarket – a live prediction market game for a bouncing ball\n[tech] Credit card skimming scripts using WebRTC found on popular shopping sites\n[tech] First images of the impact of DART asteroid deflection experiment\n[tech] False Computer-Checked Proofs\n[tech] Kimi for Science: More scientific ideas, made possible\n[tech] The group chat where your AI talks behind your back\n[tech] A Deterministic Subexponential-Time Algorithm for the Discrete Logarithm Problem [pdf]\n[tech] AI made self-hosting fun again",
-      "created_at": ""
-    },
-    {
-      "name": "Hobbyist Prediction Market",
-      "problem": "Individuals enjoy engaging in playful predictions about everyday events or niche interests without real financial risk. This app creates a fun, accessible prediction market for users to test their foresight.",
-      "monetization": "Freemium with cosmetic upgrades and participation in premium prediction challenges (IAP $1.99-$9.99).",
-      "theme": "Gamified Prediction",
-      "trends_context": "[tech] Show HN: bouncemarket – a live prediction market game for a bouncing ball\n[tech] Credit card skimming scripts using WebRTC found on popular shopping sites\n[tech] First images of the impact of DART asteroid deflection experiment\n[tech] False Computer-Checked Proofs\n[tech] Kimi for Science: More scientific ideas, made possible\n[tech] The group chat where your AI talks behind your back\n[tech] A Deterministic Subexponential-Time Algorithm for the Discrete Logarithm Problem [pdf]\n[tech] AI made self-hosting fun again",
-      "created_at": ""
-    },
-    {
-      "name": "Self-Hosting Companion",
-      "problem": "Developers and tech enthusiasts looking to self-host applications find the process complex and time-consuming. This app simplifies setup, monitoring, and maintenance of self-hosted services with user-friendly guides and automation.",
-      "monetization": "Subscription ($15/month for basic, $45/month for advanced features and community support).",
+      "name": "Terminal Font Tuner",
+      "problem": "Para desenvolvedores que trabalham extensivamente em terminais, encontrar a fonte perfeita para legibilidade e conforto pode ser um desafio. Este app oferece pré-visualização e ajustes finos em fontes de terminal.",
+      "monetization": "Compra única de 9.99USD para o app completo, com pacotes de fontes premium opcionais.",
       "theme": "Developer Productivity",
-      "trends_context": "[tech] Show HN: bouncemarket – a live prediction market game for a bouncing ball\n[tech] Credit card skimming scripts using WebRTC found on popular shopping sites\n[tech] First images of the impact of DART asteroid deflection experiment\n[tech] False Computer-Checked Proofs\n[tech] Kimi for Science: More scientific ideas, made possible\n[tech] The group chat where your AI talks behind your back\n[tech] A Deterministic Subexponential-Time Algorithm for the Discrete Logarithm Problem [pdf]\n[tech] AI made self-hosting fun again",
+      "trends_context": "[tech] Farewell\n[tech] Audible removes download option for purchased audiobooks\n[tech] Claude Code sabotage: preliminary benchmarking\n[tech] Physics Breakthrough Simulator\n[tech] GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims\n[tech] Show HN: Luciole Mono – terminal font designed for legibility\n[tech] Unkernel: Real Linux kernel, compiled to WebAssembly\n[tech] Diablo II",
+      "created_at": ""
+    },
+    {
+      "name": "Physical Game Archive",
+      "problem": "Colecionadores de jogos físicos (como Diablo II) precisam de uma maneira de catalogar e gerenciar suas coleções, incluindo informações sobre mídia, estado e valor.",
+      "monetization": "Freemium com limite de itens catalogados, assinatura para coleções maiores e funcionalidades de avaliação de mercado.",
+      "theme": "Nostalgia Consumer",
+      "trends_context": "[tech] Farewell\n[tech] Audible removes download option for purchased audiobooks\n[tech] Claude Code sabotage: preliminary benchmarking\n[tech] Physics Breakthrough Simulator\n[tech] GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims\n[tech] Show HN: Luciole Mono – terminal font designed for legibility\n[tech] Unkernel: Real Linux kernel, compiled to WebAssembly\n[tech] Diablo II",
+      "created_at": ""
+    },
+    {
+      "name": "Physics Sim Companion",
+      "problem": "Estudantes e entusiastas de física que utilizam simuladores complexos precisam de ferramentas para visualizar e analisar resultados de forma mais intuitiva, além de criar seus próprios cenários.",
+      "monetization": "Assinatura educacional para acesso a recursos avançados, tutoriais e comunidade de usuários.",
+      "theme": "Education Tech",
+      "trends_context": "[tech] Farewell\n[tech] Audible removes download option for purchased audiobooks\n[tech] Claude Code sabotage: preliminary benchmarking\n[tech] Physics Breakthrough Simulator\n[tech] GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims\n[tech] Show HN: Luciole Mono – terminal font designed for legibility\n[tech] Unkernel: Real Linux kernel, compiled to WebAssembly\n[tech] Diablo II",
+      "created_at": ""
+    },
+    {
+      "name": "WebAssembly Builder",
+      "problem": "Desenvolvedores que buscam portar aplicações ou componentes para WebAssembly (Wasm) enfrentam complexidades na compilação e integração. Este app simplifica o processo de compilação do kernel Linux para Wasm.",
+      "monetization": "SaaS B2B com foco em empresas que precisam de soluções Wasm customizadas e suporte técnico.",
+      "theme": "Developer Tools",
+      "trends_context": "[tech] Farewell\n[tech] Audible removes download option for purchased audiobooks\n[tech] Claude Code sabotage: preliminary benchmarking\n[tech] Physics Breakthrough Simulator\n[tech] GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims\n[tech] Show HN: Luciole Mono – terminal font designed for legibility\n[tech] Unkernel: Real Linux kernel, compiled to WebAssembly\n[tech] Diablo II",
       "created_at": ""
     }
   ]

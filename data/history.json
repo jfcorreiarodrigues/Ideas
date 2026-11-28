@@ -15348,5 +15348,69 @@
         "created_at": ""
       }
     ]
+  },
+  {
+    "date": "2026-11-28",
+    "generated_at": "2026-11-28T15:52:52+00:00",
+    "trends": [
+      "[tech] Farewell",
+      "[tech] Audible removes download option for purchased audiobooks",
+      "[tech] Claude Code sabotage: preliminary benchmarking",
+      "[tech] Physics Breakthrough Simulator",
+      "[tech] GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "[tech] Show HN: Luciole Mono – terminal font designed for legibility",
+      "[tech] Unkernel: Real Linux kernel, compiled to WebAssembly",
+      "[tech] Diablo II"
+    ],
+    "ideas": [
+      {
+        "name": "Audiobook Library Manager",
+        "problem": "Usuários de audiolivros enfrentam a perda de acesso a compras devido a remoções de plataformas. Este app permite gerenciar e fazer backup de audiolivros adquiridos.",
+        "monetization": "Freemium com limite de backup, assinatura premium para backups ilimitados e funcionalidades avançadas (ex: sincronização entre dispositivos).",
+        "theme": "Consumer Media",
+        "trends_context": "[tech] Farewell\n[tech] Audible removes download option for purchased audiobooks\n[tech] Claude Code sabotage: preliminary benchmarking\n[tech] Physics Breakthrough Simulator\n[tech] GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims\n[tech] Show HN: Luciole Mono – terminal font designed for legibility\n[tech] Unkernel: Real Linux kernel, compiled to WebAssembly\n[tech] Diablo II",
+        "created_at": ""
+      },
+      {
+        "name": "Code Security Scanner",
+        "problem": "Desenvolvedores que utilizam modelos LLM de fontes não confiáveis correm risco de introduzir malware em seus projetos. Este app escaneia modelos baixados (GGUF, etc.) em busca de ameaças conhecidas.",
+        "monetization": "SaaS B2B com diferentes níveis de detecção e relatórios, ou uma versão para desenvolvedores independentes com limite de escaneamentos.",
+        "theme": "Developer Tools",
+        "trends_context": "[tech] Farewell\n[tech] Audible removes download option for purchased audiobooks\n[tech] Claude Code sabotage: preliminary benchmarking\n[tech] Physics Breakthrough Simulator\n[tech] GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims\n[tech] Show HN: Luciole Mono – terminal font designed for legibility\n[tech] Unkernel: Real Linux kernel, compiled to WebAssembly\n[tech] Diablo II",
+        "created_at": ""
+      },
+      {
+        "name": "Terminal Font Tuner",
+        "problem": "Para desenvolvedores que trabalham extensivamente em terminais, encontrar a fonte perfeita para legibilidade e conforto pode ser um desafio. Este app oferece pré-visualização e ajustes finos em fontes de terminal.",
+        "monetization": "Compra única de 9.99USD para o app completo, com pacotes de fontes premium opcionais.",
+        "theme": "Developer Productivity",
+        "trends_context": "[tech] Farewell\n[tech] Audible removes download option for purchased audiobooks\n[tech] Claude Code sabotage: preliminary benchmarking\n[tech] Physics Breakthrough Simulator\n[tech] GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims\n[tech] Show HN: Luciole Mono – terminal font designed for legibility\n[tech] Unkernel: Real Linux kernel, compiled to WebAssembly\n[tech] Diablo II",
+        "created_at": ""
+      },
+      {
+        "name": "Physical Game Archive",
+        "problem": "Colecionadores de jogos físicos (como Diablo II) precisam de uma maneira de catalogar e gerenciar suas coleções, incluindo informações sobre mídia, estado e valor.",
+        "monetization": "Freemium com limite de itens catalogados, assinatura para coleções maiores e funcionalidades de avaliação de mercado.",
+        "theme": "Nostalgia Consumer",
+        "trends_context": "[tech] Farewell\n[tech] Audible removes download option for purchased audiobooks\n[tech] Claude Code sabotage: preliminary benchmarking\n[tech] Physics Breakthrough Simulator\n[tech] GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims\n[tech] Show HN: Luciole Mono – terminal font designed for legibility\n[tech] Unkernel: Real Linux kernel, compiled to WebAssembly\n[tech] Diablo II",
+        "created_at": ""
+      },
+      {
+        "name": "Physics Sim Companion",
+        "problem": "Estudantes e entusiastas de física que utilizam simuladores complexos precisam de ferramentas para visualizar e analisar resultados de forma mais intuitiva, além de criar seus próprios cenários.",
+        "monetization": "Assinatura educacional para acesso a recursos avançados, tutoriais e comunidade de usuários.",
+        "theme": "Education Tech",
+        "trends_context": "[tech] Farewell\n[tech] Audible removes download option for purchased audiobooks\n[tech] Claude Code sabotage: preliminary benchmarking\n[tech] Physics Breakthrough Simulator\n[tech] GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims\n[tech] Show HN: Luciole Mono – terminal font designed for legibility\n[tech] Unkernel: Real Linux kernel, compiled to WebAssembly\n[tech] Diablo II",
+        "created_at": ""
+      },
+      {
+        "name": "WebAssembly Builder",
+        "problem": "Desenvolvedores que buscam portar aplicações ou componentes para WebAssembly (Wasm) enfrentam complexidades na compilação e integração. Este app simplifica o processo de compilação do kernel Linux para Wasm.",
+        "monetization": "SaaS B2B com foco em empresas que precisam de soluções Wasm customizadas e suporte técnico.",
+        "theme": "Developer Tools",
+        "trends_context": "[tech] Farewell\n[tech] Audible removes download option for purchased audiobooks\n[tech] Claude Code sabotage: preliminary benchmarking\n[tech] Physics Breakthrough Simulator\n[tech] GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims\n[tech] Show HN: Luciole Mono – terminal font designed for legibility\n[tech] Unkernel: Real Linux kernel, compiled to WebAssembly\n[tech] Diablo II",
+        "created_at": ""
+      }
+    ]
   }
 ]
