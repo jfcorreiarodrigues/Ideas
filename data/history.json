@@ -15412,5 +15412,69 @@
         "created_at": ""
       }
     ]
+  },
+  {
+    "date": "2026-11-29",
+    "generated_at": "2026-11-29T15:55:20+00:00",
+    "trends": [
+      "[tech] Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "[tech] Your family should have a shared two-factor authentication code",
+      "[tech] Borland's DOS compilers, rebuilt from their own binaries",
+      "[tech] Google account banned due to Gemini usage",
+      "[tech] Disk Utility needs loving care and attention",
+      "[tech] Show HN: A free online PDF editor that runs in the browser",
+      "[tech] An exhaustive review of design tool hover areas",
+      "[tech] FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have"
+    ],
+    "ideas": [
+      {
+        "name": "Google Account Guardian",
+        "problem": "Utilizadores do Google preocupados com a segurança das suas contas e com a possibilidade de banimentos inesperados devido ao uso de novos serviços como Gemini.",
+        "monetization": "Freemium com recursos avançados de monitorização e relatórios de segurança por assinatura mensal (5.99 USD/mes).",
+        "theme": "Security Consumer",
+        "trends_context": "[tech] Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token\n[tech] Your family should have a shared two-factor authentication code\n[tech] Borland's DOS compilers, rebuilt from their own binaries\n[tech] Google account banned due to Gemini usage\n[tech] Disk Utility needs loving care and attention\n[tech] Show HN: A free online PDF editor that runs in the browser\n[tech] An exhaustive review of design tool hover areas\n[tech] FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+        "created_at": ""
+      },
+      {
+        "name": "Browser PDF Studio",
+        "problem": "Pessoas que precisam de editar PDFs frequentemente, mas preferem uma solução acessível e gratuita diretamente no navegador, sem instalar software.",
+        "monetization": "Freemium com funcionalidades de edição avançada, colaboração e exportação em múltiplos formatos como uma compra única (19.99 USD) ou assinatura anual (9.99 USD/ano).",
+        "theme": "Productivity Consumer",
+        "trends_context": "[tech] Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token\n[tech] Your family should have a shared two-factor authentication code\n[tech] Borland's DOS compilers, rebuilt from their own binaries\n[tech] Google account banned due to Gemini usage\n[tech] Disk Utility needs loving care and attention\n[tech] Show HN: A free online PDF editor that runs in the browser\n[tech] An exhaustive review of design tool hover areas\n[tech] FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+        "created_at": ""
+      },
+      {
+        "name": "Legacy Software Rebuilder",
+        "problem": "Desenvolvedores e entusiastas que trabalham com software legado (como compiladores Borland) e precisam de ferramentas para analisar e reconstruir binários.",
+        "monetization": "SaaS com diferentes níveis de acesso para análise e reconstrução, com preços a partir de 49 USD/mês para indivíduos e planos empresariais.",
+        "theme": "Developer Tools",
+        "trends_context": "[tech] Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token\n[tech] Your family should have a shared two-factor authentication code\n[tech] Borland's DOS compilers, rebuilt from their own binaries\n[tech] Google account banned due to Gemini usage\n[tech] Disk Utility needs loving care and attention\n[tech] Show HN: A free online PDF editor that runs in the browser\n[tech] An exhaustive review of design tool hover areas\n[tech] FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+        "created_at": ""
+      },
+      {
+        "name": "Family Auth Manager",
+        "problem": "Famílias que procuram uma forma segura e organizada de partilhar códigos de autenticação de dois fatores para contas partilhadas, evitando a inconveniência e riscos.",
+        "monetization": "Assinatura familiar mensal (7.99 USD/mes) ou anual (79.99 USD/ano) para acesso ilimitado de dispositivos e utilizadores.",
+        "theme": "Security Family",
+        "trends_context": "[tech] Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token\n[tech] Your family should have a shared two-factor authentication code\n[tech] Borland's DOS compilers, rebuilt from their own binaries\n[tech] Google account banned due to Gemini usage\n[tech] Disk Utility needs loving care and attention\n[tech] Show HN: A free online PDF editor that runs in the browser\n[tech] An exhaustive review of design tool hover areas\n[tech] FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+        "created_at": ""
+      },
+      {
+        "name": "Design Hover Explorer",
+        "problem": "Designers e desenvolvedores web que necessitam de uma ferramenta para analisar e otimizar as interações de hover em elementos de interface, garantindo uma melhor experiência do utilizador.",
+        "monetization": "SaaS com planos de assinatura escalonados baseados no número de projetos e recursos de análise, a partir de 25 USD/mês.",
+        "theme": "Creator Economy",
+        "trends_context": "[tech] Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token\n[tech] Your family should have a shared two-factor authentication code\n[tech] Borland's DOS compilers, rebuilt from their own binaries\n[tech] Google account banned due to Gemini usage\n[tech] Disk Utility needs loving care and attention\n[tech] Show HN: A free online PDF editor that runs in the browser\n[tech] An exhaustive review of design tool hover areas\n[tech] FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+        "created_at": ""
+      },
+      {
+        "name": "Float/Int Precision Tuner",
+        "problem": "Cientistas de dados e engenheiros de Machine Learning que trabalham com modelos computacionais e necessitam de otimizar o uso de precisão de ponto flutuante (FP64, INT8, FP4/6/8) para performance e eficiência.",
+        "monetization": "SaaS para análise de performance e sugestões de otimização, com licenciamento por projeto ou por utilizador (a partir de 99 USD/mês).",
+        "theme": "AI Dev Tools",
+        "trends_context": "[tech] Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token\n[tech] Your family should have a shared two-factor authentication code\n[tech] Borland's DOS compilers, rebuilt from their own binaries\n[tech] Google account banned due to Gemini usage\n[tech] Disk Utility needs loving care and attention\n[tech] Show HN: A free online PDF editor that runs in the browser\n[tech] An exhaustive review of design tool hover areas\n[tech] FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+        "created_at": ""
+      }
+    ]
   }
 ]
