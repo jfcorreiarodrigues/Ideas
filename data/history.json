@@ -15540,5 +15540,69 @@
         "created_at": ""
       }
     ]
+  },
+  {
+    "date": "2026-12-02",
+    "generated_at": "2026-12-02T03:44:54+00:00",
+    "trends": [
+      "[tech] Amazon Ergo: A fast, cost-effective open-weights model",
+      "[tech] Can we stop with the vulnerability fear, uncertainty and doubt, please",
+      "[tech] Repository Is Maintained by the New Official Heretic Community",
+      "[tech] Advent of Code 2026",
+      "[tech] Bacteria linked to inflammatory bowel disease identified with help from gamers",
+      "[tech] Ty 1.0: Fast Python type checker and language server",
+      "[tech] Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+      "[tech] ATProto's private data protocol is now in beta"
+    ],
+    "ideas": [
+      {
+        "name": "Heretic Community Hub",
+        "problem": "Desenvolvedores e comunidades 'alternativas' precisam de uma plataforma segura e privada para colaboração e gestão de projetos fora das redes mainstream. Isto resolve a necessidade de controle sobre a infraestrutura e os dados.",
+        "monetization": "SaaS B2B para comunidades: planos escalonados de 10 a 100 USD/mês, com funcionalidades premium como análise de engajamento e ferramentas de moderação avançadas.",
+        "theme": "Community Management",
+        "trends_context": "[tech] Amazon Ergo: A fast, cost-effective open-weights model\n[tech] Can we stop with the vulnerability fear, uncertainty and doubt, please\n[tech] Repository Is Maintained by the New Official Heretic Community\n[tech] Advent of Code 2026\n[tech] Bacteria linked to inflammatory bowel disease identified with help from gamers\n[tech] Ty 1.0: Fast Python type checker and language server\n[tech] Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior\n[tech] ATProto's private data protocol is now in beta",
+        "created_at": ""
+      },
+      {
+        "name": "Advent of Code Companion",
+        "problem": "Participantes do Advent of Code procuram otimizar o seu tempo e aprendizado. Uma ferramenta que ajude a organizar soluções, comparar abordagens e aprender com a comunidade, especialmente com foco em Python.",
+        "monetization": "Freemium com IAP: funcionalidades básicas gratuitas, com assinatura premium (4.99 USD/mês) para acesso a análises de código avançadas, histórico ilimitado e desafios exclusivos.",
+        "theme": "Developer Productivity",
+        "trends_context": "[tech] Amazon Ergo: A fast, cost-effective open-weights model\n[tech] Can we stop with the vulnerability fear, uncertainty and doubt, please\n[tech] Repository Is Maintained by the New Official Heretic Community\n[tech] Advent of Code 2026\n[tech] Bacteria linked to inflammatory bowel disease identified with help from gamers\n[tech] Ty 1.0: Fast Python type checker and language server\n[tech] Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior\n[tech] ATProto's private data protocol is now in beta",
+        "created_at": ""
+      },
+      {
+        "name": "Gut Health Tracker",
+        "problem": "Indivíduos com doenças inflamatórias intestinais (IBD) precisam de uma forma simples de monitorizar a sua dieta, sintomas e potenciais gatilhos. A correlação com dados científicos pode ajudar na gestão da condição.",
+        "monetization": "Freemium + IAP: App gratuito para registo básico, com assinatura premium (5.99 USD/mês) para análise aprofundada, relatórios personalizados e integração com dados de pesquisa.",
+        "theme": "Health Tracking",
+        "trends_context": "[tech] Amazon Ergo: A fast, cost-effective open-weights model\n[tech] Can we stop with the vulnerability fear, uncertainty and doubt, please\n[tech] Repository Is Maintained by the New Official Heretic Community\n[tech] Advent of Code 2026\n[tech] Bacteria linked to inflammatory bowel disease identified with help from gamers\n[tech] Ty 1.0: Fast Python type checker and language server\n[tech] Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior\n[tech] ATProto's private data protocol is now in beta",
+        "created_at": ""
+      },
+      {
+        "name": "Platonic Space Explorer",
+        "problem": "Cientistas e entusiastas que estudam o comportamento emergente em sistemas complexos (biologia, física) necessitam de ferramentas visuais para explorar 'espaços platónicos' e hipóteses científicas. Facilita a compreensão de conceitos abstratos.",
+        "monetization": "SaaS B2C para entusiastas/educadores: 7.99 USD/mês para acesso a modelos interativos e ferramentas de análise. Licenças institucionais para universidades.",
+        "theme": "Scientific Visualization",
+        "trends_context": "[tech] Amazon Ergo: A fast, cost-effective open-weights model\n[tech] Can we stop with the vulnerability fear, uncertainty and doubt, please\n[tech] Repository Is Maintained by the New Official Heretic Community\n[tech] Advent of Code 2026\n[tech] Bacteria linked to inflammatory bowel disease identified with help from gamers\n[tech] Ty 1.0: Fast Python type checker and language server\n[tech] Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior\n[tech] ATProto's private data protocol is now in beta",
+        "created_at": ""
+      },
+      {
+        "name": "ATProto Private Data",
+        "problem": "Utilizadores que valorizam a privacidade de dados no espaço descentralizado (como o ATProto) necessitam de ferramentas para gerir e partilhar dados de forma segura e controlada. Permite granularidade no acesso.",
+        "monetization": "SaaS B2B para desenvolvedores de aplicações ATProto: planos a partir de 19 USD/mês para acesso à API premium, ferramentas de análise de segurança e suporte técnico.",
+        "theme": "Data Privacy",
+        "trends_context": "[tech] Amazon Ergo: A fast, cost-effective open-weights model\n[tech] Can we stop with the vulnerability fear, uncertainty and doubt, please\n[tech] Repository Is Maintained by the New Official Heretic Community\n[tech] Advent of Code 2026\n[tech] Bacteria linked to inflammatory bowel disease identified with help from gamers\n[tech] Ty 1.0: Fast Python type checker and language server\n[tech] Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior\n[tech] ATProto's private data protocol is now in beta",
+        "created_at": ""
+      },
+      {
+        "name": "Cost-Effective Model Hub",
+        "problem": "Desenvolvedores e pesquisadores que trabalham com modelos de linguagem open-source (como o Amazon Ergo) procuram uma plataforma para encontrar, comparar e implementar modelos de forma eficiente em termos de custo e performance.",
+        "monetization": "Marketplace com fees: 5% de commission sobre transações de modelos e infraestrutura alugada. Planos premium para acesso antecipado a novos modelos e ferramentas de benchmark.",
+        "theme": "AI Dev Tools",
+        "trends_context": "[tech] Amazon Ergo: A fast, cost-effective open-weights model\n[tech] Can we stop with the vulnerability fear, uncertainty and doubt, please\n[tech] Repository Is Maintained by the New Official Heretic Community\n[tech] Advent of Code 2026\n[tech] Bacteria linked to inflammatory bowel disease identified with help from gamers\n[tech] Ty 1.0: Fast Python type checker and language server\n[tech] Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior\n[tech] ATProto's private data protocol is now in beta",
+        "created_at": ""
+      }
+    ]
   }
 ]
