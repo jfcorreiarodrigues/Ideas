@@ -15604,5 +15604,69 @@
         "created_at": ""
       }
     ]
+  },
+  {
+    "date": "2026-12-03",
+    "generated_at": "2026-12-03T08:24:39+00:00",
+    "trends": [
+      "[tech] NSA advises immediate transition to post-quantum cryptography",
+      "[tech] Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "[tech] What to Make of the NSA Advisory",
+      "[tech] Agent harnesses need their eBPF",
+      "[tech] The E-ink Computing Challenge",
+      "[tech] The end of freelance web development",
+      "[tech] Joint statement on transition to post-quantum cryptography",
+      "[tech] Nvidia partners with SpaceX to launch datacenters into space"
+    ],
+    "ideas": [
+      {
+        "name": "Quantum Secure Comms",
+        "problem": "Utilizadores preocupados com a segurança de comunicações a longo prazo face a computação quântica. Fornecer uma plataforma de mensagens seguras que adote criptografia pós-quântica.",
+        "monetization": "Modelo Freemium com um plano pago para funcionalidades avançadas de segurança e armazenamento de chaves.",
+        "theme": "Cybersecurity Consumer",
+        "trends_context": "[tech] NSA advises immediate transition to post-quantum cryptography\n[tech] Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth\n[tech] What to Make of the NSA Advisory\n[tech] Agent harnesses need their eBPF\n[tech] The E-ink Computing Challenge\n[tech] The end of freelance web development\n[tech] Joint statement on transition to post-quantum cryptography\n[tech] Nvidia partners with SpaceX to launch datacenters into space",
+        "created_at": ""
+      },
+      {
+        "name": "E-Ink Note Taker",
+        "problem": "Estudantes e profissionais que procuram uma experiência de escrita digital semelhante ao papel, com baixo consumo de energia e sem distrações. Uma aplicação focada em anotações e organização.",
+        "monetization": "Compra única (4.99 USD) com atualizações gratuitas.",
+        "theme": "Productivity E-Ink",
+        "trends_context": "[tech] NSA advises immediate transition to post-quantum cryptography\n[tech] Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth\n[tech] What to Make of the NSA Advisory\n[tech] Agent harnesses need their eBPF\n[tech] The E-ink Computing Challenge\n[tech] The end of freelance web development\n[tech] Joint statement on transition to post-quantum cryptography\n[tech] Nvidia partners with SpaceX to launch datacenters into space",
+        "created_at": ""
+      },
+      {
+        "name": "Freelancer Contract Guard",
+        "problem": "Freelancers de desenvolvimento web e outros serviços digitais que necessitam de gerir contratos, prazos e pagamentos de forma eficiente. Uma ferramenta para simplificar a gestão de projetos e clientes.",
+        "monetization": "SaaS B2B 19 USD/mês por utilizador.",
+        "theme": "Small Business Legal",
+        "trends_context": "[tech] NSA advises immediate transition to post-quantum cryptography\n[tech] Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth\n[tech] What to Make of the NSA Advisory\n[tech] Agent harnesses need their eBPF\n[tech] The E-ink Computing Challenge\n[tech] The end of freelance web development\n[tech] Joint statement on transition to post-quantum cryptography\n[tech] Nvidia partners with SpaceX to launch datacenters into space",
+        "created_at": ""
+      },
+      {
+        "name": "Space Data Hub",
+        "problem": "Investigadores, entusiastas espaciais e empresas que precisam de aceder e analisar dados de satélite e outras fontes espaciais de forma organizada. Um agregador e visualizador de dados.",
+        "monetization": "Assinatura mensal 25 USD para acesso a dados premium e ferramentas analíticas.",
+        "theme": "Niche Data Analytics",
+        "trends_context": "[tech] NSA advises immediate transition to post-quantum cryptography\n[tech] Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth\n[tech] What to Make of the NSA Advisory\n[tech] Agent harnesses need their eBPF\n[tech] The E-ink Computing Challenge\n[tech] The end of freelance web development\n[tech] Joint statement on transition to post-quantum cryptography\n[tech] Nvidia partners with SpaceX to launch datacenters into space",
+        "created_at": ""
+      },
+      {
+        "name": "WireGuard Config Pro",
+        "problem": "Utilizadores avançados e pequenas empresas que precisam de configurar e gerir múltiplas conexões VPN WireGuard de forma simplificada e segura. Ferramenta para otimizar e monitorizar redes VPN.",
+        "monetization": "Freemium com um limite de configurações gratuitas; plano Pro 9.99 USD/mês para configurações ilimitadas.",
+        "theme": "Tech Developer Tools",
+        "trends_context": "[tech] NSA advises immediate transition to post-quantum cryptography\n[tech] Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth\n[tech] What to Make of the NSA Advisory\n[tech] Agent harnesses need their eBPF\n[tech] The E-ink Computing Challenge\n[tech] The end of freelance web development\n[tech] Joint statement on transition to post-quantum cryptography\n[tech] Nvidia partners with SpaceX to launch datacenters into space",
+        "created_at": ""
+      },
+      {
+        "name": "AI Discovery Digest",
+        "problem": "Indivíduos curiosos sobre as últimas descobertas em IA que desejam uma visão geral acessível e curada. Um serviço de newsletter e agregador de notícias com explicações simples.",
+        "monetization": "Assinatura premium para conteúdo exclusivo e análises aprofundadas.",
+        "theme": "AI Consumer Update",
+        "trends_context": "[tech] NSA advises immediate transition to post-quantum cryptography\n[tech] Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth\n[tech] What to Make of the NSA Advisory\n[tech] Agent harnesses need their eBPF\n[tech] The E-ink Computing Challenge\n[tech] The end of freelance web development\n[tech] Joint statement on transition to post-quantum cryptography\n[tech] Nvidia partners with SpaceX to launch datacenters into space",
+        "created_at": ""
+      }
+    ]
   }
 ]

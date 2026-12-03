@@ -1,63 +1,63 @@
 {
-  "date": "2026-12-02",
-  "generated_at": "2026-12-02T03:44:54+00:00",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T08:24:39+00:00",
   "trends": [
-    "[tech] Amazon Ergo: A fast, cost-effective open-weights model",
-    "[tech] Can we stop with the vulnerability fear, uncertainty and doubt, please",
-    "[tech] Repository Is Maintained by the New Official Heretic Community",
-    "[tech] Advent of Code 2026",
-    "[tech] Bacteria linked to inflammatory bowel disease identified with help from gamers",
-    "[tech] Ty 1.0: Fast Python type checker and language server",
-    "[tech] Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
-    "[tech] ATProto's private data protocol is now in beta"
+    "[tech] NSA advises immediate transition to post-quantum cryptography",
+    "[tech] Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+    "[tech] What to Make of the NSA Advisory",
+    "[tech] Agent harnesses need their eBPF",
+    "[tech] The E-ink Computing Challenge",
+    "[tech] The end of freelance web development",
+    "[tech] Joint statement on transition to post-quantum cryptography",
+    "[tech] Nvidia partners with SpaceX to launch datacenters into space"
   ],
   "ideas": [
     {
-      "name": "Heretic Community Hub",
-      "problem": "Desenvolvedores e comunidades 'alternativas' precisam de uma plataforma segura e privada para colaboração e gestão de projetos fora das redes mainstream. Isto resolve a necessidade de controle sobre a infraestrutura e os dados.",
-      "monetization": "SaaS B2B para comunidades: planos escalonados de 10 a 100 USD/mês, com funcionalidades premium como análise de engajamento e ferramentas de moderação avançadas.",
-      "theme": "Community Management",
-      "trends_context": "[tech] Amazon Ergo: A fast, cost-effective open-weights model\n[tech] Can we stop with the vulnerability fear, uncertainty and doubt, please\n[tech] Repository Is Maintained by the New Official Heretic Community\n[tech] Advent of Code 2026\n[tech] Bacteria linked to inflammatory bowel disease identified with help from gamers\n[tech] Ty 1.0: Fast Python type checker and language server\n[tech] Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior\n[tech] ATProto's private data protocol is now in beta",
+      "name": "Quantum Secure Comms",
+      "problem": "Utilizadores preocupados com a segurança de comunicações a longo prazo face a computação quântica. Fornecer uma plataforma de mensagens seguras que adote criptografia pós-quântica.",
+      "monetization": "Modelo Freemium com um plano pago para funcionalidades avançadas de segurança e armazenamento de chaves.",
+      "theme": "Cybersecurity Consumer",
+      "trends_context": "[tech] NSA advises immediate transition to post-quantum cryptography\n[tech] Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth\n[tech] What to Make of the NSA Advisory\n[tech] Agent harnesses need their eBPF\n[tech] The E-ink Computing Challenge\n[tech] The end of freelance web development\n[tech] Joint statement on transition to post-quantum cryptography\n[tech] Nvidia partners with SpaceX to launch datacenters into space",
       "created_at": ""
     },
     {
-      "name": "Advent of Code Companion",
-      "problem": "Participantes do Advent of Code procuram otimizar o seu tempo e aprendizado. Uma ferramenta que ajude a organizar soluções, comparar abordagens e aprender com a comunidade, especialmente com foco em Python.",
-      "monetization": "Freemium com IAP: funcionalidades básicas gratuitas, com assinatura premium (4.99 USD/mês) para acesso a análises de código avançadas, histórico ilimitado e desafios exclusivos.",
-      "theme": "Developer Productivity",
-      "trends_context": "[tech] Amazon Ergo: A fast, cost-effective open-weights model\n[tech] Can we stop with the vulnerability fear, uncertainty and doubt, please\n[tech] Repository Is Maintained by the New Official Heretic Community\n[tech] Advent of Code 2026\n[tech] Bacteria linked to inflammatory bowel disease identified with help from gamers\n[tech] Ty 1.0: Fast Python type checker and language server\n[tech] Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior\n[tech] ATProto's private data protocol is now in beta",
+      "name": "E-Ink Note Taker",
+      "problem": "Estudantes e profissionais que procuram uma experiência de escrita digital semelhante ao papel, com baixo consumo de energia e sem distrações. Uma aplicação focada em anotações e organização.",
+      "monetization": "Compra única (4.99 USD) com atualizações gratuitas.",
+      "theme": "Productivity E-Ink",
+      "trends_context": "[tech] NSA advises immediate transition to post-quantum cryptography\n[tech] Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth\n[tech] What to Make of the NSA Advisory\n[tech] Agent harnesses need their eBPF\n[tech] The E-ink Computing Challenge\n[tech] The end of freelance web development\n[tech] Joint statement on transition to post-quantum cryptography\n[tech] Nvidia partners with SpaceX to launch datacenters into space",
       "created_at": ""
     },
     {
-      "name": "Gut Health Tracker",
-      "problem": "Indivíduos com doenças inflamatórias intestinais (IBD) precisam de uma forma simples de monitorizar a sua dieta, sintomas e potenciais gatilhos. A correlação com dados científicos pode ajudar na gestão da condição.",
-      "monetization": "Freemium + IAP: App gratuito para registo básico, com assinatura premium (5.99 USD/mês) para análise aprofundada, relatórios personalizados e integração com dados de pesquisa.",
-      "theme": "Health Tracking",
-      "trends_context": "[tech] Amazon Ergo: A fast, cost-effective open-weights model\n[tech] Can we stop with the vulnerability fear, uncertainty and doubt, please\n[tech] Repository Is Maintained by the New Official Heretic Community\n[tech] Advent of Code 2026\n[tech] Bacteria linked to inflammatory bowel disease identified with help from gamers\n[tech] Ty 1.0: Fast Python type checker and language server\n[tech] Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior\n[tech] ATProto's private data protocol is now in beta",
+      "name": "Freelancer Contract Guard",
+      "problem": "Freelancers de desenvolvimento web e outros serviços digitais que necessitam de gerir contratos, prazos e pagamentos de forma eficiente. Uma ferramenta para simplificar a gestão de projetos e clientes.",
+      "monetization": "SaaS B2B 19 USD/mês por utilizador.",
+      "theme": "Small Business Legal",
+      "trends_context": "[tech] NSA advises immediate transition to post-quantum cryptography\n[tech] Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth\n[tech] What to Make of the NSA Advisory\n[tech] Agent harnesses need their eBPF\n[tech] The E-ink Computing Challenge\n[tech] The end of freelance web development\n[tech] Joint statement on transition to post-quantum cryptography\n[tech] Nvidia partners with SpaceX to launch datacenters into space",
       "created_at": ""
     },
     {
-      "name": "Platonic Space Explorer",
-      "problem": "Cientistas e entusiastas que estudam o comportamento emergente em sistemas complexos (biologia, física) necessitam de ferramentas visuais para explorar 'espaços platónicos' e hipóteses científicas. Facilita a compreensão de conceitos abstratos.",
-      "monetization": "SaaS B2C para entusiastas/educadores: 7.99 USD/mês para acesso a modelos interativos e ferramentas de análise. Licenças institucionais para universidades.",
-      "theme": "Scientific Visualization",
-      "trends_context": "[tech] Amazon Ergo: A fast, cost-effective open-weights model\n[tech] Can we stop with the vulnerability fear, uncertainty and doubt, please\n[tech] Repository Is Maintained by the New Official Heretic Community\n[tech] Advent of Code 2026\n[tech] Bacteria linked to inflammatory bowel disease identified with help from gamers\n[tech] Ty 1.0: Fast Python type checker and language server\n[tech] Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior\n[tech] ATProto's private data protocol is now in beta",
+      "name": "Space Data Hub",
+      "problem": "Investigadores, entusiastas espaciais e empresas que precisam de aceder e analisar dados de satélite e outras fontes espaciais de forma organizada. Um agregador e visualizador de dados.",
+      "monetization": "Assinatura mensal 25 USD para acesso a dados premium e ferramentas analíticas.",
+      "theme": "Niche Data Analytics",
+      "trends_context": "[tech] NSA advises immediate transition to post-quantum cryptography\n[tech] Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth\n[tech] What to Make of the NSA Advisory\n[tech] Agent harnesses need their eBPF\n[tech] The E-ink Computing Challenge\n[tech] The end of freelance web development\n[tech] Joint statement on transition to post-quantum cryptography\n[tech] Nvidia partners with SpaceX to launch datacenters into space",
       "created_at": ""
     },
     {
-      "name": "ATProto Private Data",
-      "problem": "Utilizadores que valorizam a privacidade de dados no espaço descentralizado (como o ATProto) necessitam de ferramentas para gerir e partilhar dados de forma segura e controlada. Permite granularidade no acesso.",
-      "monetization": "SaaS B2B para desenvolvedores de aplicações ATProto: planos a partir de 19 USD/mês para acesso à API premium, ferramentas de análise de segurança e suporte técnico.",
-      "theme": "Data Privacy",
-      "trends_context": "[tech] Amazon Ergo: A fast, cost-effective open-weights model\n[tech] Can we stop with the vulnerability fear, uncertainty and doubt, please\n[tech] Repository Is Maintained by the New Official Heretic Community\n[tech] Advent of Code 2026\n[tech] Bacteria linked to inflammatory bowel disease identified with help from gamers\n[tech] Ty 1.0: Fast Python type checker and language server\n[tech] Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior\n[tech] ATProto's private data protocol is now in beta",
+      "name": "WireGuard Config Pro",
+      "problem": "Utilizadores avançados e pequenas empresas que precisam de configurar e gerir múltiplas conexões VPN WireGuard de forma simplificada e segura. Ferramenta para otimizar e monitorizar redes VPN.",
+      "monetization": "Freemium com um limite de configurações gratuitas; plano Pro 9.99 USD/mês para configurações ilimitadas.",
+      "theme": "Tech Developer Tools",
+      "trends_context": "[tech] NSA advises immediate transition to post-quantum cryptography\n[tech] Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth\n[tech] What to Make of the NSA Advisory\n[tech] Agent harnesses need their eBPF\n[tech] The E-ink Computing Challenge\n[tech] The end of freelance web development\n[tech] Joint statement on transition to post-quantum cryptography\n[tech] Nvidia partners with SpaceX to launch datacenters into space",
       "created_at": ""
     },
     {
-      "name": "Cost-Effective Model Hub",
-      "problem": "Desenvolvedores e pesquisadores que trabalham com modelos de linguagem open-source (como o Amazon Ergo) procuram uma plataforma para encontrar, comparar e implementar modelos de forma eficiente em termos de custo e performance.",
-      "monetization": "Marketplace com fees: 5% de commission sobre transações de modelos e infraestrutura alugada. Planos premium para acesso antecipado a novos modelos e ferramentas de benchmark.",
-      "theme": "AI Dev Tools",
-      "trends_context": "[tech] Amazon Ergo: A fast, cost-effective open-weights model\n[tech] Can we stop with the vulnerability fear, uncertainty and doubt, please\n[tech] Repository Is Maintained by the New Official Heretic Community\n[tech] Advent of Code 2026\n[tech] Bacteria linked to inflammatory bowel disease identified with help from gamers\n[tech] Ty 1.0: Fast Python type checker and language server\n[tech] Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior\n[tech] ATProto's private data protocol is now in beta",
+      "name": "AI Discovery Digest",
+      "problem": "Indivíduos curiosos sobre as últimas descobertas em IA que desejam uma visão geral acessível e curada. Um serviço de newsletter e agregador de notícias com explicações simples.",
+      "monetization": "Assinatura premium para conteúdo exclusivo e análises aprofundadas.",
+      "theme": "AI Consumer Update",
+      "trends_context": "[tech] NSA advises immediate transition to post-quantum cryptography\n[tech] Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth\n[tech] What to Make of the NSA Advisory\n[tech] Agent harnesses need their eBPF\n[tech] The E-ink Computing Challenge\n[tech] The end of freelance web development\n[tech] Joint statement on transition to post-quantum cryptography\n[tech] Nvidia partners with SpaceX to launch datacenters into space",
       "created_at": ""
     }
   ]
