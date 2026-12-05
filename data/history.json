@@ -15732,5 +15732,69 @@
         "created_at": ""
       }
     ]
+  },
+  {
+    "date": "2026-12-05",
+    "generated_at": "2026-12-05T15:59:17+00:00",
+    "trends": [
+      "[tech] Attention Costs $100k",
+      "[tech] OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "[tech] California to require businesses to provide customers with human support",
+      "[tech] Google Play Integrity locks out alternative operating systems",
+      "[tech] OpenEMR Electronic Health Record Platform Under Siege",
+      "[tech] My OpenAI Dot made a discovery without me asking",
+      "[tech] OpenAI mcpfs: MCP Filesystem Tools",
+      "[tech] SSA from Bytecode: Imperative Pearl"
+    ],
+    "ideas": [
+      {
+        "name": "OpenSSH Key Manager",
+        "problem": "Gerencia de forma segura e organizada as chaves SSH para múltiplos servidores, simplificando o acesso e a rotação de chaves para desenvolvedores e administradores de sistemas.",
+        "monetization": "SaaS B2B 10USD/utilizador/mes",
+        "theme": "Security Developer",
+        "trends_context": "[tech] Attention Costs $100k\n[tech] OpenSSH: \"switch default key type generated to ECDSA NISTP384\"\n[tech] California to require businesses to provide customers with human support\n[tech] Google Play Integrity locks out alternative operating systems\n[tech] OpenEMR Electronic Health Record Platform Under Siege\n[tech] My OpenAI Dot made a discovery without me asking\n[tech] OpenAI mcpfs: MCP Filesystem Tools\n[tech] SSA from Bytecode: Imperative Pearl",
+        "created_at": ""
+      },
+      {
+        "name": "Human Support Finder",
+        "problem": "Ajuda consumidores a encontrarem facilmente empresas que oferecem suporte humano real, contornando chatbots e automatizações impessoais, especialmente em serviços essenciais.",
+        "monetization": "Freemium com lista premium de empresas verificadas (4.99USD/mes)",
+        "theme": "Consumer Advocacy",
+        "trends_context": "[tech] Attention Costs $100k\n[tech] OpenSSH: \"switch default key type generated to ECDSA NISTP384\"\n[tech] California to require businesses to provide customers with human support\n[tech] Google Play Integrity locks out alternative operating systems\n[tech] OpenEMR Electronic Health Record Platform Under Siege\n[tech] My OpenAI Dot made a discovery without me asking\n[tech] OpenAI mcpfs: MCP Filesystem Tools\n[tech] SSA from Bytecode: Imperative Pearl",
+        "created_at": ""
+      },
+      {
+        "name": "EHR Audit Trail",
+        "problem": "Ferramenta para auditores e gestores de hospitais rastrearem e validarem acessos e modificações em registos de saúde eletrónicos, garantindo conformidade e segurança de dados.",
+        "monetization": "SaaS B2B 100USD/clinica/mes",
+        "theme": "Healthcare Compliance",
+        "trends_context": "[tech] Attention Costs $100k\n[tech] OpenSSH: \"switch default key type generated to ECDSA NISTP384\"\n[tech] California to require businesses to provide customers with human support\n[tech] Google Play Integrity locks out alternative operating systems\n[tech] OpenEMR Electronic Health Record Platform Under Siege\n[tech] My OpenAI Dot made a discovery without me asking\n[tech] OpenAI mcpfs: MCP Filesystem Tools\n[tech] SSA from Bytecode: Imperative Pearl",
+        "created_at": ""
+      },
+      {
+        "name": "AI Discovery Assistant",
+        "problem": "Um assistente inteligente que monitora e sugere descobertas ou insights relevantes em dados ou projetos pessoais do utilizador, sem a necessidade de prompts explícitos.",
+        "monetization": "Freemium com limite de sugestões diárias, assinatura premium (9.99USD/mes) para sugestões ilimitadas.",
+        "theme": "AI Assistant Productivity",
+        "trends_context": "[tech] Attention Costs $100k\n[tech] OpenSSH: \"switch default key type generated to ECDSA NISTP384\"\n[tech] California to require businesses to provide customers with human support\n[tech] Google Play Integrity locks out alternative operating systems\n[tech] OpenEMR Electronic Health Record Platform Under Siege\n[tech] My OpenAI Dot made a discovery without me asking\n[tech] OpenAI mcpfs: MCP Filesystem Tools\n[tech] SSA from Bytecode: Imperative Pearl",
+        "created_at": ""
+      },
+      {
+        "name": "Android OS Sandbox",
+        "problem": "Permite que utilizadores explorem e testem aplicações em um ambiente isolado de um sistema operacional alternativo, sem riscos para o dispositivo principal.",
+        "monetization": "Freemium com limitações de tempo, compra única (19.99USD) para acesso ilimitado.",
+        "theme": "Tech Niche OS",
+        "trends_context": "[tech] Attention Costs $100k\n[tech] OpenSSH: \"switch default key type generated to ECDSA NISTP384\"\n[tech] California to require businesses to provide customers with human support\n[tech] Google Play Integrity locks out alternative operating systems\n[tech] OpenEMR Electronic Health Record Platform Under Siege\n[tech] My OpenAI Dot made a discovery without me asking\n[tech] OpenAI mcpfs: MCP Filesystem Tools\n[tech] SSA from Bytecode: Imperative Pearl",
+        "created_at": ""
+      },
+      {
+        "name": "ECDSA Key Converter",
+        "problem": "Facilita a conversão e gerenciamento de diferentes tipos de chaves criptográficas, com foco em ECDSA NISTP384, para desenvolvedores que trabalham com segurança de acesso.",
+        "monetization": "Ferramenta de linha de comando gratuita com plugins pagos para funcionalidades avançadas (50USD/plugin).",
+        "theme": "Developer Tooling",
+        "trends_context": "[tech] Attention Costs $100k\n[tech] OpenSSH: \"switch default key type generated to ECDSA NISTP384\"\n[tech] California to require businesses to provide customers with human support\n[tech] Google Play Integrity locks out alternative operating systems\n[tech] OpenEMR Electronic Health Record Platform Under Siege\n[tech] My OpenAI Dot made a discovery without me asking\n[tech] OpenAI mcpfs: MCP Filesystem Tools\n[tech] SSA from Bytecode: Imperative Pearl",
+        "created_at": ""
+      }
+    ]
   }
 ]

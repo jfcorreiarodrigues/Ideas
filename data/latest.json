@@ -1,63 +1,63 @@
 {
-  "date": "2026-12-04",
-  "generated_at": "2026-12-04T15:29:26+00:00",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T15:59:17+00:00",
   "trends": [
-    "[tech] Got PQC?",
-    "[tech] How I almost found the eMudhra d=4 Private Key",
-    "[tech] Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-    "[tech] An OS with no threads: The Actor Model",
-    "[tech] Keeping HTTPS Connections Safe in Chrome",
-    "[tech] Examining a vintage RAM chip, I find a counterfeit with a different die (2017)",
-    "[tech] US banks are sharing Social Security numbers with advertising giants Reddit, X",
-    "[tech] Avoiding embarrassment is getting expensive"
+    "[tech] Attention Costs $100k",
+    "[tech] OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+    "[tech] California to require businesses to provide customers with human support",
+    "[tech] Google Play Integrity locks out alternative operating systems",
+    "[tech] OpenEMR Electronic Health Record Platform Under Siege",
+    "[tech] My OpenAI Dot made a discovery without me asking",
+    "[tech] OpenAI mcpfs: MCP Filesystem Tools",
+    "[tech] SSA from Bytecode: Imperative Pearl"
   ],
   "ideas": [
     {
-      "name": "SSN Privacy Shield",
-      "problem": "Individuals are concerned about their Social Security Numbers being shared by banks with advertising giants, leading to potential misuse and identity theft. This app provides a dashboard to monitor and alert users about SSN sharing activities and offers tools to mitigate risks.",
-      "monetization": "Freemium with premium subscription for advanced monitoring and alerts ($5.99/month).",
-      "theme": "Consumer Privacy",
-      "trends_context": "[tech] Got PQC?\n[tech] How I almost found the eMudhra d=4 Private Key\n[tech] Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)\n[tech] An OS with no threads: The Actor Model\n[tech] Keeping HTTPS Connections Safe in Chrome\n[tech] Examining a vintage RAM chip, I find a counterfeit with a different die (2017)\n[tech] US banks are sharing Social Security numbers with advertising giants Reddit, X\n[tech] Avoiding embarrassment is getting expensive",
+      "name": "OpenSSH Key Manager",
+      "problem": "Gerencia de forma segura e organizada as chaves SSH para múltiplos servidores, simplificando o acesso e a rotação de chaves para desenvolvedores e administradores de sistemas.",
+      "monetization": "SaaS B2B 10USD/utilizador/mes",
+      "theme": "Security Developer",
+      "trends_context": "[tech] Attention Costs $100k\n[tech] OpenSSH: \"switch default key type generated to ECDSA NISTP384\"\n[tech] California to require businesses to provide customers with human support\n[tech] Google Play Integrity locks out alternative operating systems\n[tech] OpenEMR Electronic Health Record Platform Under Siege\n[tech] My OpenAI Dot made a discovery without me asking\n[tech] OpenAI mcpfs: MCP Filesystem Tools\n[tech] SSA from Bytecode: Imperative Pearl",
       "created_at": ""
     },
     {
-      "name": "GCP Bill Guardian",
-      "problem": "Businesses using Google Cloud Platform (GCP) face unexpected and high bills due to misconfigured alerts or delayed notifications, as exemplified by a $76K bill. This tool acts as a proactive GCP cost oversight system, offering real-time spending alerts and optimization recommendations.",
-      "monetization": "SaaS B2B ($49/month per GCP project with tiered pricing for larger accounts).",
-      "theme": "Tech Cost Management",
-      "trends_context": "[tech] Got PQC?\n[tech] How I almost found the eMudhra d=4 Private Key\n[tech] Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)\n[tech] An OS with no threads: The Actor Model\n[tech] Keeping HTTPS Connections Safe in Chrome\n[tech] Examining a vintage RAM chip, I find a counterfeit with a different die (2017)\n[tech] US banks are sharing Social Security numbers with advertising giants Reddit, X\n[tech] Avoiding embarrassment is getting expensive",
+      "name": "Human Support Finder",
+      "problem": "Ajuda consumidores a encontrarem facilmente empresas que oferecem suporte humano real, contornando chatbots e automatizações impessoais, especialmente em serviços essenciais.",
+      "monetization": "Freemium com lista premium de empresas verificadas (4.99USD/mes)",
+      "theme": "Consumer Advocacy",
+      "trends_context": "[tech] Attention Costs $100k\n[tech] OpenSSH: \"switch default key type generated to ECDSA NISTP384\"\n[tech] California to require businesses to provide customers with human support\n[tech] Google Play Integrity locks out alternative operating systems\n[tech] OpenEMR Electronic Health Record Platform Under Siege\n[tech] My OpenAI Dot made a discovery without me asking\n[tech] OpenAI mcpfs: MCP Filesystem Tools\n[tech] SSA from Bytecode: Imperative Pearl",
       "created_at": ""
     },
     {
-      "name": "Crypto RAM Inspector",
-      "problem": "Consumers and small businesses purchasing RAM may unknowingly receive counterfeit components with inferior internal dies, impacting performance and longevity. This app uses visual analysis and potentially device integration to identify discrepancies in RAM chips.",
-      "monetization": "One-time purchase ($19.99) with advanced diagnostic modules as in-app purchases ($4.99 each).",
-      "theme": "Hardware Verification",
-      "trends_context": "[tech] Got PQC?\n[tech] How I almost found the eMudhra d=4 Private Key\n[tech] Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)\n[tech] An OS with no threads: The Actor Model\n[tech] Keeping HTTPS Connections Safe in Chrome\n[tech] Examining a vintage RAM chip, I find a counterfeit with a different die (2017)\n[tech] US banks are sharing Social Security numbers with advertising giants Reddit, X\n[tech] Avoiding embarrassment is getting expensive",
+      "name": "EHR Audit Trail",
+      "problem": "Ferramenta para auditores e gestores de hospitais rastrearem e validarem acessos e modificações em registos de saúde eletrónicos, garantindo conformidade e segurança de dados.",
+      "monetization": "SaaS B2B 100USD/clinica/mes",
+      "theme": "Healthcare Compliance",
+      "trends_context": "[tech] Attention Costs $100k\n[tech] OpenSSH: \"switch default key type generated to ECDSA NISTP384\"\n[tech] California to require businesses to provide customers with human support\n[tech] Google Play Integrity locks out alternative operating systems\n[tech] OpenEMR Electronic Health Record Platform Under Siege\n[tech] My OpenAI Dot made a discovery without me asking\n[tech] OpenAI mcpfs: MCP Filesystem Tools\n[tech] SSA from Bytecode: Imperative Pearl",
       "created_at": ""
     },
     {
-      "name": "Actor Model Manager",
-      "problem": "Developers building concurrent applications can find thread management complex and error-prone. This tool helps visualize, manage, and debug applications built using the Actor Model, promoting cleaner and more robust concurrent programming.",
-      "monetization": "SaaS Developer Tool ($29/month per developer).",
-      "theme": "Developer Productivity",
-      "trends_context": "[tech] Got PQC?\n[tech] How I almost found the eMudhra d=4 Private Key\n[tech] Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)\n[tech] An OS with no threads: The Actor Model\n[tech] Keeping HTTPS Connections Safe in Chrome\n[tech] Examining a vintage RAM chip, I find a counterfeit with a different die (2017)\n[tech] US banks are sharing Social Security numbers with advertising giants Reddit, X\n[tech] Avoiding embarrassment is getting expensive",
+      "name": "AI Discovery Assistant",
+      "problem": "Um assistente inteligente que monitora e sugere descobertas ou insights relevantes em dados ou projetos pessoais do utilizador, sem a necessidade de prompts explícitos.",
+      "monetization": "Freemium com limite de sugestões diárias, assinatura premium (9.99USD/mes) para sugestões ilimitadas.",
+      "theme": "AI Assistant Productivity",
+      "trends_context": "[tech] Attention Costs $100k\n[tech] OpenSSH: \"switch default key type generated to ECDSA NISTP384\"\n[tech] California to require businesses to provide customers with human support\n[tech] Google Play Integrity locks out alternative operating systems\n[tech] OpenEMR Electronic Health Record Platform Under Siege\n[tech] My OpenAI Dot made a discovery without me asking\n[tech] OpenAI mcpfs: MCP Filesystem Tools\n[tech] SSA from Bytecode: Imperative Pearl",
       "created_at": ""
     },
     {
-      "name": "eMudra Key Watcher",
-      "problem": "Users of services like eMudhra, where private keys are critical for security, are vulnerable to accidental exposure or compromise. This app provides a secure vault for managing private keys and offers alerts for suspicious access patterns or potential breaches.",
-      "monetization": "Freemium with premium features for enhanced security and multiple key management ($7.99/month).",
-      "theme": "Cybersecurity Consumer",
-      "trends_context": "[tech] Got PQC?\n[tech] How I almost found the eMudhra d=4 Private Key\n[tech] Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)\n[tech] An OS with no threads: The Actor Model\n[tech] Keeping HTTPS Connections Safe in Chrome\n[tech] Examining a vintage RAM chip, I find a counterfeit with a different die (2017)\n[tech] US banks are sharing Social Security numbers with advertising giants Reddit, X\n[tech] Avoiding embarrassment is getting expensive",
+      "name": "Android OS Sandbox",
+      "problem": "Permite que utilizadores explorem e testem aplicações em um ambiente isolado de um sistema operacional alternativo, sem riscos para o dispositivo principal.",
+      "monetization": "Freemium com limitações de tempo, compra única (19.99USD) para acesso ilimitado.",
+      "theme": "Tech Niche OS",
+      "trends_context": "[tech] Attention Costs $100k\n[tech] OpenSSH: \"switch default key type generated to ECDSA NISTP384\"\n[tech] California to require businesses to provide customers with human support\n[tech] Google Play Integrity locks out alternative operating systems\n[tech] OpenEMR Electronic Health Record Platform Under Siege\n[tech] My OpenAI Dot made a discovery without me asking\n[tech] OpenAI mcpfs: MCP Filesystem Tools\n[tech] SSA from Bytecode: Imperative Pearl",
       "created_at": ""
     },
     {
-      "name": "HTTPS Connection Monitor",
-      "problem": "Keeping HTTPS connections secure across various browsing sessions can be challenging for average users, leading to potential vulnerabilities. This app provides a browser extension and companion mobile app to monitor and alert users about compromised or weak HTTPS connections, with a focus on Chrome.",
-      "monetization": "Freemium with advanced threat analysis and historical data ($3.99/month).",
-      "theme": "Web Security Consumer",
-      "trends_context": "[tech] Got PQC?\n[tech] How I almost found the eMudhra d=4 Private Key\n[tech] Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)\n[tech] An OS with no threads: The Actor Model\n[tech] Keeping HTTPS Connections Safe in Chrome\n[tech] Examining a vintage RAM chip, I find a counterfeit with a different die (2017)\n[tech] US banks are sharing Social Security numbers with advertising giants Reddit, X\n[tech] Avoiding embarrassment is getting expensive",
+      "name": "ECDSA Key Converter",
+      "problem": "Facilita a conversão e gerenciamento de diferentes tipos de chaves criptográficas, com foco em ECDSA NISTP384, para desenvolvedores que trabalham com segurança de acesso.",
+      "monetization": "Ferramenta de linha de comando gratuita com plugins pagos para funcionalidades avançadas (50USD/plugin).",
+      "theme": "Developer Tooling",
+      "trends_context": "[tech] Attention Costs $100k\n[tech] OpenSSH: \"switch default key type generated to ECDSA NISTP384\"\n[tech] California to require businesses to provide customers with human support\n[tech] Google Play Integrity locks out alternative operating systems\n[tech] OpenEMR Electronic Health Record Platform Under Siege\n[tech] My OpenAI Dot made a discovery without me asking\n[tech] OpenAI mcpfs: MCP Filesystem Tools\n[tech] SSA from Bytecode: Imperative Pearl",
       "created_at": ""
     }
   ]
