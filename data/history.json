@@ -15796,5 +15796,69 @@
         "created_at": ""
       }
     ]
+  },
+  {
+    "date": "2026-12-06",
+    "generated_at": "2026-12-06T16:00:38+00:00",
+    "trends": [
+      "[tech] Local models are good enough now",
+      "[tech] How Hot Are Mitochondria?",
+      "[tech] LLM UI Smells and How to Avoid Them",
+      "[tech] OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "[tech] Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "[tech] Snakes can cartwheel, hilarious new slow-motion footage shows",
+      "[tech] MAI Transcribe 2.5: The new frontier of speech recognition",
+      "[tech] An Antikythera Field Trip"
+    ],
+    "ideas": [
+      {
+        "name": "Mitochondria Health Tracker",
+        "problem": "Indivíduos preocupados com a sua saúde energética e metabolismo precisam de uma forma fácil de monitorizar fatores que influenciam a função mitocondrial. A app ajuda a rastrear dieta, exercício e sono para otimizar a energia celular.",
+        "monetization": "Freemium com funcionalidades premium de análise avançada e planos personalizados por 9.99 USD/mês.",
+        "theme": "Health Tracking",
+        "trends_context": "[tech] Local models are good enough now\n[tech] How Hot Are Mitochondria?\n[tech] LLM UI Smells and How to Avoid Them\n[tech] OpenSSH adds support for composite ML-DSA 87 / ECDSA p384\n[tech] Joint statement from Anthropic and OpenAI on recent advances in cryptography\n[tech] Snakes can cartwheel, hilarious new slow-motion footage shows\n[tech] MAI Transcribe 2.5: The new frontier of speech recognition\n[tech] An Antikythera Field Trip",
+        "created_at": ""
+      },
+      {
+        "name": "LLM UI Stylist",
+        "problem": "Desenvolvedores e designers de interfaces para Modelos de Linguagem Grandes (LLMs) lutam para criar experiências de utilizador agradáveis e eficientes. A ferramenta oferece sugestões e templates para melhorar a usabilidade de UIs de LLM.",
+        "monetization": "SaaS B2B com tiers baseados em número de projetos e utilizadores, a partir de 49 USD/mês.",
+        "theme": "AI Dev Tools",
+        "trends_context": "[tech] Local models are good enough now\n[tech] How Hot Are Mitochondria?\n[tech] LLM UI Smells and How to Avoid Them\n[tech] OpenSSH adds support for composite ML-DSA 87 / ECDSA p384\n[tech] Joint statement from Anthropic and OpenAI on recent advances in cryptography\n[tech] Snakes can cartwheel, hilarious new slow-motion footage shows\n[tech] MAI Transcribe 2.5: The new frontier of speech recognition\n[tech] An Antikythera Field Trip",
+        "created_at": ""
+      },
+      {
+        "name": "Local Model Optimizer",
+        "problem": "Utilizadores que executam modelos de Machine Learning localmente enfrentam desafios de performance e otimização. A app simplifica a configuração e ajuste de modelos para melhor desempenho em hardware de consumidor.",
+        "monetization": "Compra única de 19.99 USD para desbloquear todas as funcionalidades de otimização.",
+        "theme": "Tech Productivity",
+        "trends_context": "[tech] Local models are good enough now\n[tech] How Hot Are Mitochondria?\n[tech] LLM UI Smells and How to Avoid Them\n[tech] OpenSSH adds support for composite ML-DSA 87 / ECDSA p384\n[tech] Joint statement from Anthropic and OpenAI on recent advances in cryptography\n[tech] Snakes can cartwheel, hilarious new slow-motion footage shows\n[tech] MAI Transcribe 2.5: The new frontier of speech recognition\n[tech] An Antikythera Field Trip",
+        "created_at": ""
+      },
+      {
+        "name": "Speech Recognition Sync",
+        "problem": "Profissionais que dependem de transcrições de áudio precisam de uma forma rápida e precisa de sincronizar e gerir múltiplos arquivos de áudio com as suas transcrições correspondentes. A app automatiza este processo, facilitando a organização.",
+        "monetization": "Freemium com limites de upload e funcionalidades básicas, com subscrição Pro por 7.99 USD/mês para transcrições ilimitadas e avançadas.",
+        "theme": "Productivity Tool",
+        "trends_context": "[tech] Local models are good enough now\n[tech] How Hot Are Mitochondria?\n[tech] LLM UI Smells and How to Avoid Them\n[tech] OpenSSH adds support for composite ML-DSA 87 / ECDSA p384\n[tech] Joint statement from Anthropic and OpenAI on recent advances in cryptography\n[tech] Snakes can cartwheel, hilarious new slow-motion footage shows\n[tech] MAI Transcribe 2.5: The new frontier of speech recognition\n[tech] An Antikythera Field Trip",
+        "created_at": ""
+      },
+      {
+        "name": "Antikythera Scholar",
+        "problem": "Entusiastas de história e arqueologia desejam uma forma interativa de explorar e aprender sobre artefactos complexos como o Mecanismo de Antikythera. A app oferece visualizações 3D, simulações e conteúdo educativo.",
+        "monetization": "Freemium com acesso a informações básicas, e opção de compra de pacotes de conteúdo aprofundado ou subscrição para acesso total por 4.99 USD/mês.",
+        "theme": "History Education",
+        "trends_context": "[tech] Local models are good enough now\n[tech] How Hot Are Mitochondria?\n[tech] LLM UI Smells and How to Avoid Them\n[tech] OpenSSH adds support for composite ML-DSA 87 / ECDSA p384\n[tech] Joint statement from Anthropic and OpenAI on recent advances in cryptography\n[tech] Snakes can cartwheel, hilarious new slow-motion footage shows\n[tech] MAI Transcribe 2.5: The new frontier of speech recognition\n[tech] An Antikythera Field Trip",
+        "created_at": ""
+      },
+      {
+        "name": "Secure Crypto Statement",
+        "problem": "Pequenas empresas e indivíduos que lidam com criptografia avançada precisam de uma forma clara e acessível de entender declarações conjuntas sobre segurança e novas tecnologias. A app simplifica linguagem técnica e fornece resumos práticos.",
+        "monetization": "Subscrição mensal de 3.99 USD para acesso a análises e atualizações regulares.",
+        "theme": "Consumer Security",
+        "trends_context": "[tech] Local models are good enough now\n[tech] How Hot Are Mitochondria?\n[tech] LLM UI Smells and How to Avoid Them\n[tech] OpenSSH adds support for composite ML-DSA 87 / ECDSA p384\n[tech] Joint statement from Anthropic and OpenAI on recent advances in cryptography\n[tech] Snakes can cartwheel, hilarious new slow-motion footage shows\n[tech] MAI Transcribe 2.5: The new frontier of speech recognition\n[tech] An Antikythera Field Trip",
+        "created_at": ""
+      }
+    ]
   }
 ]
