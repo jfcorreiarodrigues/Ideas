@@ -1,63 +1,63 @@
 {
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06T16:00:38+00:00",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T20:19:54+00:00",
   "trends": [
-    "[tech] Local models are good enough now",
-    "[tech] How Hot Are Mitochondria?",
-    "[tech] LLM UI Smells and How to Avoid Them",
-    "[tech] OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-    "[tech] Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-    "[tech] Snakes can cartwheel, hilarious new slow-motion footage shows",
-    "[tech] MAI Transcribe 2.5: The new frontier of speech recognition",
-    "[tech] An Antikythera Field Trip"
+    "[tech] They are vibecoding in the field",
+    "[tech] Cohere Transcribe 2: Open-Weight Speech Recognition – Cohere",
+    "[tech] GitHub needs collective moderation primitives",
+    "[tech] Disruption with GitHub Actions",
+    "[tech] Small acts of kindness matter more than you think (2023)",
+    "[tech] Critical Vulnerability Chain in TeamViewer Clients",
+    "[tech] Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies",
+    "[tech] Xbox CLI"
   ],
   "ideas": [
     {
-      "name": "Mitochondria Health Tracker",
-      "problem": "Indivíduos preocupados com a sua saúde energética e metabolismo precisam de uma forma fácil de monitorizar fatores que influenciam a função mitocondrial. A app ajuda a rastrear dieta, exercício e sono para otimizar a energia celular.",
-      "monetization": "Freemium com funcionalidades premium de análise avançada e planos personalizados por 9.99 USD/mês.",
-      "theme": "Health Tracking",
-      "trends_context": "[tech] Local models are good enough now\n[tech] How Hot Are Mitochondria?\n[tech] LLM UI Smells and How to Avoid Them\n[tech] OpenSSH adds support for composite ML-DSA 87 / ECDSA p384\n[tech] Joint statement from Anthropic and OpenAI on recent advances in cryptography\n[tech] Snakes can cartwheel, hilarious new slow-motion footage shows\n[tech] MAI Transcribe 2.5: The new frontier of speech recognition\n[tech] An Antikythera Field Trip",
+      "name": "VibeCoding Buddy",
+      "problem": "Developers often struggle with maintaining focus and a positive coding environment, especially when working remotely. This app helps create a personalized coding ambiance.",
+      "monetization": "Freemium with premium features like curated soundscapes, focus timers, and community sharing for $5.99/month.",
+      "theme": "Developer Productivity",
+      "trends_context": "[tech] They are vibecoding in the field\n[tech] Cohere Transcribe 2: Open-Weight Speech Recognition – Cohere\n[tech] GitHub needs collective moderation primitives\n[tech] Disruption with GitHub Actions\n[tech] Small acts of kindness matter more than you think (2023)\n[tech] Critical Vulnerability Chain in TeamViewer Clients\n[tech] Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies\n[tech] Xbox CLI",
       "created_at": ""
     },
     {
-      "name": "LLM UI Stylist",
-      "problem": "Desenvolvedores e designers de interfaces para Modelos de Linguagem Grandes (LLMs) lutam para criar experiências de utilizador agradáveis e eficientes. A ferramenta oferece sugestões e templates para melhorar a usabilidade de UIs de LLM.",
-      "monetization": "SaaS B2B com tiers baseados em número de projetos e utilizadores, a partir de 49 USD/mês.",
-      "theme": "AI Dev Tools",
-      "trends_context": "[tech] Local models are good enough now\n[tech] How Hot Are Mitochondria?\n[tech] LLM UI Smells and How to Avoid Them\n[tech] OpenSSH adds support for composite ML-DSA 87 / ECDSA p384\n[tech] Joint statement from Anthropic and OpenAI on recent advances in cryptography\n[tech] Snakes can cartwheel, hilarious new slow-motion footage shows\n[tech] MAI Transcribe 2.5: The new frontier of speech recognition\n[tech] An Antikythera Field Trip",
+      "name": "TeamViewer Vulnerability Watch",
+      "problem": "Small businesses using TeamViewer need to stay informed about critical vulnerabilities to protect their networks. This app provides real-time alerts and mitigation advice.",
+      "monetization": "SaaS B2B $19.99/month for up to 10 users, with tiered pricing for larger organizations.",
+      "theme": "Cybersecurity Small Business",
+      "trends_context": "[tech] They are vibecoding in the field\n[tech] Cohere Transcribe 2: Open-Weight Speech Recognition – Cohere\n[tech] GitHub needs collective moderation primitives\n[tech] Disruption with GitHub Actions\n[tech] Small acts of kindness matter more than you think (2023)\n[tech] Critical Vulnerability Chain in TeamViewer Clients\n[tech] Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies\n[tech] Xbox CLI",
       "created_at": ""
     },
     {
-      "name": "Local Model Optimizer",
-      "problem": "Utilizadores que executam modelos de Machine Learning localmente enfrentam desafios de performance e otimização. A app simplifica a configuração e ajuste de modelos para melhor desempenho em hardware de consumidor.",
-      "monetization": "Compra única de 19.99 USD para desbloquear todas as funcionalidades de otimização.",
-      "theme": "Tech Productivity",
-      "trends_context": "[tech] Local models are good enough now\n[tech] How Hot Are Mitochondria?\n[tech] LLM UI Smells and How to Avoid Them\n[tech] OpenSSH adds support for composite ML-DSA 87 / ECDSA p384\n[tech] Joint statement from Anthropic and OpenAI on recent advances in cryptography\n[tech] Snakes can cartwheel, hilarious new slow-motion footage shows\n[tech] MAI Transcribe 2.5: The new frontier of speech recognition\n[tech] An Antikythera Field Trip",
+      "name": "Residential Proxy Insights",
+      "problem": "Individuals and businesses using residential proxies need a clear understanding of the backhaul infrastructure and potential risks. This app offers simplified analysis and security recommendations.",
+      "monetization": "Subscription-based $9.99/month for detailed reports and trend analysis.",
+      "theme": "Data Consumer Analytics",
+      "trends_context": "[tech] They are vibecoding in the field\n[tech] Cohere Transcribe 2: Open-Weight Speech Recognition – Cohere\n[tech] GitHub needs collective moderation primitives\n[tech] Disruption with GitHub Actions\n[tech] Small acts of kindness matter more than you think (2023)\n[tech] Critical Vulnerability Chain in TeamViewer Clients\n[tech] Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies\n[tech] Xbox CLI",
       "created_at": ""
     },
     {
-      "name": "Speech Recognition Sync",
-      "problem": "Profissionais que dependem de transcrições de áudio precisam de uma forma rápida e precisa de sincronizar e gerir múltiplos arquivos de áudio com as suas transcrições correspondentes. A app automatiza este processo, facilitando a organização.",
-      "monetization": "Freemium com limites de upload e funcionalidades básicas, com subscrição Pro por 7.99 USD/mês para transcrições ilimitadas e avançadas.",
-      "theme": "Productivity Tool",
-      "trends_context": "[tech] Local models are good enough now\n[tech] How Hot Are Mitochondria?\n[tech] LLM UI Smells and How to Avoid Them\n[tech] OpenSSH adds support for composite ML-DSA 87 / ECDSA p384\n[tech] Joint statement from Anthropic and OpenAI on recent advances in cryptography\n[tech] Snakes can cartwheel, hilarious new slow-motion footage shows\n[tech] MAI Transcribe 2.5: The new frontier of speech recognition\n[tech] An Antikythera Field Trip",
+      "name": "OpenSpeech Sync",
+      "problem": "Users of open-weight speech recognition models need an easy way to integrate and sync transcriptions across different applications and devices. This app streamlines that process.",
+      "monetization": "Freemium with advanced features like offline syncing and custom dictionary support for $2.99/month.",
+      "theme": "Accessibility Consumer",
+      "trends_context": "[tech] They are vibecoding in the field\n[tech] Cohere Transcribe 2: Open-Weight Speech Recognition – Cohere\n[tech] GitHub needs collective moderation primitives\n[tech] Disruption with GitHub Actions\n[tech] Small acts of kindness matter more than you think (2023)\n[tech] Critical Vulnerability Chain in TeamViewer Clients\n[tech] Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies\n[tech] Xbox CLI",
       "created_at": ""
     },
     {
-      "name": "Antikythera Scholar",
-      "problem": "Entusiastas de história e arqueologia desejam uma forma interativa de explorar e aprender sobre artefactos complexos como o Mecanismo de Antikythera. A app oferece visualizações 3D, simulações e conteúdo educativo.",
-      "monetization": "Freemium com acesso a informações básicas, e opção de compra de pacotes de conteúdo aprofundado ou subscrição para acesso total por 4.99 USD/mês.",
-      "theme": "History Education",
-      "trends_context": "[tech] Local models are good enough now\n[tech] How Hot Are Mitochondria?\n[tech] LLM UI Smells and How to Avoid Them\n[tech] OpenSSH adds support for composite ML-DSA 87 / ECDSA p384\n[tech] Joint statement from Anthropic and OpenAI on recent advances in cryptography\n[tech] Snakes can cartwheel, hilarious new slow-motion footage shows\n[tech] MAI Transcribe 2.5: The new frontier of speech recognition\n[tech] An Antikythera Field Trip",
+      "name": "GitHub Collective Mod",
+      "problem": "Maintaining healthy and productive communities on GitHub often requires tools for collective moderation. This app provides primitives for community managers to organize and execute moderation tasks.",
+      "monetization": "SaaS B2B $25/month per repository, with a free tier for open-source projects.",
+      "theme": "Developer Community",
+      "trends_context": "[tech] They are vibecoding in the field\n[tech] Cohere Transcribe 2: Open-Weight Speech Recognition – Cohere\n[tech] GitHub needs collective moderation primitives\n[tech] Disruption with GitHub Actions\n[tech] Small acts of kindness matter more than you think (2023)\n[tech] Critical Vulnerability Chain in TeamViewer Clients\n[tech] Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies\n[tech] Xbox CLI",
       "created_at": ""
     },
     {
-      "name": "Secure Crypto Statement",
-      "problem": "Pequenas empresas e indivíduos que lidam com criptografia avançada precisam de uma forma clara e acessível de entender declarações conjuntas sobre segurança e novas tecnologias. A app simplifica linguagem técnica e fornece resumos práticos.",
-      "monetization": "Subscrição mensal de 3.99 USD para acesso a análises e atualizações regulares.",
-      "theme": "Consumer Security",
-      "trends_context": "[tech] Local models are good enough now\n[tech] How Hot Are Mitochondria?\n[tech] LLM UI Smells and How to Avoid Them\n[tech] OpenSSH adds support for composite ML-DSA 87 / ECDSA p384\n[tech] Joint statement from Anthropic and OpenAI on recent advances in cryptography\n[tech] Snakes can cartwheel, hilarious new slow-motion footage shows\n[tech] MAI Transcribe 2.5: The new frontier of speech recognition\n[tech] An Antikythera Field Trip",
+      "name": "Kindness Act Tracker",
+      "problem": "Many people want to practice and track small acts of kindness but struggle with consistency and recollection. This app helps users log, share (optionally), and reflect on their positive actions.",
+      "monetization": "Freemium with enhanced journaling features and community challenges for $1.99/month.",
+      "theme": "Personal Wellness",
+      "trends_context": "[tech] They are vibecoding in the field\n[tech] Cohere Transcribe 2: Open-Weight Speech Recognition – Cohere\n[tech] GitHub needs collective moderation primitives\n[tech] Disruption with GitHub Actions\n[tech] Small acts of kindness matter more than you think (2023)\n[tech] Critical Vulnerability Chain in TeamViewer Clients\n[tech] Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies\n[tech] Xbox CLI",
       "created_at": ""
     }
   ]
