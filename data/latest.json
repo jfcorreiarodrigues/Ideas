@@ -1,63 +1,63 @@
 {
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T20:19:54+00:00",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T19:10:47+00:00",
   "trends": [
-    "[tech] They are vibecoding in the field",
-    "[tech] Cohere Transcribe 2: Open-Weight Speech Recognition – Cohere",
-    "[tech] GitHub needs collective moderation primitives",
-    "[tech] Disruption with GitHub Actions",
-    "[tech] Small acts of kindness matter more than you think (2023)",
-    "[tech] Critical Vulnerability Chain in TeamViewer Clients",
-    "[tech] Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies",
-    "[tech] Xbox CLI"
+    "[tech] Nano Banana 3",
+    "[tech] Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+    "[tech] Security Update Regarding HashiCorp CI Systems",
+    "[tech] On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+    "[tech] State of AI 2026 by OpenRouter",
+    "[tech] Copilot Fusion: #1 among coding agents, at one-third the cost",
+    "[tech] Updates to R2 Pricing in 2027",
+    "[tech] 'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down"
   ],
   "ideas": [
     {
-      "name": "VibeCoding Buddy",
-      "problem": "Developers often struggle with maintaining focus and a positive coding environment, especially when working remotely. This app helps create a personalized coding ambiance.",
-      "monetization": "Freemium with premium features like curated soundscapes, focus timers, and community sharing for $5.99/month.",
-      "theme": "Developer Productivity",
-      "trends_context": "[tech] They are vibecoding in the field\n[tech] Cohere Transcribe 2: Open-Weight Speech Recognition – Cohere\n[tech] GitHub needs collective moderation primitives\n[tech] Disruption with GitHub Actions\n[tech] Small acts of kindness matter more than you think (2023)\n[tech] Critical Vulnerability Chain in TeamViewer Clients\n[tech] Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies\n[tech] Xbox CLI",
+      "name": "Senators' Crypto Watch",
+      "problem": "Utilizadores querem rastrear doações e financiamentos relacionados a criptomoedas feitos por senadores, para entender possíveis vieses em regulamentações financeiras. Ideal para investidores de varejo e cidadãos interessados em transparência governamental.",
+      "monetization": "Freemium com limite de rastreamentos, assinatura premium para alertas ilimitados e relatórios detalhados (9.99 USD/mês).",
+      "theme": "Finance Consumer",
+      "trends_context": "[tech] Nano Banana 3\n[tech] Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations\n[tech] Security Update Regarding HashiCorp CI Systems\n[tech] On Donald Knuth’s lecture “Claude and The Art of Computer Programming”\n[tech] State of AI 2026 by OpenRouter\n[tech] Copilot Fusion: #1 among coding agents, at one-third the cost\n[tech] Updates to R2 Pricing in 2027\n[tech] 'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
       "created_at": ""
     },
     {
-      "name": "TeamViewer Vulnerability Watch",
-      "problem": "Small businesses using TeamViewer need to stay informed about critical vulnerabilities to protect their networks. This app provides real-time alerts and mitigation advice.",
-      "monetization": "SaaS B2B $19.99/month for up to 10 users, with tiered pricing for larger organizations.",
-      "theme": "Cybersecurity Small Business",
-      "trends_context": "[tech] They are vibecoding in the field\n[tech] Cohere Transcribe 2: Open-Weight Speech Recognition – Cohere\n[tech] GitHub needs collective moderation primitives\n[tech] Disruption with GitHub Actions\n[tech] Small acts of kindness matter more than you think (2023)\n[tech] Critical Vulnerability Chain in TeamViewer Clients\n[tech] Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies\n[tech] Xbox CLI",
+      "name": "HashiCorp Security Alerts",
+      "problem": "Equipas de DevOps e administradores de sistemas que utilizam ferramentas HashiCorp precisam de notificações imediatas e acionáveis sobre vulnerabilidades e atualizações de segurança. Foco em empresas que dependem da infraestrutura de nuvem.",
+      "monetization": "SaaS B2B com planos escalonados baseados no número de sistemas monitorados (a partir de 149 USD/mês).",
+      "theme": "DevOps Security",
+      "trends_context": "[tech] Nano Banana 3\n[tech] Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations\n[tech] Security Update Regarding HashiCorp CI Systems\n[tech] On Donald Knuth’s lecture “Claude and The Art of Computer Programming”\n[tech] State of AI 2026 by OpenRouter\n[tech] Copilot Fusion: #1 among coding agents, at one-third the cost\n[tech] Updates to R2 Pricing in 2027\n[tech] 'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
       "created_at": ""
     },
     {
-      "name": "Residential Proxy Insights",
-      "problem": "Individuals and businesses using residential proxies need a clear understanding of the backhaul infrastructure and potential risks. This app offers simplified analysis and security recommendations.",
-      "monetization": "Subscription-based $9.99/month for detailed reports and trend analysis.",
-      "theme": "Data Consumer Analytics",
-      "trends_context": "[tech] They are vibecoding in the field\n[tech] Cohere Transcribe 2: Open-Weight Speech Recognition – Cohere\n[tech] GitHub needs collective moderation primitives\n[tech] Disruption with GitHub Actions\n[tech] Small acts of kindness matter more than you think (2023)\n[tech] Critical Vulnerability Chain in TeamViewer Clients\n[tech] Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies\n[tech] Xbox CLI",
+      "name": "OpenRouter Cost Predictor",
+      "problem": "Desenvolvedores que utilizam APIs de modelos de linguagem, como as do OpenRouter, precisam de prever e otimizar os custos de inferência. Ajuda a controlar o orçamento de projetos de IA.",
+      "monetization": "SaaS com tiers gratuitos para uso limitado e planos pagos por volume de predições (a partir de 29 USD/mês).",
+      "theme": "AI Dev Tools",
+      "trends_context": "[tech] Nano Banana 3\n[tech] Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations\n[tech] Security Update Regarding HashiCorp CI Systems\n[tech] On Donald Knuth’s lecture “Claude and The Art of Computer Programming”\n[tech] State of AI 2026 by OpenRouter\n[tech] Copilot Fusion: #1 among coding agents, at one-third the cost\n[tech] Updates to R2 Pricing in 2027\n[tech] 'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
       "created_at": ""
     },
     {
-      "name": "OpenSpeech Sync",
-      "problem": "Users of open-weight speech recognition models need an easy way to integrate and sync transcriptions across different applications and devices. This app streamlines that process.",
-      "monetization": "Freemium with advanced features like offline syncing and custom dictionary support for $2.99/month.",
-      "theme": "Accessibility Consumer",
-      "trends_context": "[tech] They are vibecoding in the field\n[tech] Cohere Transcribe 2: Open-Weight Speech Recognition – Cohere\n[tech] GitHub needs collective moderation primitives\n[tech] Disruption with GitHub Actions\n[tech] Small acts of kindness matter more than you think (2023)\n[tech] Critical Vulnerability Chain in TeamViewer Clients\n[tech] Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies\n[tech] Xbox CLI",
+      "name": "War Thunder Leaks Digest",
+      "problem": "Jogadores de 'War Thunder' e entusiastas de vazamentos de informações governamentais querem um agregador curado e analítico das notícias e discussões sobre vazamentos provenientes do fórum. Oferece resumo e contexto sem a necessidade de navegar em fóruns potencialmente voláteis.",
+      "monetization": "Freemium com acesso básico, assinatura para artigos aprofundados e análises (4.99 USD/mês).",
+      "theme": "Gaming Niche",
+      "trends_context": "[tech] Nano Banana 3\n[tech] Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations\n[tech] Security Update Regarding HashiCorp CI Systems\n[tech] On Donald Knuth’s lecture “Claude and The Art of Computer Programming”\n[tech] State of AI 2026 by OpenRouter\n[tech] Copilot Fusion: #1 among coding agents, at one-third the cost\n[tech] Updates to R2 Pricing in 2027\n[tech] 'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
       "created_at": ""
     },
     {
-      "name": "GitHub Collective Mod",
-      "problem": "Maintaining healthy and productive communities on GitHub often requires tools for collective moderation. This app provides primitives for community managers to organize and execute moderation tasks.",
-      "monetization": "SaaS B2B $25/month per repository, with a free tier for open-source projects.",
-      "theme": "Developer Community",
-      "trends_context": "[tech] They are vibecoding in the field\n[tech] Cohere Transcribe 2: Open-Weight Speech Recognition – Cohere\n[tech] GitHub needs collective moderation primitives\n[tech] Disruption with GitHub Actions\n[tech] Small acts of kindness matter more than you think (2023)\n[tech] Critical Vulnerability Chain in TeamViewer Clients\n[tech] Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies\n[tech] Xbox CLI",
+      "name": "R2 Pricing Monitor",
+      "problem": "Empresas e freelancers que utilizam serviços de armazenamento de objetos, como o R2, precisam de monitorar e ser alertados sobre mudanças nos preços e políticas de faturamento. Essencial para orçamentamento e otimização de custos.",
+      "monetization": "SaaS B2B com base em alertas e número de contas monitoradas (a partir de 99 USD/mês).",
+      "theme": "Cloud Cost Management",
+      "trends_context": "[tech] Nano Banana 3\n[tech] Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations\n[tech] Security Update Regarding HashiCorp CI Systems\n[tech] On Donald Knuth’s lecture “Claude and The Art of Computer Programming”\n[tech] State of AI 2026 by OpenRouter\n[tech] Copilot Fusion: #1 among coding agents, at one-third the cost\n[tech] Updates to R2 Pricing in 2027\n[tech] 'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
       "created_at": ""
     },
     {
-      "name": "Kindness Act Tracker",
-      "problem": "Many people want to practice and track small acts of kindness but struggle with consistency and recollection. This app helps users log, share (optionally), and reflect on their positive actions.",
-      "monetization": "Freemium with enhanced journaling features and community challenges for $1.99/month.",
-      "theme": "Personal Wellness",
-      "trends_context": "[tech] They are vibecoding in the field\n[tech] Cohere Transcribe 2: Open-Weight Speech Recognition – Cohere\n[tech] GitHub needs collective moderation primitives\n[tech] Disruption with GitHub Actions\n[tech] Small acts of kindness matter more than you think (2023)\n[tech] Critical Vulnerability Chain in TeamViewer Clients\n[tech] Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies\n[tech] Xbox CLI",
+      "name": "AI State Explorer",
+      "problem": "Profissionais e entusiastas de IA que buscam entender as tendências e projeções futuras do setor de IA. Agrega e apresenta dados de relatórios como o 'State of AI 2026' de forma acessível e visualmente atraente.",
+      "monetization": "Assinatura para acesso a análises aprofundadas e relatórios exclusivos (19.99 USD/mês).",
+      "theme": "AI Insights",
+      "trends_context": "[tech] Nano Banana 3\n[tech] Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations\n[tech] Security Update Regarding HashiCorp CI Systems\n[tech] On Donald Knuth’s lecture “Claude and The Art of Computer Programming”\n[tech] State of AI 2026 by OpenRouter\n[tech] Copilot Fusion: #1 among coding agents, at one-third the cost\n[tech] Updates to R2 Pricing in 2027\n[tech] 'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
       "created_at": ""
     }
   ]
