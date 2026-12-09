@@ -1,63 +1,63 @@
 {
-  "date": "2026-12-08",
-  "generated_at": "2026-12-08T19:10:47+00:00",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T21:52:53+00:00",
   "trends": [
-    "[tech] Nano Banana 3",
-    "[tech] Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
-    "[tech] Security Update Regarding HashiCorp CI Systems",
-    "[tech] On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-    "[tech] State of AI 2026 by OpenRouter",
-    "[tech] Copilot Fusion: #1 among coding agents, at one-third the cost",
-    "[tech] Updates to R2 Pricing in 2027",
-    "[tech] 'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down"
+    "[tech] The internet needs new locks. Don't let NSA pick them",
+    "[tech] How much water and electricity does AI use?",
+    "[tech] HashiCorp has identified unauthorized access to HCP Terraform",
+    "[tech] Theta – A foundation model trained on neural network weights directly",
+    "[tech] Proofs for Free",
+    "[tech] LibreOffice downloads and donations surge as Europe grows wary of US tech",
+    "[tech] GPUI Has Its Own Repository",
+    "[tech] Anthropic CEO Approved Torrenting Pirated Books for AI Training"
   ],
   "ideas": [
     {
-      "name": "Senators' Crypto Watch",
-      "problem": "Utilizadores querem rastrear doações e financiamentos relacionados a criptomoedas feitos por senadores, para entender possíveis vieses em regulamentações financeiras. Ideal para investidores de varejo e cidadãos interessados em transparência governamental.",
-      "monetization": "Freemium com limite de rastreamentos, assinatura premium para alertas ilimitados e relatórios detalhados (9.99 USD/mês).",
-      "theme": "Finance Consumer",
-      "trends_context": "[tech] Nano Banana 3\n[tech] Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations\n[tech] Security Update Regarding HashiCorp CI Systems\n[tech] On Donald Knuth’s lecture “Claude and The Art of Computer Programming”\n[tech] State of AI 2026 by OpenRouter\n[tech] Copilot Fusion: #1 among coding agents, at one-third the cost\n[tech] Updates to R2 Pricing in 2027\n[tech] 'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
-      "created_at": ""
-    },
-    {
-      "name": "HashiCorp Security Alerts",
-      "problem": "Equipas de DevOps e administradores de sistemas que utilizam ferramentas HashiCorp precisam de notificações imediatas e acionáveis sobre vulnerabilidades e atualizações de segurança. Foco em empresas que dependem da infraestrutura de nuvem.",
-      "monetization": "SaaS B2B com planos escalonados baseados no número de sistemas monitorados (a partir de 149 USD/mês).",
-      "theme": "DevOps Security",
-      "trends_context": "[tech] Nano Banana 3\n[tech] Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations\n[tech] Security Update Regarding HashiCorp CI Systems\n[tech] On Donald Knuth’s lecture “Claude and The Art of Computer Programming”\n[tech] State of AI 2026 by OpenRouter\n[tech] Copilot Fusion: #1 among coding agents, at one-third the cost\n[tech] Updates to R2 Pricing in 2027\n[tech] 'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
-      "created_at": ""
-    },
-    {
-      "name": "OpenRouter Cost Predictor",
-      "problem": "Desenvolvedores que utilizam APIs de modelos de linguagem, como as do OpenRouter, precisam de prever e otimizar os custos de inferência. Ajuda a controlar o orçamento de projetos de IA.",
-      "monetization": "SaaS com tiers gratuitos para uso limitado e planos pagos por volume de predições (a partir de 29 USD/mês).",
+      "name": "AI Training Data Curator",
+      "problem": "AI developers need to ensure the quality and ethical sourcing of their training data. This app helps them identify and filter out potentially problematic or pirated content from datasets.",
+      "monetization": "SaaS B2B, tiered pricing based on data volume processed (e.g., $50/month for 1TB).",
       "theme": "AI Dev Tools",
-      "trends_context": "[tech] Nano Banana 3\n[tech] Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations\n[tech] Security Update Regarding HashiCorp CI Systems\n[tech] On Donald Knuth’s lecture “Claude and The Art of Computer Programming”\n[tech] State of AI 2026 by OpenRouter\n[tech] Copilot Fusion: #1 among coding agents, at one-third the cost\n[tech] Updates to R2 Pricing in 2027\n[tech] 'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
+      "trends_context": "[tech] The internet needs new locks. Don't let NSA pick them\n[tech] How much water and electricity does AI use?\n[tech] HashiCorp has identified unauthorized access to HCP Terraform\n[tech] Theta – A foundation model trained on neural network weights directly\n[tech] Proofs for Free\n[tech] LibreOffice downloads and donations surge as Europe grows wary of US tech\n[tech] GPUI Has Its Own Repository\n[tech] Anthropic CEO Approved Torrenting Pirated Books for AI Training",
       "created_at": ""
     },
     {
-      "name": "War Thunder Leaks Digest",
-      "problem": "Jogadores de 'War Thunder' e entusiastas de vazamentos de informações governamentais querem um agregador curado e analítico das notícias e discussões sobre vazamentos provenientes do fórum. Oferece resumo e contexto sem a necessidade de navegar em fóruns potencialmente voláteis.",
-      "monetization": "Freemium com acesso básico, assinatura para artigos aprofundados e análises (4.99 USD/mês).",
-      "theme": "Gaming Niche",
-      "trends_context": "[tech] Nano Banana 3\n[tech] Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations\n[tech] Security Update Regarding HashiCorp CI Systems\n[tech] On Donald Knuth’s lecture “Claude and The Art of Computer Programming”\n[tech] State of AI 2026 by OpenRouter\n[tech] Copilot Fusion: #1 among coding agents, at one-third the cost\n[tech] Updates to R2 Pricing in 2027\n[tech] 'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
+      "name": "Digital Privacy Shield",
+      "problem": "Consumers are increasingly concerned about their online data and digital footprint. This app provides tools to monitor and manage personal data exposure across various online services and to secure their internet connections.",
+      "monetization": "Freemium with premium features like advanced scanning and proactive alerts ($4.99/month subscription).",
+      "theme": "Consumer Privacy",
+      "trends_context": "[tech] The internet needs new locks. Don't let NSA pick them\n[tech] How much water and electricity does AI use?\n[tech] HashiCorp has identified unauthorized access to HCP Terraform\n[tech] Theta – A foundation model trained on neural network weights directly\n[tech] Proofs for Free\n[tech] LibreOffice downloads and donations surge as Europe grows wary of US tech\n[tech] GPUI Has Its Own Repository\n[tech] Anthropic CEO Approved Torrenting Pirated Books for AI Training",
       "created_at": ""
     },
     {
-      "name": "R2 Pricing Monitor",
-      "problem": "Empresas e freelancers que utilizam serviços de armazenamento de objetos, como o R2, precisam de monitorar e ser alertados sobre mudanças nos preços e políticas de faturamento. Essencial para orçamentamento e otimização de custos.",
-      "monetization": "SaaS B2B com base em alertas e número de contas monitoradas (a partir de 99 USD/mês).",
-      "theme": "Cloud Cost Management",
-      "trends_context": "[tech] Nano Banana 3\n[tech] Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations\n[tech] Security Update Regarding HashiCorp CI Systems\n[tech] On Donald Knuth’s lecture “Claude and The Art of Computer Programming”\n[tech] State of AI 2026 by OpenRouter\n[tech] Copilot Fusion: #1 among coding agents, at one-third the cost\n[tech] Updates to R2 Pricing in 2027\n[tech] 'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
+      "name": "Energy Conscious AI",
+      "problem": "Individuals and small businesses running AI models want to understand and minimize their environmental impact. This tool estimates the water and electricity consumption of AI tasks, offering optimization tips.",
+      "monetization": "SaaS B2B/Prosumer, usage-based pricing or a flat fee for reporting ($19/month).",
+      "theme": "Sustainability Tech",
+      "trends_context": "[tech] The internet needs new locks. Don't let NSA pick them\n[tech] How much water and electricity does AI use?\n[tech] HashiCorp has identified unauthorized access to HCP Terraform\n[tech] Theta – A foundation model trained on neural network weights directly\n[tech] Proofs for Free\n[tech] LibreOffice downloads and donations surge as Europe grows wary of US tech\n[tech] GPUI Has Its Own Repository\n[tech] Anthropic CEO Approved Torrenting Pirated Books for AI Training",
       "created_at": ""
     },
     {
-      "name": "AI State Explorer",
-      "problem": "Profissionais e entusiastas de IA que buscam entender as tendências e projeções futuras do setor de IA. Agrega e apresenta dados de relatórios como o 'State of AI 2026' de forma acessível e visualmente atraente.",
-      "monetization": "Assinatura para acesso a análises aprofundadas e relatórios exclusivos (19.99 USD/mês).",
-      "theme": "AI Insights",
-      "trends_context": "[tech] Nano Banana 3\n[tech] Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations\n[tech] Security Update Regarding HashiCorp CI Systems\n[tech] On Donald Knuth’s lecture “Claude and The Art of Computer Programming”\n[tech] State of AI 2026 by OpenRouter\n[tech] Copilot Fusion: #1 among coding agents, at one-third the cost\n[tech] Updates to R2 Pricing in 2027\n[tech] 'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
+      "name": "European Tech Onboarding",
+      "problem": "Users in Europe seeking alternatives to US tech giants need a streamlined way to discover and migrate to comparable European solutions. This app curates and guides users through European software options.",
+      "monetization": "Affiliate marketing for featured European software, potential premium subscription for advanced migration tools ($2.99/month).",
+      "theme": "Consumer Tech Adoption",
+      "trends_context": "[tech] The internet needs new locks. Don't let NSA pick them\n[tech] How much water and electricity does AI use?\n[tech] HashiCorp has identified unauthorized access to HCP Terraform\n[tech] Theta – A foundation model trained on neural network weights directly\n[tech] Proofs for Free\n[tech] LibreOffice downloads and donations surge as Europe grows wary of US tech\n[tech] GPUI Has Its Own Repository\n[tech] Anthropic CEO Approved Torrenting Pirated Books for AI Training",
+      "created_at": ""
+    },
+    {
+      "name": "Decentralized ID Vault",
+      "problem": "As online identities become more complex, users need a secure and decentralized way to manage their credentials and sensitive information. This app leverages blockchain for secure identity verification and storage.",
+      "monetization": "One-time purchase for wallet ($19.99) with optional premium features like encrypted backups ($0.99/month).",
+      "theme": "Web3 Security",
+      "trends_context": "[tech] The internet needs new locks. Don't let NSA pick them\n[tech] How much water and electricity does AI use?\n[tech] HashiCorp has identified unauthorized access to HCP Terraform\n[tech] Theta – A foundation model trained on neural network weights directly\n[tech] Proofs for Free\n[tech] LibreOffice downloads and donations surge as Europe grows wary of US tech\n[tech] GPUI Has Its Own Repository\n[tech] Anthropic CEO Approved Torrenting Pirated Books for AI Training",
+      "created_at": ""
+    },
+    {
+      "name": "Open Source Support Hub",
+      "problem": "Developers often struggle to find reliable support and documentation for less mainstream open-source projects. This platform connects users with maintainers and community members for specific libraries and tools.",
+      "monetization": "Marketplace model for paid support, premium listings for projects, or community-driven donations.",
+      "theme": "Developer Productivity",
+      "trends_context": "[tech] The internet needs new locks. Don't let NSA pick them\n[tech] How much water and electricity does AI use?\n[tech] HashiCorp has identified unauthorized access to HCP Terraform\n[tech] Theta – A foundation model trained on neural network weights directly\n[tech] Proofs for Free\n[tech] LibreOffice downloads and donations surge as Europe grows wary of US tech\n[tech] GPUI Has Its Own Repository\n[tech] Anthropic CEO Approved Torrenting Pirated Books for AI Training",
       "created_at": ""
     }
   ]
