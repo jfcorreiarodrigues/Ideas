@@ -1,63 +1,55 @@
 {
-  "date": "2026-12-10",
-  "generated_at": "2026-12-10T23:39:06+00:00",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T23:59:34+00:00",
   "trends": [
-    "[tech] GitLab pushes a prompt injection to every instance",
-    "[tech] Gemini Transcribe 1",
-    "[tech] Attention really is all you need",
-    "[tech] Bring back netbooks please",
-    "[tech] Visualizing code helps a lot",
-    "[tech] Evangelion UI",
-    "[tech] Qwen-SVG",
-    "[tech] MyTcl Is a Tcl/Tk IDE"
+    "[tech] GPT-6.3 Astra",
+    "[tech] Portable Markdown – A PDF Alternative",
+    "[tech] Cosmopolitan v5.0",
+    "[tech] Show HN: I built a retro game console for my kids",
+    "[tech] Jank is being renamed to ClojureNative",
+    "[tech] PostHog got attacked and what we're doing about it",
+    "[tech] OpenFace – A permanent archive for open-source AI models",
+    "[tech] Detecting unreported random number generation in scientific papers"
   ],
   "ideas": [
     {
-      "name": "GitLab Prompt Guard",
-      "problem": "Desenvolvedores que utilizam o GitLab para gerenciar prompts de IA precisam de uma ferramenta que escaneie e previna injeções maliciosas em seus prompts para evitar vulnerabilidades de segurança em seus modelos. Permite a configuração de regras personalizadas e monitoramento em tempo real.",
-      "monetization": "SaaS B2B, modelo tiered de US$10-US$50/mês com base no número de repositórios escaneados e funcionalidades avançadas.",
-      "theme": "AI Security Dev Tools",
-      "trends_context": "[tech] GitLab pushes a prompt injection to every instance\n[tech] Gemini Transcribe 1\n[tech] Attention really is all you need\n[tech] Bring back netbooks please\n[tech] Visualizing code helps a lot\n[tech] Evangelion UI\n[tech] Qwen-SVG\n[tech] MyTcl Is a Tcl/Tk IDE",
+      "name": "Jank Renamer Pro",
+      "problem": "Developers working with the newly renamed ClojureNative (formerly Jank) need a tool to seamlessly manage code refactoring and renaming across their projects, especially when migrating older codebases. This app simplifies the transition for individual developers and small teams.",
+      "monetization": "SaaS B2B 19USD/mes por utilizador, com desconto para equipas.",
+      "theme": "AI Dev Tools",
+      "trends_context": "[tech] GPT-6.3 Astra\n[tech] Portable Markdown – A PDF Alternative\n[tech] Cosmopolitan v5.0\n[tech] Show HN: I built a retro game console for my kids\n[tech] Jank is being renamed to ClojureNative\n[tech] PostHog got attacked and what we're doing about it\n[tech] OpenFace – A permanent archive for open-source AI models\n[tech] Detecting unreported random number generation in scientific papers",
       "created_at": ""
     },
     {
-      "name": "Gemini Audio Notes",
-      "problem": "Usuários que precisam transcrever e organizar notas de áudio rapidamente para reuniões, palestras ou ideias espontâneas. Permite a transcrição automática usando Gemini e oferece ferramentas fáceis para editar, categorizar e pesquisar as notas.",
-      "monetization": "Freemium com limite de tempo de áudio por mês, upgrade para assinatura ilimitada por US$4.99/mês ou US$49.99/ano.",
-      "theme": "Consumer Productivity",
-      "trends_context": "[tech] GitLab pushes a prompt injection to every instance\n[tech] Gemini Transcribe 1\n[tech] Attention really is all you need\n[tech] Bring back netbooks please\n[tech] Visualizing code helps a lot\n[tech] Evangelion UI\n[tech] Qwen-SVG\n[tech] MyTcl Is a Tcl/Tk IDE",
+      "name": "OpenFace Archive",
+      "problem": "Researchers and developers building with open-source AI models often struggle with version control and long-term accessibility. This app provides a permanent, searchable archive for these models, ensuring reproducibility and collaborative development.",
+      "monetization": "Freemium com limite de armazenamento, plano pago 99USD/ano para acesso ilimitado e features avançadas.",
+      "theme": "Open Source AI",
+      "trends_context": "[tech] GPT-6.3 Astra\n[tech] Portable Markdown – A PDF Alternative\n[tech] Cosmopolitan v5.0\n[tech] Show HN: I built a retro game console for my kids\n[tech] Jank is being renamed to ClojureNative\n[tech] PostHog got attacked and what we're doing about it\n[tech] OpenFace – A permanent archive for open-source AI models\n[tech] Detecting unreported random number generation in scientific papers",
       "created_at": ""
     },
     {
-      "name": "Netbook Revival Showcase",
-      "problem": "Entusiastas e criadores de conteúdo que desejam celebrar e compartilhar a estética e funcionalidade dos netbooks. Uma plataforma para exibir personalizações, softwares otimizados e conteúdo nostálgico relacionado a netbooks, incentivando a comunidade.",
-      "monetization": "Marketplace para venda de temas e plugins de personalização (taxa de 15% sobre vendas), anúncios direcionados para acessórios de nicho.",
-      "theme": "Indie Creator Showcase",
-      "trends_context": "[tech] GitLab pushes a prompt injection to every instance\n[tech] Gemini Transcribe 1\n[tech] Attention really is all you need\n[tech] Bring back netbooks please\n[tech] Visualizing code helps a lot\n[tech] Evangelion UI\n[tech] Qwen-SVG\n[tech] MyTcl Is a Tcl/Tk IDE",
+      "name": "Portable Doc Creator",
+      "problem": "Individuals and small businesses need a lightweight, versatile alternative to PDF for sharing documents that is easily editable and doesn't require heavy software. This app allows users to create and share portable, editable documents from any device.",
+      "monetization": "Freemium com funcionalidades básicas, IAP 2.99USD para templates premium e colaboração em tempo real.",
+      "theme": "Productivity Consumer",
+      "trends_context": "[tech] GPT-6.3 Astra\n[tech] Portable Markdown – A PDF Alternative\n[tech] Cosmopolitan v5.0\n[tech] Show HN: I built a retro game console for my kids\n[tech] Jank is being renamed to ClojureNative\n[tech] PostHog got attacked and what we're doing about it\n[tech] OpenFace – A permanent archive for open-source AI models\n[tech] Detecting unreported random number generation in scientific papers",
       "created_at": ""
     },
     {
-      "name": "Code Visualizer Hub",
-      "problem": "Programadores que buscam uma compreensão mais profunda da estrutura e do fluxo de seus projetos de código. Um webapp que transforma código em visualizações interativas e compreensíveis, auxiliando no aprendizado, depuração e colaboração.",
-      "monetization": "SaaS B2D (Business to Developer), modelo freemium com visualizações limitadas e planos pagos (US$7-US$25/mês) para projetos maiores e funcionalidades colaborativas.",
-      "theme": "Developer Productivity",
-      "trends_context": "[tech] GitLab pushes a prompt injection to every instance\n[tech] Gemini Transcribe 1\n[tech] Attention really is all you need\n[tech] Bring back netbooks please\n[tech] Visualizing code helps a lot\n[tech] Evangelion UI\n[tech] Qwen-SVG\n[tech] MyTcl Is a Tcl/Tk IDE",
+      "name": "Scientific Paper Audit",
+      "problem": "The scientific community needs a reliable method to detect potential issues like unreported random number generation in published papers to ensure research integrity. This tool automates the analysis of scientific papers for statistical anomalies.",
+      "monetization": "SaaS B2B 50USD/mes para instituições de pesquisa e universidades.",
+      "theme": "Research Integrity",
+      "trends_context": "[tech] GPT-6.3 Astra\n[tech] Portable Markdown – A PDF Alternative\n[tech] Cosmopolitan v5.0\n[tech] Show HN: I built a retro game console for my kids\n[tech] Jank is being renamed to ClojureNative\n[tech] PostHog got attacked and what we're doing about it\n[tech] OpenFace – A permanent archive for open-source AI models\n[tech] Detecting unreported random number generation in scientific papers",
       "created_at": ""
     },
     {
-      "name": "Evangelion UI Designer",
-      "problem": "Designers e entusiastas que apreciam a estética única da UI de Evangelion e desejam aplicá-la em seus próprios projetos de web ou aplicativos. Uma ferramenta que oferece componentes e templates inspirados em Evangelion para criar interfaces com um toque distinto.",
-      "monetization": "Venda de pacotes de UI kit e templates premium (US$19.99-US$49.99), com um modelo de assinatura para acesso a todas as atualizações e novas coleções (US$9.99/mês).",
-      "theme": "Creator Economy",
-      "trends_context": "[tech] GitLab pushes a prompt injection to every instance\n[tech] Gemini Transcribe 1\n[tech] Attention really is all you need\n[tech] Bring back netbooks please\n[tech] Visualizing code helps a lot\n[tech] Evangelion UI\n[tech] Qwen-SVG\n[tech] MyTcl Is a Tcl/Tk IDE",
-      "created_at": ""
-    },
-    {
-      "name": "Qwen SVG Creator",
-      "problem": "Pequenos negócios e freelancers que precisam de logotipos e elementos gráficos vetoriais de alta qualidade rapidamente e a um custo acessível. Utiliza o modelo Qwen para gerar SVGs personalizados com base em descrições textuais simples.",
-      "monetization": "Pay-per-generation (US$1-US$5 por SVG) ou pacotes de créditos. Assinatura básica para um número fixo de gerações por mês (US$15/mês).",
-      "theme": "Small Business Design",
-      "trends_context": "[tech] GitLab pushes a prompt injection to every instance\n[tech] Gemini Transcribe 1\n[tech] Attention really is all you need\n[tech] Bring back netbooks please\n[tech] Visualizing code helps a lot\n[tech] Evangelion UI\n[tech] Qwen-SVG\n[tech] MyTcl Is a Tcl/Tk IDE",
+      "name": "Cosmopolitan Planner",
+      "problem": "Frequent travelers and digital nomads need a consolidated platform to manage itineraries, bookings, and local recommendations across different cities and cultures. This app integrates travel planning, local insights, and expense tracking.",
+      "monetization": "Freemium com funcionalidades básicas, plano Pro 7.99USD/mês para acesso offline, alertas de voo e integração com outras apps de viagem.",
+      "theme": "Travel Planning",
+      "trends_context": "[tech] GPT-6.3 Astra\n[tech] Portable Markdown – A PDF Alternative\n[tech] Cosmopolitan v5.0\n[tech] Show HN: I built a retro game console for my kids\n[tech] Jank is being renamed to ClojureNative\n[tech] PostHog got attacked and what we're doing about it\n[tech] OpenFace – A permanent archive for open-source AI models\n[tech] Detecting unreported random number generation in scientific papers",
       "created_at": ""
     }
   ]

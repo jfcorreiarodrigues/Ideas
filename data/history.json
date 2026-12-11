@@ -16116,5 +16116,61 @@
         "created_at": ""
       }
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "generated_at": "2026-12-11T23:59:34+00:00",
+    "trends": [
+      "[tech] GPT-6.3 Astra",
+      "[tech] Portable Markdown – A PDF Alternative",
+      "[tech] Cosmopolitan v5.0",
+      "[tech] Show HN: I built a retro game console for my kids",
+      "[tech] Jank is being renamed to ClojureNative",
+      "[tech] PostHog got attacked and what we're doing about it",
+      "[tech] OpenFace – A permanent archive for open-source AI models",
+      "[tech] Detecting unreported random number generation in scientific papers"
+    ],
+    "ideas": [
+      {
+        "name": "Jank Renamer Pro",
+        "problem": "Developers working with the newly renamed ClojureNative (formerly Jank) need a tool to seamlessly manage code refactoring and renaming across their projects, especially when migrating older codebases. This app simplifies the transition for individual developers and small teams.",
+        "monetization": "SaaS B2B 19USD/mes por utilizador, com desconto para equipas.",
+        "theme": "AI Dev Tools",
+        "trends_context": "[tech] GPT-6.3 Astra\n[tech] Portable Markdown – A PDF Alternative\n[tech] Cosmopolitan v5.0\n[tech] Show HN: I built a retro game console for my kids\n[tech] Jank is being renamed to ClojureNative\n[tech] PostHog got attacked and what we're doing about it\n[tech] OpenFace – A permanent archive for open-source AI models\n[tech] Detecting unreported random number generation in scientific papers",
+        "created_at": ""
+      },
+      {
+        "name": "OpenFace Archive",
+        "problem": "Researchers and developers building with open-source AI models often struggle with version control and long-term accessibility. This app provides a permanent, searchable archive for these models, ensuring reproducibility and collaborative development.",
+        "monetization": "Freemium com limite de armazenamento, plano pago 99USD/ano para acesso ilimitado e features avançadas.",
+        "theme": "Open Source AI",
+        "trends_context": "[tech] GPT-6.3 Astra\n[tech] Portable Markdown – A PDF Alternative\n[tech] Cosmopolitan v5.0\n[tech] Show HN: I built a retro game console for my kids\n[tech] Jank is being renamed to ClojureNative\n[tech] PostHog got attacked and what we're doing about it\n[tech] OpenFace – A permanent archive for open-source AI models\n[tech] Detecting unreported random number generation in scientific papers",
+        "created_at": ""
+      },
+      {
+        "name": "Portable Doc Creator",
+        "problem": "Individuals and small businesses need a lightweight, versatile alternative to PDF for sharing documents that is easily editable and doesn't require heavy software. This app allows users to create and share portable, editable documents from any device.",
+        "monetization": "Freemium com funcionalidades básicas, IAP 2.99USD para templates premium e colaboração em tempo real.",
+        "theme": "Productivity Consumer",
+        "trends_context": "[tech] GPT-6.3 Astra\n[tech] Portable Markdown – A PDF Alternative\n[tech] Cosmopolitan v5.0\n[tech] Show HN: I built a retro game console for my kids\n[tech] Jank is being renamed to ClojureNative\n[tech] PostHog got attacked and what we're doing about it\n[tech] OpenFace – A permanent archive for open-source AI models\n[tech] Detecting unreported random number generation in scientific papers",
+        "created_at": ""
+      },
+      {
+        "name": "Scientific Paper Audit",
+        "problem": "The scientific community needs a reliable method to detect potential issues like unreported random number generation in published papers to ensure research integrity. This tool automates the analysis of scientific papers for statistical anomalies.",
+        "monetization": "SaaS B2B 50USD/mes para instituições de pesquisa e universidades.",
+        "theme": "Research Integrity",
+        "trends_context": "[tech] GPT-6.3 Astra\n[tech] Portable Markdown – A PDF Alternative\n[tech] Cosmopolitan v5.0\n[tech] Show HN: I built a retro game console for my kids\n[tech] Jank is being renamed to ClojureNative\n[tech] PostHog got attacked and what we're doing about it\n[tech] OpenFace – A permanent archive for open-source AI models\n[tech] Detecting unreported random number generation in scientific papers",
+        "created_at": ""
+      },
+      {
+        "name": "Cosmopolitan Planner",
+        "problem": "Frequent travelers and digital nomads need a consolidated platform to manage itineraries, bookings, and local recommendations across different cities and cultures. This app integrates travel planning, local insights, and expense tracking.",
+        "monetization": "Freemium com funcionalidades básicas, plano Pro 7.99USD/mês para acesso offline, alertas de voo e integração com outras apps de viagem.",
+        "theme": "Travel Planning",
+        "trends_context": "[tech] GPT-6.3 Astra\n[tech] Portable Markdown – A PDF Alternative\n[tech] Cosmopolitan v5.0\n[tech] Show HN: I built a retro game console for my kids\n[tech] Jank is being renamed to ClojureNative\n[tech] PostHog got attacked and what we're doing about it\n[tech] OpenFace – A permanent archive for open-source AI models\n[tech] Detecting unreported random number generation in scientific papers",
+        "created_at": ""
+      }
+    ]
   }
 ]
