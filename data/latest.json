@@ -1,63 +1,63 @@
 {
-  "date": "2026-12-12",
-  "generated_at": "2026-12-12T22:48:56+00:00",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T22:23:40+00:00",
   "trends": [
-    "[tech] I found re-used images in Alzheimer's papers",
-    "[tech] The abc conjecture [pdf]",
-    "[tech] OpenAI claims a proof of Schanuel's conjecture [pdf]",
-    "[tech] Zinc: An OCaml Bytecode CPU on FPGA",
-    "[tech] TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-    "[tech] MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
-    "[tech] Acorn Computers co-founder Chris Curry dies aged 80",
-    "[tech] A Brain Tumor Patient's Journey"
+    "[tech] Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+    "[tech] AI is writing the equivalent of the public internet every 15 days",
+    "[tech] Ask HN: What are you working on? (December 2026)",
+    "[tech] AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+    "[tech] Native macOS on OnePlus Pad 2 Pro",
+    "[tech] The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+    "[tech] Consider the Lobster (2004) [pdf]",
+    "[tech] First steps on a new server"
   ],
   "ideas": [
     {
-      "name": "Alzheimer Image Audit",
-      "problem": "Pesquisadores que trabalham com imagens médicas para Alzheimer frequentemente enfrentam a possibilidade de imagens reutilizadas. Esta ferramenta automatiza a detecção de duplicação e inconsistências.",
-      "monetization": "SaaS B2B para instituições de pesquisa e universidades, com planos de assinatura mensais baseados no volume de análise (e.g., 99 USD/mês para 100 análises).",
-      "theme": "Scientific Research",
-      "trends_context": "[tech] I found re-used images in Alzheimer's papers\n[tech] The abc conjecture [pdf]\n[tech] OpenAI claims a proof of Schanuel's conjecture [pdf]\n[tech] Zinc: An OCaml Bytecode CPU on FPGA\n[tech] TableTop-Beamer: Atmospheric projection mapping for tabletop board games\n[tech] MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more\n[tech] Acorn Computers co-founder Chris Curry dies aged 80\n[tech] A Brain Tumor Patient's Journey",
+      "name": "M1 Mac Linux Deployer",
+      "problem": "Para utilizadores de Macs M1/M2/M3 que desejam executar distribuições Linux com suporte Vulkan. Facilita a instalação e configuração.",
+      "monetization": "Compra única de 19.99USD para a ferramenta de deploy.",
+      "theme": "Tech Utility",
+      "trends_context": "[tech] Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release\n[tech] AI is writing the equivalent of the public internet every 15 days\n[tech] Ask HN: What are you working on? (December 2026)\n[tech] AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors\n[tech] Native macOS on OnePlus Pad 2 Pro\n[tech] The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth\n[tech] Consider the Lobster (2004) [pdf]\n[tech] First steps on a new server",
       "created_at": ""
     },
     {
-      "name": "Tabletop Projection Maps",
-      "problem": "Jogadores de board games que buscam imersão buscam soluções fáceis para criar projeções atmosféricas. Este app ajuda a gerar e gerenciar mapas de projeção customizados para jogos de tabuleiro.",
-      "monetization": "Freemium com recursos básicos gratuitos, e uma assinatura premium (4.99 USD/mês) para acesso a bibliotecas de assets, templates avançados e ferramentas de personalização.",
-      "theme": "Gaming Accessories",
-      "trends_context": "[tech] I found re-used images in Alzheimer's papers\n[tech] The abc conjecture [pdf]\n[tech] OpenAI claims a proof of Schanuel's conjecture [pdf]\n[tech] Zinc: An OCaml Bytecode CPU on FPGA\n[tech] TableTop-Beamer: Atmospheric projection mapping for tabletop board games\n[tech] MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more\n[tech] Acorn Computers co-founder Chris Curry dies aged 80\n[tech] A Brain Tumor Patient's Journey",
+      "name": "AI Internet Monitor",
+      "problem": "Empresas e investigadores que precisam de monitorizar a produção de conteúdo gerado por IA na internet para entender tendências e riscos.",
+      "monetization": "SaaS B2B com níveis de preço baseados no volume de dados analisados, a partir de 49USD/mês.",
+      "theme": "AI Content Analysis",
+      "trends_context": "[tech] Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release\n[tech] AI is writing the equivalent of the public internet every 15 days\n[tech] Ask HN: What are you working on? (December 2026)\n[tech] AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors\n[tech] Native macOS on OnePlus Pad 2 Pro\n[tech] The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth\n[tech] Consider the Lobster (2004) [pdf]\n[tech] First steps on a new server",
       "created_at": ""
     },
     {
-      "name": "Acorn History Archive",
-      "problem": "Entusiastas de computação retrô e historiadores da tecnologia buscam uma fonte centralizada de informações sobre a Acorn Computers e seus fundadores. Este app compila artigos, notícias e informações sobre a história da empresa.",
-      "monetization": "Freemium com conteúdo histórico básico. Uma assinatura (2.99 USD/mês) desbloqueia conteúdo exclusivo, entrevistas e acesso a um fórum comunitário para entusiastas.",
-      "theme": "Retro Tech",
-      "trends_context": "[tech] I found re-used images in Alzheimer's papers\n[tech] The abc conjecture [pdf]\n[tech] OpenAI claims a proof of Schanuel's conjecture [pdf]\n[tech] Zinc: An OCaml Bytecode CPU on FPGA\n[tech] TableTop-Beamer: Atmospheric projection mapping for tabletop board games\n[tech] MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more\n[tech] Acorn Computers co-founder Chris Curry dies aged 80\n[tech] A Brain Tumor Patient's Journey",
+      "name": "HDCP Decrypt Helper",
+      "problem": "Entusiastas de media que precisam de contornar proteções HDCP para fins de análise ou backup legal em hardware específico.",
+      "monetization": "Freemium com funcionalidades básicas gratuitas e desbloqueio avançado via compra única de 29.99USD.",
+      "theme": "Media Access Tool",
+      "trends_context": "[tech] Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release\n[tech] AI is writing the equivalent of the public internet every 15 days\n[tech] Ask HN: What are you working on? (December 2026)\n[tech] AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors\n[tech] Native macOS on OnePlus Pad 2 Pro\n[tech] The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth\n[tech] Consider the Lobster (2004) [pdf]\n[tech] First steps on a new server",
       "created_at": ""
     },
     {
-      "name": "Brain Tumor Support",
-      "problem": "Pacientes com tumores cerebrais e seus familiares enfrentam desafios emocionais e informacionais significativos. Este aplicativo oferece um espaço seguro para compartilhar jornadas, encontrar apoio e acessar recursos confiáveis.",
-      "monetization": "Freemium com fóruns comunitários gratuitos. Uma assinatura (7.99 USD/mês) oferece acesso a sessões de Q&A com especialistas, grupos de apoio privados e conteúdo educacional premium.",
-      "theme": "Health Community",
-      "trends_context": "[tech] I found re-used images in Alzheimer's papers\n[tech] The abc conjecture [pdf]\n[tech] OpenAI claims a proof of Schanuel's conjecture [pdf]\n[tech] Zinc: An OCaml Bytecode CPU on FPGA\n[tech] TableTop-Beamer: Atmospheric projection mapping for tabletop board games\n[tech] MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more\n[tech] Acorn Computers co-founder Chris Curry dies aged 80\n[tech] A Brain Tumor Patient's Journey",
+      "name": "Car Cop Spotter",
+      "problem": "Motoristas preocupados em identificar potenciais viaturas disfarçadas da polícia, com base em padrões de sinalização WiFi/Bluetooth.",
+      "monetization": "Freemium com alertas básicos gratuitos e funcionalidades premium (histórico, customização) via IAP de 2.99USD/mês.",
+      "theme": "Consumer Safety",
+      "trends_context": "[tech] Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release\n[tech] AI is writing the equivalent of the public internet every 15 days\n[tech] Ask HN: What are you working on? (December 2026)\n[tech] AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors\n[tech] Native macOS on OnePlus Pad 2 Pro\n[tech] The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth\n[tech] Consider the Lobster (2004) [pdf]\n[tech] First steps on a new server",
       "created_at": ""
     },
     {
-      "name": "WPA3 Security Watch",
-      "problem": "Administradores de rede e profissionais de segurança precisam monitorar ativamente vulnerabilidades em drivers de Wi-Fi, como as do MediaTek, para proteger suas redes. Este app fornece alertas e análises sobre falhas de segurança emergentes.",
-      "monetization": "SaaS B2B com planos de assinatura baseados no número de dispositivos monitorados e nível de alerta (e.g., 199 USD/mês para pequenas empresas).",
-      "theme": "Network Security",
-      "trends_context": "[tech] I found re-used images in Alzheimer's papers\n[tech] The abc conjecture [pdf]\n[tech] OpenAI claims a proof of Schanuel's conjecture [pdf]\n[tech] Zinc: An OCaml Bytecode CPU on FPGA\n[tech] TableTop-Beamer: Atmospheric projection mapping for tabletop board games\n[tech] MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more\n[tech] Acorn Computers co-founder Chris Curry dies aged 80\n[tech] A Brain Tumor Patient's Journey",
+      "name": "Server First Steps",
+      "problem": "Novos administradores de sistemas que necessitam de orientação passo-a-passo para configurar um novo servidor de forma segura e eficiente.",
+      "monetization": "SaaS com tutoriais e check-lists premium por 9.99USD/mês ou compra de pacotes de configuração guiada.",
+      "theme": "DevOps Assistant",
+      "trends_context": "[tech] Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release\n[tech] AI is writing the equivalent of the public internet every 15 days\n[tech] Ask HN: What are you working on? (December 2026)\n[tech] AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors\n[tech] Native macOS on OnePlus Pad 2 Pro\n[tech] The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth\n[tech] Consider the Lobster (2004) [pdf]\n[tech] First steps on a new server",
       "created_at": ""
     },
     {
-      "name": "Abstract Math Explorer",
-      "problem": "Estudantes e pesquisadores de matemática avançada, como a conjectura abc ou Schanuel, buscam recursos visuais e explicativos para entender conceitos complexos. Este app oferece visualizações interativas e resumos de artigos científicos.",
-      "monetization": "Assinatura anual para acesso completo (49 USD/ano), com opções de compra de módulos específicos de conceitos matemáticos (e.g., 9.99 USD por módulo).",
-      "theme": "Education Tech",
-      "trends_context": "[tech] I found re-used images in Alzheimer's papers\n[tech] The abc conjecture [pdf]\n[tech] OpenAI claims a proof of Schanuel's conjecture [pdf]\n[tech] Zinc: An OCaml Bytecode CPU on FPGA\n[tech] TableTop-Beamer: Atmospheric projection mapping for tabletop board games\n[tech] MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more\n[tech] Acorn Computers co-founder Chris Curry dies aged 80\n[tech] A Brain Tumor Patient's Journey",
+      "name": "Public Internet Auditor",
+      "problem": "Empresas de marketing e analistas de dados que precisam de ferramentas para rastrear e auditar o volume e a natureza do conteúdo gerado por IA na internet.",
+      "monetization": "SaaS B2B com relatórios customizáveis e acesso a APIs, a partir de 199USD/mês.",
+      "theme": "AI Trend Analysis",
+      "trends_context": "[tech] Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release\n[tech] AI is writing the equivalent of the public internet every 15 days\n[tech] Ask HN: What are you working on? (December 2026)\n[tech] AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors\n[tech] Native macOS on OnePlus Pad 2 Pro\n[tech] The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth\n[tech] Consider the Lobster (2004) [pdf]\n[tech] First steps on a new server",
       "created_at": ""
     }
   ]

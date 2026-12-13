@@ -16236,5 +16236,69 @@
         "created_at": ""
       }
     ]
+  },
+  {
+    "date": "2026-12-13",
+    "generated_at": "2026-12-13T22:23:40+00:00",
+    "trends": [
+      "[tech] Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "[tech] AI is writing the equivalent of the public internet every 15 days",
+      "[tech] Ask HN: What are you working on? (December 2026)",
+      "[tech] AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "[tech] Native macOS on OnePlus Pad 2 Pro",
+      "[tech] The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+      "[tech] Consider the Lobster (2004) [pdf]",
+      "[tech] First steps on a new server"
+    ],
+    "ideas": [
+      {
+        "name": "M1 Mac Linux Deployer",
+        "problem": "Para utilizadores de Macs M1/M2/M3 que desejam executar distribuições Linux com suporte Vulkan. Facilita a instalação e configuração.",
+        "monetization": "Compra única de 19.99USD para a ferramenta de deploy.",
+        "theme": "Tech Utility",
+        "trends_context": "[tech] Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release\n[tech] AI is writing the equivalent of the public internet every 15 days\n[tech] Ask HN: What are you working on? (December 2026)\n[tech] AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors\n[tech] Native macOS on OnePlus Pad 2 Pro\n[tech] The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth\n[tech] Consider the Lobster (2004) [pdf]\n[tech] First steps on a new server",
+        "created_at": ""
+      },
+      {
+        "name": "AI Internet Monitor",
+        "problem": "Empresas e investigadores que precisam de monitorizar a produção de conteúdo gerado por IA na internet para entender tendências e riscos.",
+        "monetization": "SaaS B2B com níveis de preço baseados no volume de dados analisados, a partir de 49USD/mês.",
+        "theme": "AI Content Analysis",
+        "trends_context": "[tech] Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release\n[tech] AI is writing the equivalent of the public internet every 15 days\n[tech] Ask HN: What are you working on? (December 2026)\n[tech] AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors\n[tech] Native macOS on OnePlus Pad 2 Pro\n[tech] The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth\n[tech] Consider the Lobster (2004) [pdf]\n[tech] First steps on a new server",
+        "created_at": ""
+      },
+      {
+        "name": "HDCP Decrypt Helper",
+        "problem": "Entusiastas de media que precisam de contornar proteções HDCP para fins de análise ou backup legal em hardware específico.",
+        "monetization": "Freemium com funcionalidades básicas gratuitas e desbloqueio avançado via compra única de 29.99USD.",
+        "theme": "Media Access Tool",
+        "trends_context": "[tech] Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release\n[tech] AI is writing the equivalent of the public internet every 15 days\n[tech] Ask HN: What are you working on? (December 2026)\n[tech] AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors\n[tech] Native macOS on OnePlus Pad 2 Pro\n[tech] The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth\n[tech] Consider the Lobster (2004) [pdf]\n[tech] First steps on a new server",
+        "created_at": ""
+      },
+      {
+        "name": "Car Cop Spotter",
+        "problem": "Motoristas preocupados em identificar potenciais viaturas disfarçadas da polícia, com base em padrões de sinalização WiFi/Bluetooth.",
+        "monetization": "Freemium com alertas básicos gratuitos e funcionalidades premium (histórico, customização) via IAP de 2.99USD/mês.",
+        "theme": "Consumer Safety",
+        "trends_context": "[tech] Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release\n[tech] AI is writing the equivalent of the public internet every 15 days\n[tech] Ask HN: What are you working on? (December 2026)\n[tech] AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors\n[tech] Native macOS on OnePlus Pad 2 Pro\n[tech] The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth\n[tech] Consider the Lobster (2004) [pdf]\n[tech] First steps on a new server",
+        "created_at": ""
+      },
+      {
+        "name": "Server First Steps",
+        "problem": "Novos administradores de sistemas que necessitam de orientação passo-a-passo para configurar um novo servidor de forma segura e eficiente.",
+        "monetization": "SaaS com tutoriais e check-lists premium por 9.99USD/mês ou compra de pacotes de configuração guiada.",
+        "theme": "DevOps Assistant",
+        "trends_context": "[tech] Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release\n[tech] AI is writing the equivalent of the public internet every 15 days\n[tech] Ask HN: What are you working on? (December 2026)\n[tech] AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors\n[tech] Native macOS on OnePlus Pad 2 Pro\n[tech] The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth\n[tech] Consider the Lobster (2004) [pdf]\n[tech] First steps on a new server",
+        "created_at": ""
+      },
+      {
+        "name": "Public Internet Auditor",
+        "problem": "Empresas de marketing e analistas de dados que precisam de ferramentas para rastrear e auditar o volume e a natureza do conteúdo gerado por IA na internet.",
+        "monetization": "SaaS B2B com relatórios customizáveis e acesso a APIs, a partir de 199USD/mês.",
+        "theme": "AI Trend Analysis",
+        "trends_context": "[tech] Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release\n[tech] AI is writing the equivalent of the public internet every 15 days\n[tech] Ask HN: What are you working on? (December 2026)\n[tech] AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors\n[tech] Native macOS on OnePlus Pad 2 Pro\n[tech] The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth\n[tech] Consider the Lobster (2004) [pdf]\n[tech] First steps on a new server",
+        "created_at": ""
+      }
+    ]
   }
 ]
