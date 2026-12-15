@@ -16300,5 +16300,69 @@
         "created_at": ""
       }
     ]
+  },
+  {
+    "date": "2026-12-15",
+    "generated_at": "2026-12-15T02:57:56+00:00",
+    "trends": [
+      "[tech] GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "[tech] Skydive",
+      "[tech] DeepSeek-v4.1-Flash-1214",
+      "[tech] Technical Review at Oxide",
+      "[tech] MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+      "[tech] Unauthorized access to the information system of France's Ministry of Finance",
+      "[tech] Gemini Agent",
+      "[tech] No home"
+    ],
+    "ideas": [
+      {
+        "name": "Mac Motion Typing",
+        "problem": "Utilizadores de Mac preocupados com a privacidade podem querer detetar e ser alertados sobre possíveis leituras de teclas através de sensores de movimento do dispositivo. Ajuda a manter a consciência de segurança em tempo real.",
+        "monetization": "Freemium com recurso premium de histórico de eventos por 2.99USD/mes.",
+        "theme": "Consumer Privacy",
+        "trends_context": "[tech] GPT-6.3 Astra is a beast at video creation and 3D modeling\n[tech] Skydive\n[tech] DeepSeek-v4.1-Flash-1214\n[tech] Technical Review at Oxide\n[tech] MacBooks can feel what you type: read keystrokes from the built-in motion sensor\n[tech] Unauthorized access to the information system of France's Ministry of Finance\n[tech] Gemini Agent\n[tech] No home",
+        "created_at": ""
+      },
+      {
+        "name": "Gemini Agent Companion",
+        "problem": "Indivíduos e pequenas equipas que usam múltiplos Gemini Agents precisam de uma interface unificada para gerir fluxos de trabalho, monitorizar progresso e otimizar tarefas complexas. Reduz a fragmentação e aumenta a eficiência.",
+        "monetization": "SaaS B2B, 19.99USD/mes por equipa até 5 utilizadores.",
+        "theme": "AI Productivity",
+        "trends_context": "[tech] GPT-6.3 Astra is a beast at video creation and 3D modeling\n[tech] Skydive\n[tech] DeepSeek-v4.1-Flash-1214\n[tech] Technical Review at Oxide\n[tech] MacBooks can feel what you type: read keystrokes from the built-in motion sensor\n[tech] Unauthorized access to the information system of France's Ministry of Finance\n[tech] Gemini Agent\n[tech] No home",
+        "created_at": ""
+      },
+      {
+        "name": "DeepSeek Flash AI",
+        "problem": "Desenvolvedores que trabalham com modelos de linguagem grandes e complexos como o DeepSeek-v4.1-Flash-1214 precisam de uma ferramenta para otimizar o desempenho e os custos de inferência em tempo real. Permite a implantação mais económica de modelos potentes.",
+        "monetization": "SaaS B2B, modelo de créditos por uso de computação, a partir de 0.01USD por milhão de tokens.",
+        "theme": "AI Dev Tools",
+        "trends_context": "[tech] GPT-6.3 Astra is a beast at video creation and 3D modeling\n[tech] Skydive\n[tech] DeepSeek-v4.1-Flash-1214\n[tech] Technical Review at Oxide\n[tech] MacBooks can feel what you type: read keystrokes from the built-in motion sensor\n[tech] Unauthorized access to the information system of France's Ministry of Finance\n[tech] Gemini Agent\n[tech] No home",
+        "created_at": ""
+      },
+      {
+        "name": "Astra Video Creator",
+        "problem": "Criadores de conteúdo e pequenas empresas que precisam de gerar vídeos e modelos 3D de alta qualidade rapidamente. O GPT-6.3 Astra oferece capacidades avançadas, e esta app facilita a integração e o controlo do processo.",
+        "monetization": "Freemium com créditos de geração, planos pagos a partir de 19.99USD/mês para mais créditos e recursos avançados.",
+        "theme": "Creator Economy",
+        "trends_context": "[tech] GPT-6.3 Astra is a beast at video creation and 3D modeling\n[tech] Skydive\n[tech] DeepSeek-v4.1-Flash-1214\n[tech] Technical Review at Oxide\n[tech] MacBooks can feel what you type: read keystrokes from the built-in motion sensor\n[tech] Unauthorized access to the information system of France's Ministry of Finance\n[tech] Gemini Agent\n[tech] No home",
+        "created_at": ""
+      },
+      {
+        "name": "Skydive Planner Pro",
+        "problem": "Paracaidistas amadores e profissionais necessitam de uma ferramenta para planear saltos, calcular trajetórias de voo, gerir equipamentos e analisar dados de performance pós-salto. Melhora a segurança e a experiência de cada salto.",
+        "monetization": "Assinatura anual de 49.99USD com acesso a todas as funcionalidades e atualizações de mapas.",
+        "theme": "Niche Hobby",
+        "trends_context": "[tech] GPT-6.3 Astra is a beast at video creation and 3D modeling\n[tech] Skydive\n[tech] DeepSeek-v4.1-Flash-1214\n[tech] Technical Review at Oxide\n[tech] MacBooks can feel what you type: read keystrokes from the built-in motion sensor\n[tech] Unauthorized access to the information system of France's Ministry of Finance\n[tech] Gemini Agent\n[tech] No home",
+        "created_at": ""
+      },
+      {
+        "name": "France Finance Watch",
+        "problem": "Cidadãos preocupados com a segurança de informações financeiras governamentais na França, após incidentes de acesso não autorizado. Fornece alertas e informações consolidadas sobre a postura de segurança.",
+        "monetization": "Freemium com alertas básicos, assinatura premium de 3.99USD/mês para análises aprofundadas e relatórios de risco.",
+        "theme": "Cybersecurity Consumer",
+        "trends_context": "[tech] GPT-6.3 Astra is a beast at video creation and 3D modeling\n[tech] Skydive\n[tech] DeepSeek-v4.1-Flash-1214\n[tech] Technical Review at Oxide\n[tech] MacBooks can feel what you type: read keystrokes from the built-in motion sensor\n[tech] Unauthorized access to the information system of France's Ministry of Finance\n[tech] Gemini Agent\n[tech] No home",
+        "created_at": ""
+      }
+    ]
   }
 ]
