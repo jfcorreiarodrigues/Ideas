@@ -16476,5 +16476,61 @@
         "created_at": ""
       }
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "generated_at": "2026-12-17T13:52:57+00:00",
+    "trends": [
+      "[tech] Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "[tech] The end of Anna's Archive",
+      "[tech] Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+      "[tech] Own Your Phone",
+      "[tech] 2027 is prime year",
+      "[tech] Windscribe Is Leaving Canada",
+      "[tech] Linux privilege escalation on every kernel from v4.20",
+      "[tech] Typography of Neon Genesis Evangelion (2019)"
+    ],
+    "ideas": [
+      {
+        "name": "Private Data Guardian",
+        "problem": "Utilizadores preocupados com a nova legislação de privacidade de dados e com a potencial saída de empresas do Canadá precisam de uma ferramenta para gerir e proteger os seus dados pessoais de forma proativa. Ajuda a monitorizar a pegada digital e a alertar sobre acessos não autorizados.",
+        "monetization": "Freemium com funcionalidades avançadas de monitorização e relatórios por 7.99USD/mês.",
+        "theme": "Digital Privacy Consumer",
+        "trends_context": "[tech] Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving\n[tech] The end of Anna's Archive\n[tech] Opus5.5 safeguards trigger when asking about Huawei GPU and local models\n[tech] Own Your Phone\n[tech] 2027 is prime year\n[tech] Windscribe Is Leaving Canada\n[tech] Linux privilege escalation on every kernel from v4.20\n[tech] Typography of Neon Genesis Evangelion (2019)",
+        "created_at": ""
+      },
+      {
+        "name": "Linux Kernel Monitor",
+        "problem": "Administradores de sistemas e developers que utilizam Linux precisam de uma forma eficiente de detetar e mitigar vulnerabilidades de escalonamento de privilégios em diferentes versões do kernel, especialmente as mais recentes e as que permanecem em uso.",
+        "monetization": "SaaS B2B com planos a partir de 49USD/mês para pequenas equipas, com funcionalidades de alertas em tempo real e relatórios de conformidade.",
+        "theme": "Tech Security Professional",
+        "trends_context": "[tech] Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving\n[tech] The end of Anna's Archive\n[tech] Opus5.5 safeguards trigger when asking about Huawei GPU and local models\n[tech] Own Your Phone\n[tech] 2027 is prime year\n[tech] Windscribe Is Leaving Canada\n[tech] Linux privilege escalation on every kernel from v4.20\n[tech] Typography of Neon Genesis Evangelion (2019)",
+        "created_at": ""
+      },
+      {
+        "name": "Local Model Security",
+        "problem": "Desenvolvedores que trabalham com modelos de IA locais precisam de garantir que certas consultas ou interações com o modelo não acionam salvaguardas inesperadas ou revelam informações sensíveis sobre hardware ou configurações de modelo.",
+        "monetization": "Licença única de 99USD para a ferramenta de depuração e otimização de salvaguardas para modelos locais.",
+        "theme": "AI Developer Tools",
+        "trends_context": "[tech] Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving\n[tech] The end of Anna's Archive\n[tech] Opus5.5 safeguards trigger when asking about Huawei GPU and local models\n[tech] Own Your Phone\n[tech] 2027 is prime year\n[tech] Windscribe Is Leaving Canada\n[tech] Linux privilege escalation on every kernel from v4.20\n[tech] Typography of Neon Genesis Evangelion (2019)",
+        "created_at": ""
+      },
+      {
+        "name": "Retro Font Showcase",
+        "problem": "Entusiastas de design e fãs de cultura pop procuram uma forma de explorar e utilizar tipografias icónicas de séries de animação clássicas, como Neon Genesis Evangelion, para projetos pessoais ou de pequena escala.",
+        "monetization": "Freemium com acesso a um conjunto limitado de fontes, com opção de compra de pacotes de fontes premium por 9.99USD cada.",
+        "theme": "Design Consumer",
+        "trends_context": "[tech] Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving\n[tech] The end of Anna's Archive\n[tech] Opus5.5 safeguards trigger when asking about Huawei GPU and local models\n[tech] Own Your Phone\n[tech] 2027 is prime year\n[tech] Windscribe Is Leaving Canada\n[tech] Linux privilege escalation on every kernel from v4.20\n[tech] Typography of Neon Genesis Evangelion (2019)",
+        "created_at": ""
+      },
+      {
+        "name": "Own Device Manager",
+        "problem": "Indivíduos que desejam ter um controlo total sobre os seus dispositivos móveis, evitando a dependência de ecossistemas fechados e querendo garantir a privacidade e segurança dos seus dados, precisam de uma plataforma que facilite a gestão, atualização e segurança do seu próprio hardware.",
+        "monetization": "Serviço de consultoria e ferramentas digitais por 29.99USD/mês para orientação e scripts de personalização de dispositivos.",
+        "theme": "Personal Tech Management",
+        "trends_context": "[tech] Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving\n[tech] The end of Anna's Archive\n[tech] Opus5.5 safeguards trigger when asking about Huawei GPU and local models\n[tech] Own Your Phone\n[tech] 2027 is prime year\n[tech] Windscribe Is Leaving Canada\n[tech] Linux privilege escalation on every kernel from v4.20\n[tech] Typography of Neon Genesis Evangelion (2019)",
+        "created_at": ""
+      }
+    ]
   }
 ]
