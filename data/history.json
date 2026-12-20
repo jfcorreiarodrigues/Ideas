@@ -16652,5 +16652,69 @@
         "created_at": ""
       }
     ]
+  },
+  {
+    "date": "2026-12-20",
+    "generated_at": "2026-12-20T12:57:00+00:00",
+    "trends": [
+      "[tech] Block Anthropic traffic from your websites",
+      "[tech] Show HN: A web browser for going down rabbit holes",
+      "[tech] TypeScript's new Content Mapper API is a big deal",
+      "[tech] We Still Need to Memorise",
+      "[tech] The reconstructed Simula 1986 standard is now available",
+      "[tech] Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+      "[tech] Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "[tech] Show HN: Supergif – Rethinking GIF compression 38 years later"
+    ],
+    "ideas": [
+      {
+        "name": "Web Dive Navigator",
+        "problem": "Usuários que se aprofundam em tópicos online perdem o rastro de informações e links. Esta ferramenta ajuda a organizar e revisitar conteúdos explorados em 'rabbit holes' de pesquisa, conectando-os de forma visual.",
+        "monetization": "Freemium com plano Pro de $5/mês para recursos avançados de visualização e exportação.",
+        "theme": "Productivity",
+        "trends_context": "[tech] Block Anthropic traffic from your websites\n[tech] Show HN: A web browser for going down rabbit holes\n[tech] TypeScript's new Content Mapper API is a big deal\n[tech] We Still Need to Memorise\n[tech] The reconstructed Simula 1986 standard is now available\n[tech] Show HN: Tiny Camera with Lidar and SLAM for drones and robots\n[tech] Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code\n[tech] Show HN: Supergif – Rethinking GIF compression 38 years later",
+        "created_at": ""
+      },
+      {
+        "name": "Simula Legacy Archive",
+        "problem": "Desenvolvedores e entusiastas de computação antiga precisam acessar e experimentar com linguagens históricas como Simula. Este aplicativo oferece um ambiente virtualizado e documentação para explorar o Simula 1986.",
+        "monetization": "Compra única de $19.99 para acesso à plataforma e recursos históricos.",
+        "theme": "Developer Tools",
+        "trends_context": "[tech] Block Anthropic traffic from your websites\n[tech] Show HN: A web browser for going down rabbit holes\n[tech] TypeScript's new Content Mapper API is a big deal\n[tech] We Still Need to Memorise\n[tech] The reconstructed Simula 1986 standard is now available\n[tech] Show HN: Tiny Camera with Lidar and SLAM for drones and robots\n[tech] Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code\n[tech] Show HN: Supergif – Rethinking GIF compression 38 years later",
+        "created_at": ""
+      },
+      {
+        "name": "Drone Lidar Mapper",
+        "problem": "Pequenos negócios e hobbystas que usam drones para mapeamento ou robótica precisam de soluções de escaneamento acessíveis. Um aplicativo mobile que integra dados de Lidar e SLAM para criar modelos 3D detalhados.",
+        "monetization": "SaaS B2B de $30/mês por licença de uso profissional, com um plano gratuito para uso pessoal limitado.",
+        "theme": "Small Business Ops",
+        "trends_context": "[tech] Block Anthropic traffic from your websites\n[tech] Show HN: A web browser for going down rabbit holes\n[tech] TypeScript's new Content Mapper API is a big deal\n[tech] We Still Need to Memorise\n[tech] The reconstructed Simula 1986 standard is now available\n[tech] Show HN: Tiny Camera with Lidar and SLAM for drones and robots\n[tech] Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code\n[tech] Show HN: Supergif – Rethinking GIF compression 38 years later",
+        "created_at": ""
+      },
+      {
+        "name": "GIF Compression Reimagined",
+        "problem": "Criadores de conteúdo buscam otimizar o tamanho de GIFs para web e redes sociais sem perder qualidade. Uma ferramenta que aplica técnicas modernas de compressão a GIFs existentes, similar a como se repensou a compressão há décadas.",
+        "monetization": "Freemium com pacotes de compressão premium a partir de $2.99 por lote.",
+        "theme": "Creator Economy",
+        "trends_context": "[tech] Block Anthropic traffic from your websites\n[tech] Show HN: A web browser for going down rabbit holes\n[tech] TypeScript's new Content Mapper API is a big deal\n[tech] We Still Need to Memorise\n[tech] The reconstructed Simula 1986 standard is now available\n[tech] Show HN: Tiny Camera with Lidar and SLAM for drones and robots\n[tech] Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code\n[tech] Show HN: Supergif – Rethinking GIF compression 38 years later",
+        "created_at": ""
+      },
+      {
+        "name": "Anthropic Traffic Blocker",
+        "problem": "Websites que não desejam ter seu conteúdo indexado ou acessado por modelos de IA específicos, como os da Anthropic, precisam de uma forma fácil de implementar essa restrição. Uma ferramenta que gera e gerencia automaticamente regras de bloqueio de tráfego.",
+        "monetization": "SaaS B2B $15/mês por domínio, com planos de volume para agências.",
+        "theme": "Webmaster Tools",
+        "trends_context": "[tech] Block Anthropic traffic from your websites\n[tech] Show HN: A web browser for going down rabbit holes\n[tech] TypeScript's new Content Mapper API is a big deal\n[tech] We Still Need to Memorise\n[tech] The reconstructed Simula 1986 standard is now available\n[tech] Show HN: Tiny Camera with Lidar and SLAM for drones and robots\n[tech] Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code\n[tech] Show HN: Supergif – Rethinking GIF compression 38 years later",
+        "created_at": ""
+      },
+      {
+        "name": "Type Safety Assistant",
+        "problem": "Desenvolvedores TypeScript enfrentam complexidade com APIs como Content Mapper, necessitando de ferramentas para entender e aplicar padrões de segurança de tipo. Um assistente que sugere e valida o uso dessas APIs para evitar erros.",
+        "monetization": "Freemium com plano de assinatura de $9/mês para recursos avançados de análise e sugestões de código.",
+        "theme": "Developer Tools",
+        "trends_context": "[tech] Block Anthropic traffic from your websites\n[tech] Show HN: A web browser for going down rabbit holes\n[tech] TypeScript's new Content Mapper API is a big deal\n[tech] We Still Need to Memorise\n[tech] The reconstructed Simula 1986 standard is now available\n[tech] Show HN: Tiny Camera with Lidar and SLAM for drones and robots\n[tech] Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code\n[tech] Show HN: Supergif – Rethinking GIF compression 38 years later",
+        "created_at": ""
+      }
+    ]
   }
 ]

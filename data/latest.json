@@ -1,55 +1,63 @@
 {
-  "date": "2026-12-19",
-  "generated_at": "2026-12-19T12:51:38+00:00",
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T12:57:00+00:00",
   "trends": [
-    "[tech] Wix refunded my com domain transfer, locked my account, and now claims ownership",
-    "[tech] What Happened to 3dfx",
-    "[tech] Anna's Archive Torrent Swarm Triage",
-    "[tech] Muse Glimmer 1.5",
-    "[tech] Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
-    "[tech] PureDarwin 2026.12: A Fresh Start",
-    "[tech] The Missing IBM Slides",
-    "[tech] GTA VI Now Playable at 30 FPS on Linux"
+    "[tech] Block Anthropic traffic from your websites",
+    "[tech] Show HN: A web browser for going down rabbit holes",
+    "[tech] TypeScript's new Content Mapper API is a big deal",
+    "[tech] We Still Need to Memorise",
+    "[tech] The reconstructed Simula 1986 standard is now available",
+    "[tech] Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+    "[tech] Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+    "[tech] Show HN: Supergif – Rethinking GIF compression 38 years later"
   ],
   "ideas": [
     {
-      "name": "Game Performance Analyzer",
-      "problem": "Gamers on Linux, especially those with newer hardware like M5 Max MacBooks, struggle to find reliable information and tools to optimize game performance. This app provides detailed benchmarks, driver compatibility checks, and community-sourced tweak guides for specific hardware and game combinations.",
-      "monetization": "Freemium with advanced analytics and community features behind a subscription (e.g., $5/month) or one-time purchase for pro features ($20).",
-      "theme": "Gaming Tech",
-      "trends_context": "[tech] Wix refunded my com domain transfer, locked my account, and now claims ownership\n[tech] What Happened to 3dfx\n[tech] Anna's Archive Torrent Swarm Triage\n[tech] Muse Glimmer 1.5\n[tech] Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook\n[tech] PureDarwin 2026.12: A Fresh Start\n[tech] The Missing IBM Slides\n[tech] GTA VI Now Playable at 30 FPS on Linux",
-      "created_at": ""
-    },
-    {
-      "name": "Digital Asset Recovery",
-      "problem": "Users like the one experiencing Wix account lockouts and domain transfer issues need a safe, guided process to recover lost or inaccessible digital assets and accounts. This service offers step-by-step recovery guides, expert consultations for complex cases, and tools to manage digital legacies.",
-      "monetization": "Tiered service model: basic guides (free), guided recovery (one-time fee per case, e.g., $50-$200 depending on complexity), and premium support/consultation ($100/hour).",
-      "theme": "Tech Consumer",
-      "trends_context": "[tech] Wix refunded my com domain transfer, locked my account, and now claims ownership\n[tech] What Happened to 3dfx\n[tech] Anna's Archive Torrent Swarm Triage\n[tech] Muse Glimmer 1.5\n[tech] Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook\n[tech] PureDarwin 2026.12: A Fresh Start\n[tech] The Missing IBM Slides\n[tech] GTA VI Now Playable at 30 FPS on Linux",
-      "created_at": ""
-    },
-    {
-      "name": "Retro Hardware Emulator",
-      "problem": "Enthusiasts of vintage computing and gaming, reminiscent of the 3dfx era, want to relive experiences on modern hardware but face compatibility and setup challenges. This platform offers curated emulators for classic systems, pre-configured ROMs (legally sourced or user-provided), and a community for sharing settings and tips.",
-      "monetization": "Subscription for access to a larger library of emulators and curated content ($7/month), or a one-time purchase for an 'all-access' pack ($50).",
-      "theme": "Retro Tech",
-      "trends_context": "[tech] Wix refunded my com domain transfer, locked my account, and now claims ownership\n[tech] What Happened to 3dfx\n[tech] Anna's Archive Torrent Swarm Triage\n[tech] Muse Glimmer 1.5\n[tech] Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook\n[tech] PureDarwin 2026.12: A Fresh Start\n[tech] The Missing IBM Slides\n[tech] GTA VI Now Playable at 30 FPS on Linux",
-      "created_at": ""
-    },
-    {
-      "name": "Open Source Project Triage",
-      "problem": "Maintaining and contributing to large open-source projects, like those managing torrent swarm data, can be overwhelming for developers and users alike. This tool helps project maintainers prioritize bugs and feature requests, and assists users in identifying active issues and understanding project health. Inspired by discussions around 'Anna's Archive Torrent Swarm Triage'.",
-      "monetization": "SaaS for project maintainers (e.g., $10/month for small projects, scaled up for larger ones), and free for contributors/users with optional 'sponsor a feature' donations.",
-      "theme": "Open Source Support",
-      "trends_context": "[tech] Wix refunded my com domain transfer, locked my account, and now claims ownership\n[tech] What Happened to 3dfx\n[tech] Anna's Archive Torrent Swarm Triage\n[tech] Muse Glimmer 1.5\n[tech] Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook\n[tech] PureDarwin 2026.12: A Fresh Start\n[tech] The Missing IBM Slides\n[tech] GTA VI Now Playable at 30 FPS on Linux",
-      "created_at": ""
-    },
-    {
-      "name": "Personal Knowledge Archive",
-      "problem": "Individuals accumulate vast amounts of digital information (notes, research, articles). This app provides an intelligent, searchable, and cross-referenced personal knowledge management system, going beyond simple note-taking. Inspired by the idea of 'The Missing IBM Slides' as a lost trove of knowledge.",
-      "monetization": "Freemium model with a limit on stored items/features, and a premium subscription for unlimited storage, advanced search, and AI-powered summarization ($6/month).",
+      "name": "Web Dive Navigator",
+      "problem": "Usuários que se aprofundam em tópicos online perdem o rastro de informações e links. Esta ferramenta ajuda a organizar e revisitar conteúdos explorados em 'rabbit holes' de pesquisa, conectando-os de forma visual.",
+      "monetization": "Freemium com plano Pro de $5/mês para recursos avançados de visualização e exportação.",
       "theme": "Productivity",
-      "trends_context": "[tech] Wix refunded my com domain transfer, locked my account, and now claims ownership\n[tech] What Happened to 3dfx\n[tech] Anna's Archive Torrent Swarm Triage\n[tech] Muse Glimmer 1.5\n[tech] Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook\n[tech] PureDarwin 2026.12: A Fresh Start\n[tech] The Missing IBM Slides\n[tech] GTA VI Now Playable at 30 FPS on Linux",
+      "trends_context": "[tech] Block Anthropic traffic from your websites\n[tech] Show HN: A web browser for going down rabbit holes\n[tech] TypeScript's new Content Mapper API is a big deal\n[tech] We Still Need to Memorise\n[tech] The reconstructed Simula 1986 standard is now available\n[tech] Show HN: Tiny Camera with Lidar and SLAM for drones and robots\n[tech] Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code\n[tech] Show HN: Supergif – Rethinking GIF compression 38 years later",
+      "created_at": ""
+    },
+    {
+      "name": "Simula Legacy Archive",
+      "problem": "Desenvolvedores e entusiastas de computação antiga precisam acessar e experimentar com linguagens históricas como Simula. Este aplicativo oferece um ambiente virtualizado e documentação para explorar o Simula 1986.",
+      "monetization": "Compra única de $19.99 para acesso à plataforma e recursos históricos.",
+      "theme": "Developer Tools",
+      "trends_context": "[tech] Block Anthropic traffic from your websites\n[tech] Show HN: A web browser for going down rabbit holes\n[tech] TypeScript's new Content Mapper API is a big deal\n[tech] We Still Need to Memorise\n[tech] The reconstructed Simula 1986 standard is now available\n[tech] Show HN: Tiny Camera with Lidar and SLAM for drones and robots\n[tech] Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code\n[tech] Show HN: Supergif – Rethinking GIF compression 38 years later",
+      "created_at": ""
+    },
+    {
+      "name": "Drone Lidar Mapper",
+      "problem": "Pequenos negócios e hobbystas que usam drones para mapeamento ou robótica precisam de soluções de escaneamento acessíveis. Um aplicativo mobile que integra dados de Lidar e SLAM para criar modelos 3D detalhados.",
+      "monetization": "SaaS B2B de $30/mês por licença de uso profissional, com um plano gratuito para uso pessoal limitado.",
+      "theme": "Small Business Ops",
+      "trends_context": "[tech] Block Anthropic traffic from your websites\n[tech] Show HN: A web browser for going down rabbit holes\n[tech] TypeScript's new Content Mapper API is a big deal\n[tech] We Still Need to Memorise\n[tech] The reconstructed Simula 1986 standard is now available\n[tech] Show HN: Tiny Camera with Lidar and SLAM for drones and robots\n[tech] Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code\n[tech] Show HN: Supergif – Rethinking GIF compression 38 years later",
+      "created_at": ""
+    },
+    {
+      "name": "GIF Compression Reimagined",
+      "problem": "Criadores de conteúdo buscam otimizar o tamanho de GIFs para web e redes sociais sem perder qualidade. Uma ferramenta que aplica técnicas modernas de compressão a GIFs existentes, similar a como se repensou a compressão há décadas.",
+      "monetization": "Freemium com pacotes de compressão premium a partir de $2.99 por lote.",
+      "theme": "Creator Economy",
+      "trends_context": "[tech] Block Anthropic traffic from your websites\n[tech] Show HN: A web browser for going down rabbit holes\n[tech] TypeScript's new Content Mapper API is a big deal\n[tech] We Still Need to Memorise\n[tech] The reconstructed Simula 1986 standard is now available\n[tech] Show HN: Tiny Camera with Lidar and SLAM for drones and robots\n[tech] Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code\n[tech] Show HN: Supergif – Rethinking GIF compression 38 years later",
+      "created_at": ""
+    },
+    {
+      "name": "Anthropic Traffic Blocker",
+      "problem": "Websites que não desejam ter seu conteúdo indexado ou acessado por modelos de IA específicos, como os da Anthropic, precisam de uma forma fácil de implementar essa restrição. Uma ferramenta que gera e gerencia automaticamente regras de bloqueio de tráfego.",
+      "monetization": "SaaS B2B $15/mês por domínio, com planos de volume para agências.",
+      "theme": "Webmaster Tools",
+      "trends_context": "[tech] Block Anthropic traffic from your websites\n[tech] Show HN: A web browser for going down rabbit holes\n[tech] TypeScript's new Content Mapper API is a big deal\n[tech] We Still Need to Memorise\n[tech] The reconstructed Simula 1986 standard is now available\n[tech] Show HN: Tiny Camera with Lidar and SLAM for drones and robots\n[tech] Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code\n[tech] Show HN: Supergif – Rethinking GIF compression 38 years later",
+      "created_at": ""
+    },
+    {
+      "name": "Type Safety Assistant",
+      "problem": "Desenvolvedores TypeScript enfrentam complexidade com APIs como Content Mapper, necessitando de ferramentas para entender e aplicar padrões de segurança de tipo. Um assistente que sugere e valida o uso dessas APIs para evitar erros.",
+      "monetization": "Freemium com plano de assinatura de $9/mês para recursos avançados de análise e sugestões de código.",
+      "theme": "Developer Tools",
+      "trends_context": "[tech] Block Anthropic traffic from your websites\n[tech] Show HN: A web browser for going down rabbit holes\n[tech] TypeScript's new Content Mapper API is a big deal\n[tech] We Still Need to Memorise\n[tech] The reconstructed Simula 1986 standard is now available\n[tech] Show HN: Tiny Camera with Lidar and SLAM for drones and robots\n[tech] Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code\n[tech] Show HN: Supergif – Rethinking GIF compression 38 years later",
       "created_at": ""
     }
   ]
