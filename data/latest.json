@@ -1,63 +1,55 @@
 {
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T12:57:00+00:00",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T16:25:49+00:00",
   "trends": [
-    "[tech] Block Anthropic traffic from your websites",
-    "[tech] Show HN: A web browser for going down rabbit holes",
-    "[tech] TypeScript's new Content Mapper API is a big deal",
-    "[tech] We Still Need to Memorise",
-    "[tech] The reconstructed Simula 1986 standard is now available",
-    "[tech] Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
-    "[tech] Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-    "[tech] Show HN: Supergif – Rethinking GIF compression 38 years later"
+    "[tech] Anthropic Wants to End Humanity's Good Fortunes",
+    "[tech] GPT‑Ada helps physicists make progress on decades-old problems",
+    "[tech] The Anti-Singularity",
+    "[tech] A Protein-Folding Expert Would Like a Word with Mathematicians",
+    "[tech] 4k malicious agent skills on skills.sh deliver a Windows infostealer",
+    "[tech] Darktable 5.8.0 Released",
+    "[tech] Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+    "[tech] Working on Servo and improving the web platform for everyone"
   ],
   "ideas": [
     {
-      "name": "Web Dive Navigator",
-      "problem": "Usuários que se aprofundam em tópicos online perdem o rastro de informações e links. Esta ferramenta ajuda a organizar e revisitar conteúdos explorados em 'rabbit holes' de pesquisa, conectando-os de forma visual.",
-      "monetization": "Freemium com plano Pro de $5/mês para recursos avançados de visualização e exportação.",
-      "theme": "Productivity",
-      "trends_context": "[tech] Block Anthropic traffic from your websites\n[tech] Show HN: A web browser for going down rabbit holes\n[tech] TypeScript's new Content Mapper API is a big deal\n[tech] We Still Need to Memorise\n[tech] The reconstructed Simula 1986 standard is now available\n[tech] Show HN: Tiny Camera with Lidar and SLAM for drones and robots\n[tech] Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code\n[tech] Show HN: Supergif – Rethinking GIF compression 38 years later",
+      "name": "RoboThumb Adapt Trainer",
+      "problem": "Ajuda indivíduos a acelerar a adaptação a dispositivos robóticos assistivos, como um 'terceiro polegar', através de exercícios gamificados e acompanhamento de progresso. Ideal para quem busca otimizar a neuroplasticidade para ferramentas tecnológicas.",
+      "monetization": "Freemium com funcionalidades avançadas de treino e análise de progresso via assinatura mensal (9.99 USD/mês).",
+      "theme": "Neuroscience Consumer",
+      "trends_context": "[tech] Anthropic Wants to End Humanity's Good Fortunes\n[tech] GPT‑Ada helps physicists make progress on decades-old problems\n[tech] The Anti-Singularity\n[tech] A Protein-Folding Expert Would Like a Word with Mathematicians\n[tech] 4k malicious agent skills on skills.sh deliver a Windows infostealer\n[tech] Darktable 5.8.0 Released\n[tech] Brain adapts to robotic 'Third Thumb' almost instantly, study finds\n[tech] Working on Servo and improving the web platform for everyone",
       "created_at": ""
     },
     {
-      "name": "Simula Legacy Archive",
-      "problem": "Desenvolvedores e entusiastas de computação antiga precisam acessar e experimentar com linguagens históricas como Simula. Este aplicativo oferece um ambiente virtualizado e documentação para explorar o Simula 1986.",
-      "monetization": "Compra única de $19.99 para acesso à plataforma e recursos históricos.",
-      "theme": "Developer Tools",
-      "trends_context": "[tech] Block Anthropic traffic from your websites\n[tech] Show HN: A web browser for going down rabbit holes\n[tech] TypeScript's new Content Mapper API is a big deal\n[tech] We Still Need to Memorise\n[tech] The reconstructed Simula 1986 standard is now available\n[tech] Show HN: Tiny Camera with Lidar and SLAM for drones and robots\n[tech] Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code\n[tech] Show HN: Supergif – Rethinking GIF compression 38 years later",
+      "name": "Protein Explorer Assistant",
+      "problem": "Ferramenta para pesquisadores em bioquímica e matemática que facilita a visualização e análise de estruturas proteicas complexas, acelerando a descoberta de novas aplicações. Ideal para cientistas que trabalham com predição de dobras de proteínas.",
+      "monetization": "SaaS B2D (Business to Developer/Researcher) com planos escalonados baseados em volume de processamento e acesso a modelos avançados (a partir de 49 USD/mês).",
+      "theme": "Scientific Research",
+      "trends_context": "[tech] Anthropic Wants to End Humanity's Good Fortunes\n[tech] GPT‑Ada helps physicists make progress on decades-old problems\n[tech] The Anti-Singularity\n[tech] A Protein-Folding Expert Would Like a Word with Mathematicians\n[tech] 4k malicious agent skills on skills.sh deliver a Windows infostealer\n[tech] Darktable 5.8.0 Released\n[tech] Brain adapts to robotic 'Third Thumb' almost instantly, study finds\n[tech] Working on Servo and improving the web platform for everyone",
       "created_at": ""
     },
     {
-      "name": "Drone Lidar Mapper",
-      "problem": "Pequenos negócios e hobbystas que usam drones para mapeamento ou robótica precisam de soluções de escaneamento acessíveis. Um aplicativo mobile que integra dados de Lidar e SLAM para criar modelos 3D detalhados.",
-      "monetization": "SaaS B2B de $30/mês por licença de uso profissional, com um plano gratuito para uso pessoal limitado.",
-      "theme": "Small Business Ops",
-      "trends_context": "[tech] Block Anthropic traffic from your websites\n[tech] Show HN: A web browser for going down rabbit holes\n[tech] TypeScript's new Content Mapper API is a big deal\n[tech] We Still Need to Memorise\n[tech] The reconstructed Simula 1986 standard is now available\n[tech] Show HN: Tiny Camera with Lidar and SLAM for drones and robots\n[tech] Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code\n[tech] Show HN: Supergif – Rethinking GIF compression 38 years later",
+      "name": "Infostealer Detector",
+      "problem": "Um sistema de monitoramento em tempo real que identifica e neutraliza tentativas de instalação de 'infostealers' em sistemas Windows para pequenas empresas. Protege contra roubo de credenciais e dados sensíveis.",
+      "monetization": "SaaS B2B com assinatura mensal baseada no número de endpoints protegidos (a partir de 19.99 USD/mês por 10 endpoints).",
+      "theme": "Cybersecurity Small Business",
+      "trends_context": "[tech] Anthropic Wants to End Humanity's Good Fortunes\n[tech] GPT‑Ada helps physicists make progress on decades-old problems\n[tech] The Anti-Singularity\n[tech] A Protein-Folding Expert Would Like a Word with Mathematicians\n[tech] 4k malicious agent skills on skills.sh deliver a Windows infostealer\n[tech] Darktable 5.8.0 Released\n[tech] Brain adapts to robotic 'Third Thumb' almost instantly, study finds\n[tech] Working on Servo and improving the web platform for everyone",
       "created_at": ""
     },
     {
-      "name": "GIF Compression Reimagined",
-      "problem": "Criadores de conteúdo buscam otimizar o tamanho de GIFs para web e redes sociais sem perder qualidade. Uma ferramenta que aplica técnicas modernas de compressão a GIFs existentes, similar a como se repensou a compressão há décadas.",
-      "monetization": "Freemium com pacotes de compressão premium a partir de $2.99 por lote.",
+      "name": "AI Progress Advisor",
+      "problem": "Uma meta-ferramenta para desenvolvedores de IA que oferece insights e sugestões para otimizar o treinamento de modelos, especialmente em tarefas complexas como as abordadas pelo GPT-Ada em física. Ajuda a contornar gargalos de performance.",
+      "monetization": "SaaS B2B com planos baseados em uso de créditos de processamento e acesso a funcionalidades premium de análise (a partir de 29 USD/mês).",
+      "theme": "AI Development Tools",
+      "trends_context": "[tech] Anthropic Wants to End Humanity's Good Fortunes\n[tech] GPT‑Ada helps physicists make progress on decades-old problems\n[tech] The Anti-Singularity\n[tech] A Protein-Folding Expert Would Like a Word with Mathematicians\n[tech] 4k malicious agent skills on skills.sh deliver a Windows infostealer\n[tech] Darktable 5.8.0 Released\n[tech] Brain adapts to robotic 'Third Thumb' almost instantly, study finds\n[tech] Working on Servo and improving the web platform for everyone",
+      "created_at": ""
+    },
+    {
+      "name": "Digital Art Preserver",
+      "problem": "Uma ferramenta web para artistas independentes que garante a preservação e otimização de arquivos de arte digital de alta resolução (ex: 4K), oferecendo compressão sem perdas significativas e um arquivo seguro para seus portfólios.",
+      "monetization": "Freemium com limite de armazenamento e resolução, com planos pagos baseados em gigabytes de armazenamento e funcionalidades de exportação avançada (a partir de 7.99 USD/mês).",
       "theme": "Creator Economy",
-      "trends_context": "[tech] Block Anthropic traffic from your websites\n[tech] Show HN: A web browser for going down rabbit holes\n[tech] TypeScript's new Content Mapper API is a big deal\n[tech] We Still Need to Memorise\n[tech] The reconstructed Simula 1986 standard is now available\n[tech] Show HN: Tiny Camera with Lidar and SLAM for drones and robots\n[tech] Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code\n[tech] Show HN: Supergif – Rethinking GIF compression 38 years later",
-      "created_at": ""
-    },
-    {
-      "name": "Anthropic Traffic Blocker",
-      "problem": "Websites que não desejam ter seu conteúdo indexado ou acessado por modelos de IA específicos, como os da Anthropic, precisam de uma forma fácil de implementar essa restrição. Uma ferramenta que gera e gerencia automaticamente regras de bloqueio de tráfego.",
-      "monetization": "SaaS B2B $15/mês por domínio, com planos de volume para agências.",
-      "theme": "Webmaster Tools",
-      "trends_context": "[tech] Block Anthropic traffic from your websites\n[tech] Show HN: A web browser for going down rabbit holes\n[tech] TypeScript's new Content Mapper API is a big deal\n[tech] We Still Need to Memorise\n[tech] The reconstructed Simula 1986 standard is now available\n[tech] Show HN: Tiny Camera with Lidar and SLAM for drones and robots\n[tech] Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code\n[tech] Show HN: Supergif – Rethinking GIF compression 38 years later",
-      "created_at": ""
-    },
-    {
-      "name": "Type Safety Assistant",
-      "problem": "Desenvolvedores TypeScript enfrentam complexidade com APIs como Content Mapper, necessitando de ferramentas para entender e aplicar padrões de segurança de tipo. Um assistente que sugere e valida o uso dessas APIs para evitar erros.",
-      "monetization": "Freemium com plano de assinatura de $9/mês para recursos avançados de análise e sugestões de código.",
-      "theme": "Developer Tools",
-      "trends_context": "[tech] Block Anthropic traffic from your websites\n[tech] Show HN: A web browser for going down rabbit holes\n[tech] TypeScript's new Content Mapper API is a big deal\n[tech] We Still Need to Memorise\n[tech] The reconstructed Simula 1986 standard is now available\n[tech] Show HN: Tiny Camera with Lidar and SLAM for drones and robots\n[tech] Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code\n[tech] Show HN: Supergif – Rethinking GIF compression 38 years later",
+      "trends_context": "[tech] Anthropic Wants to End Humanity's Good Fortunes\n[tech] GPT‑Ada helps physicists make progress on decades-old problems\n[tech] The Anti-Singularity\n[tech] A Protein-Folding Expert Would Like a Word with Mathematicians\n[tech] 4k malicious agent skills on skills.sh deliver a Windows infostealer\n[tech] Darktable 5.8.0 Released\n[tech] Brain adapts to robotic 'Third Thumb' almost instantly, study finds\n[tech] Working on Servo and improving the web platform for everyone",
       "created_at": ""
     }
   ]
