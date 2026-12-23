@@ -16828,5 +16828,45 @@
         "created_at": ""
       }
     ]
+  },
+  {
+    "date": "2026-12-23",
+    "generated_at": "2026-12-23T14:29:31+00:00",
+    "trends": [
+      "[tech] Undocumented Hacker News Features",
+      "[tech] Tell HN: Claude Is Stopping My Everything",
+      "[tech] Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "[tech] The Great AI Freakout Is Coming",
+      "[tech] Moonshot Kimi 3.2 Flash",
+      "[tech] Companies Race to Make Their Cochlear Implants Invisible",
+      "[tech] Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "[tech] UTM 5 brings snapshots and disposable VMs to Apple Virtualization"
+    ],
+    "ideas": [
+      {
+        "name": "AI Audio Transcriber Pro",
+        "problem": "Criadores de conteúdo precisam transcrever áudios de podcasts, vídeos e entrevistas de forma rápida e precisa. Profissionais que lidam com reuniões e palestras também necessitam de registros escritos.",
+        "monetization": "Freemium com limite de minutos mensais, assinatura Pro para transcrições ilimitadas e recursos avançados (19.99 USD/mes).",
+        "theme": "Creator Economy",
+        "trends_context": "[tech] Undocumented Hacker News Features\n[tech] Tell HN: Claude Is Stopping My Everything\n[tech] Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB\n[tech] The Great AI Freakout Is Coming\n[tech] Moonshot Kimi 3.2 Flash\n[tech] Companies Race to Make Their Cochlear Implants Invisible\n[tech] Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?\n[tech] UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+        "created_at": ""
+      },
+      {
+        "name": "Virtual Trial Room",
+        "problem": "Compradores online de roupas frequentemente hesitam em comprar devido à incerteza do ajuste e aparência. Lojas de moda buscam aumentar as taxas de conversão e reduzir devoluções.",
+        "monetization": "Plataforma B2B para lojas de varejo, cobrando por assinatura com base no volume de clientes e recursos (a partir de 99 USD/mês).",
+        "theme": "E-commerce Fashion",
+        "trends_context": "[tech] Undocumented Hacker News Features\n[tech] Tell HN: Claude Is Stopping My Everything\n[tech] Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB\n[tech] The Great AI Freakout Is Coming\n[tech] Moonshot Kimi 3.2 Flash\n[tech] Companies Race to Make Their Cochlear Implants Invisible\n[tech] Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?\n[tech] UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+        "created_at": ""
+      },
+      {
+        "name": "Personalized Learning Path AI",
+        "problem": "Estudantes de todas as idades buscam aprender novas habilidades, mas se sentem sobrecarregados com a vasta quantidade de recursos disponíveis. Precisam de um guia curado e adaptável ao seu ritmo e objetivos.",
+        "monetization": "Freemium com acesso a caminhos de aprendizado básicos, assinatura para acesso completo, feedback personalizado e certificação (14.99 USD/mês).",
+        "theme": "EdTech Personal",
+        "trends_context": "[tech] Undocumented Hacker News Features\n[tech] Tell HN: Claude Is Stopping My Everything\n[tech] Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB\n[tech] The Great AI Freakout Is Coming\n[tech] Moonshot Kimi 3.2 Flash\n[tech] Companies Race to Make Their Cochlear Implants Invisible\n[tech] Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?\n[tech] UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+        "created_at": ""
+      }
+    ]
   }
 ]

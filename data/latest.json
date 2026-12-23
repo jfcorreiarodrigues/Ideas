@@ -1,55 +1,39 @@
 {
-  "date": "2026-12-22",
-  "generated_at": "2026-12-22T14:42:01+00:00",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T14:29:31+00:00",
   "trends": [
-    "[tech] Claude won't finish an XSS audit on my own website without “Defense Access”",
-    "[tech] Linux on Apple Silicon M1-M6",
-    "[tech] Bosch launches official heat pump APIs for local and remote access",
-    "[tech] Endometriosis: A Cancer-Like Phenomenon",
-    "[tech] Ask HN: Any way we could have an additional, non-AI frontpage?",
-    "[tech] \"I can't give you that tokenizer\"",
-    "[tech] DeepSeek prices may be causing Anthropic to influence government regulations",
-    "[tech] I'm canceling my Anthropic Max subscription"
+    "[tech] Undocumented Hacker News Features",
+    "[tech] Tell HN: Claude Is Stopping My Everything",
+    "[tech] Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+    "[tech] The Great AI Freakout Is Coming",
+    "[tech] Moonshot Kimi 3.2 Flash",
+    "[tech] Companies Race to Make Their Cochlear Implants Invisible",
+    "[tech] Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+    "[tech] UTM 5 brings snapshots and disposable VMs to Apple Virtualization"
   ],
   "ideas": [
     {
-      "name": "API Access Manager",
-      "problem": "Small businesses and independent developers struggle to manage API keys and access permissions for services like Bosch heat pumps, leading to security risks and inefficient integration. This app provides a centralized, secure platform for managing API access.",
-      "monetization": "SaaS B2B $19/mes por empresa",
-      "theme": "Tech Integration",
-      "trends_context": "[tech] Claude won't finish an XSS audit on my own website without “Defense Access”\n[tech] Linux on Apple Silicon M1-M6\n[tech] Bosch launches official heat pump APIs for local and remote access\n[tech] Endometriosis: A Cancer-Like Phenomenon\n[tech] Ask HN: Any way we could have an additional, non-AI frontpage?\n[tech] \"I can't give you that tokenizer\"\n[tech] DeepSeek prices may be causing Anthropic to influence government regulations\n[tech] I'm canceling my Anthropic Max subscription",
-      "created_at": ""
-    },
-    {
-      "name": "AI Ethics Auditor",
-      "problem": "Developers and companies deploying AI models need to ensure they are not exhibiting biases or unfairness, but auditing complex models like Claude can be challenging and time-consuming. This tool automates parts of the audit process for compliance and ethical AI.",
-      "monetization": "SaaS B2B tiered pricing based on model complexity and usage, starting at $99/mes",
-      "theme": "AI Dev Tools",
-      "trends_context": "[tech] Claude won't finish an XSS audit on my own website without “Defense Access”\n[tech] Linux on Apple Silicon M1-M6\n[tech] Bosch launches official heat pump APIs for local and remote access\n[tech] Endometriosis: A Cancer-Like Phenomenon\n[tech] Ask HN: Any way we could have an additional, non-AI frontpage?\n[tech] \"I can't give you that tokenizer\"\n[tech] DeepSeek prices may be causing Anthropic to influence government regulations\n[tech] I'm canceling my Anthropic Max subscription",
-      "created_at": ""
-    },
-    {
-      "name": "Personal Health Insights",
-      "problem": "Individuals managing chronic conditions like endometriosis often need to track various symptoms, treatments, and their impact over time to better understand their health. This app provides a user-friendly interface for detailed personal health logging and trend analysis.",
-      "monetization": "Freemium with advanced analytics and personalized reports as a premium subscription ($7.99/mes)",
-      "theme": "Health Tracking",
-      "trends_context": "[tech] Claude won't finish an XSS audit on my own website without “Defense Access”\n[tech] Linux on Apple Silicon M1-M6\n[tech] Bosch launches official heat pump APIs for local and remote access\n[tech] Endometriosis: A Cancer-Like Phenomenon\n[tech] Ask HN: Any way we could have an additional, non-AI frontpage?\n[tech] \"I can't give you that tokenizer\"\n[tech] DeepSeek prices may be causing Anthropic to influence government regulations\n[tech] I'm canceling my Anthropic Max subscription",
-      "created_at": ""
-    },
-    {
-      "name": "Local Tech Support",
-      "problem": "Users of specific hardware or software, like Linux on Apple Silicon, often encounter niche technical issues that are hard to resolve through general forums. This app connects users with local, vetted tech professionals for personalized, on-demand support.",
-      "monetization": "Marketplace commission (15% per service booked)",
-      "theme": "Consumer Services",
-      "trends_context": "[tech] Claude won't finish an XSS audit on my own website without “Defense Access”\n[tech] Linux on Apple Silicon M1-M6\n[tech] Bosch launches official heat pump APIs for local and remote access\n[tech] Endometriosis: A Cancer-Like Phenomenon\n[tech] Ask HN: Any way we could have an additional, non-AI frontpage?\n[tech] \"I can't give you that tokenizer\"\n[tech] DeepSeek prices may be causing Anthropic to influence government regulations\n[tech] I'm canceling my Anthropic Max subscription",
-      "created_at": ""
-    },
-    {
-      "name": "Content Tokenizer",
-      "problem": "Content creators and researchers often need to process large amounts of text for analysis or repurposing, but obtaining and managing custom tokenizers can be technically prohibitive. This webapp simplifies the process of tokenizing text for various AI and NLP applications.",
-      "monetization": "Pay-as-you-go based on tokenization volume, with a free tier for small usage",
+      "name": "AI Audio Transcriber Pro",
+      "problem": "Criadores de conteúdo precisam transcrever áudios de podcasts, vídeos e entrevistas de forma rápida e precisa. Profissionais que lidam com reuniões e palestras também necessitam de registros escritos.",
+      "monetization": "Freemium com limite de minutos mensais, assinatura Pro para transcrições ilimitadas e recursos avançados (19.99 USD/mes).",
       "theme": "Creator Economy",
-      "trends_context": "[tech] Claude won't finish an XSS audit on my own website without “Defense Access”\n[tech] Linux on Apple Silicon M1-M6\n[tech] Bosch launches official heat pump APIs for local and remote access\n[tech] Endometriosis: A Cancer-Like Phenomenon\n[tech] Ask HN: Any way we could have an additional, non-AI frontpage?\n[tech] \"I can't give you that tokenizer\"\n[tech] DeepSeek prices may be causing Anthropic to influence government regulations\n[tech] I'm canceling my Anthropic Max subscription",
+      "trends_context": "[tech] Undocumented Hacker News Features\n[tech] Tell HN: Claude Is Stopping My Everything\n[tech] Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB\n[tech] The Great AI Freakout Is Coming\n[tech] Moonshot Kimi 3.2 Flash\n[tech] Companies Race to Make Their Cochlear Implants Invisible\n[tech] Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?\n[tech] UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+      "created_at": ""
+    },
+    {
+      "name": "Virtual Trial Room",
+      "problem": "Compradores online de roupas frequentemente hesitam em comprar devido à incerteza do ajuste e aparência. Lojas de moda buscam aumentar as taxas de conversão e reduzir devoluções.",
+      "monetization": "Plataforma B2B para lojas de varejo, cobrando por assinatura com base no volume de clientes e recursos (a partir de 99 USD/mês).",
+      "theme": "E-commerce Fashion",
+      "trends_context": "[tech] Undocumented Hacker News Features\n[tech] Tell HN: Claude Is Stopping My Everything\n[tech] Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB\n[tech] The Great AI Freakout Is Coming\n[tech] Moonshot Kimi 3.2 Flash\n[tech] Companies Race to Make Their Cochlear Implants Invisible\n[tech] Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?\n[tech] UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+      "created_at": ""
+    },
+    {
+      "name": "Personalized Learning Path AI",
+      "problem": "Estudantes de todas as idades buscam aprender novas habilidades, mas se sentem sobrecarregados com a vasta quantidade de recursos disponíveis. Precisam de um guia curado e adaptável ao seu ritmo e objetivos.",
+      "monetization": "Freemium com acesso a caminhos de aprendizado básicos, assinatura para acesso completo, feedback personalizado e certificação (14.99 USD/mês).",
+      "theme": "EdTech Personal",
+      "trends_context": "[tech] Undocumented Hacker News Features\n[tech] Tell HN: Claude Is Stopping My Everything\n[tech] Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB\n[tech] The Great AI Freakout Is Coming\n[tech] Moonshot Kimi 3.2 Flash\n[tech] Companies Race to Make Their Cochlear Implants Invisible\n[tech] Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?\n[tech] UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
       "created_at": ""
     }
   ]
