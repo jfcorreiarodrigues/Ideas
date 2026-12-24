@@ -1,39 +1,63 @@
 {
-  "date": "2026-12-23",
-  "generated_at": "2026-12-23T14:29:31+00:00",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T14:30:07+00:00",
   "trends": [
-    "[tech] Undocumented Hacker News Features",
-    "[tech] Tell HN: Claude Is Stopping My Everything",
-    "[tech] Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-    "[tech] The Great AI Freakout Is Coming",
-    "[tech] Moonshot Kimi 3.2 Flash",
-    "[tech] Companies Race to Make Their Cochlear Implants Invisible",
-    "[tech] Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-    "[tech] UTM 5 brings snapshots and disposable VMs to Apple Virtualization"
+    "[tech] Judge Bans Meta Glasses Effective Immediately in the Netherlands",
+    "[tech] Jensen Huang says Nvidia will now be a frontier AI model company",
+    "[tech] Meta Glasses Banned in the Netherlands",
+    "[tech] Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+    "[tech] Sale of Meta glasses banned in the Netherlands",
+    "[tech] Loyal Puli 1.5",
+    "[tech] New technology can diagnose four deadly diseases in an hour with little blood",
+    "[tech] Samsung moves SmartThings API access behind paywall"
   ],
   "ideas": [
     {
-      "name": "AI Audio Transcriber Pro",
-      "problem": "Criadores de conteúdo precisam transcrever áudios de podcasts, vídeos e entrevistas de forma rápida e precisa. Profissionais que lidam com reuniões e palestras também necessitam de registros escritos.",
-      "monetization": "Freemium com limite de minutos mensais, assinatura Pro para transcrições ilimitadas e recursos avançados (19.99 USD/mes).",
-      "theme": "Creator Economy",
-      "trends_context": "[tech] Undocumented Hacker News Features\n[tech] Tell HN: Claude Is Stopping My Everything\n[tech] Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB\n[tech] The Great AI Freakout Is Coming\n[tech] Moonshot Kimi 3.2 Flash\n[tech] Companies Race to Make Their Cochlear Implants Invisible\n[tech] Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?\n[tech] UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+      "name": "Health Scan Companion",
+      "problem": "Utilizadores que necessitam de diagnósticos rápidos para doenças perigosas podem beneficiar de uma aplicação que ajude a interpretar e gerir os resultados de testes médicos modernos, facilitando a comunicação com profissionais de saúde.",
+      "monetization": "Freemium com funcionalidades avançadas de análise e relatórios personalizados por subscrição mensal (9.99 USD/mês).",
+      "theme": "Health Diagnostics",
+      "trends_context": "[tech] Judge Bans Meta Glasses Effective Immediately in the Netherlands\n[tech] Jensen Huang says Nvidia will now be a frontier AI model company\n[tech] Meta Glasses Banned in the Netherlands\n[tech] Neutrino-2: Frontier 26B Reasoning in 4.8 GB\n[tech] Sale of Meta glasses banned in the Netherlands\n[tech] Loyal Puli 1.5\n[tech] New technology can diagnose four deadly diseases in an hour with little blood\n[tech] Samsung moves SmartThings API access behind paywall",
       "created_at": ""
     },
     {
-      "name": "Virtual Trial Room",
-      "problem": "Compradores online de roupas frequentemente hesitam em comprar devido à incerteza do ajuste e aparência. Lojas de moda buscam aumentar as taxas de conversão e reduzir devoluções.",
-      "monetization": "Plataforma B2B para lojas de varejo, cobrando por assinatura com base no volume de clientes e recursos (a partir de 99 USD/mês).",
-      "theme": "E-commerce Fashion",
-      "trends_context": "[tech] Undocumented Hacker News Features\n[tech] Tell HN: Claude Is Stopping My Everything\n[tech] Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB\n[tech] The Great AI Freakout Is Coming\n[tech] Moonshot Kimi 3.2 Flash\n[tech] Companies Race to Make Their Cochlear Implants Invisible\n[tech] Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?\n[tech] UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+      "name": "Nvidia AI Frontier",
+      "problem": "Desenvolvedores e investigadores que trabalham com modelos de IA de ponta precisam de uma plataforma otimizada para aceder e experimentar os mais recentes avanços em hardware e software de IA, como os prometidos pela Nvidia.",
+      "monetization": "SaaS com diferentes níveis de acesso e recursos computacionais, começando em 199 USD/mês.",
+      "theme": "AI Dev Tools",
+      "trends_context": "[tech] Judge Bans Meta Glasses Effective Immediately in the Netherlands\n[tech] Jensen Huang says Nvidia will now be a frontier AI model company\n[tech] Meta Glasses Banned in the Netherlands\n[tech] Neutrino-2: Frontier 26B Reasoning in 4.8 GB\n[tech] Sale of Meta glasses banned in the Netherlands\n[tech] Loyal Puli 1.5\n[tech] New technology can diagnose four deadly diseases in an hour with little blood\n[tech] Samsung moves SmartThings API access behind paywall",
       "created_at": ""
     },
     {
-      "name": "Personalized Learning Path AI",
-      "problem": "Estudantes de todas as idades buscam aprender novas habilidades, mas se sentem sobrecarregados com a vasta quantidade de recursos disponíveis. Precisam de um guia curado e adaptável ao seu ritmo e objetivos.",
-      "monetization": "Freemium com acesso a caminhos de aprendizado básicos, assinatura para acesso completo, feedback personalizado e certificação (14.99 USD/mês).",
-      "theme": "EdTech Personal",
-      "trends_context": "[tech] Undocumented Hacker News Features\n[tech] Tell HN: Claude Is Stopping My Everything\n[tech] Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB\n[tech] The Great AI Freakout Is Coming\n[tech] Moonshot Kimi 3.2 Flash\n[tech] Companies Race to Make Their Cochlear Implants Invisible\n[tech] Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?\n[tech] UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+      "name": "SmartThings Gateway",
+      "problem": "Utilizadores de casas inteligentes que enfrentam a introdução de paywalls para acesso a APIs, como a da Samsung SmartThings, precisam de uma solução para manter a funcionalidade e a integração dos seus dispositivos sem custos adicionais inesperados.",
+      "monetization": "Subscrição mensal (4.99 USD/mês) ou compra única para desbloquear acesso contínuo e atualizações.",
+      "theme": "Smart Home Ops",
+      "trends_context": "[tech] Judge Bans Meta Glasses Effective Immediately in the Netherlands\n[tech] Jensen Huang says Nvidia will now be a frontier AI model company\n[tech] Meta Glasses Banned in the Netherlands\n[tech] Neutrino-2: Frontier 26B Reasoning in 4.8 GB\n[tech] Sale of Meta glasses banned in the Netherlands\n[tech] Loyal Puli 1.5\n[tech] New technology can diagnose four deadly diseases in an hour with little blood\n[tech] Samsung moves SmartThings API access behind paywall",
+      "created_at": ""
+    },
+    {
+      "name": "Neutrino Reasoning",
+      "problem": "Utilizadores que necessitam de processamento de linguagem natural com capacidades de raciocínio avançado em dispositivos com recursos limitados encontrarão em modelos eficientes como o Neutrino-2 a solução ideal.",
+      "monetization": "API a pay-per-use (0.01 USD por 1000 tokens de raciocínio) com pacotes pré-pagos.",
+      "theme": "AI Model Access",
+      "trends_context": "[tech] Judge Bans Meta Glasses Effective Immediately in the Netherlands\n[tech] Jensen Huang says Nvidia will now be a frontier AI model company\n[tech] Meta Glasses Banned in the Netherlands\n[tech] Neutrino-2: Frontier 26B Reasoning in 4.8 GB\n[tech] Sale of Meta glasses banned in the Netherlands\n[tech] Loyal Puli 1.5\n[tech] New technology can diagnose four deadly diseases in an hour with little blood\n[tech] Samsung moves SmartThings API access behind paywall",
+      "created_at": ""
+    },
+    {
+      "name": "Dutch Privacy Shield",
+      "problem": "Cidadãos nos Países Baixos e outras regiões onde a venda de dispositivos de vigilância, como os Meta Glasses, é proibida, precisam de ferramentas para garantir a conformidade com as leis e proteger a sua privacidade.",
+      "monetization": "Serviço de consultoria e verificação de conformidade para consumidores e pequenas empresas (25 USD por consulta).",
+      "theme": "Consumer Privacy",
+      "trends_context": "[tech] Judge Bans Meta Glasses Effective Immediately in the Netherlands\n[tech] Jensen Huang says Nvidia will now be a frontier AI model company\n[tech] Meta Glasses Banned in the Netherlands\n[tech] Neutrino-2: Frontier 26B Reasoning in 4.8 GB\n[tech] Sale of Meta glasses banned in the Netherlands\n[tech] Loyal Puli 1.5\n[tech] New technology can diagnose four deadly diseases in an hour with little blood\n[tech] Samsung moves SmartThings API access behind paywall",
+      "created_at": ""
+    },
+    {
+      "name": "Loyal Puli Manager",
+      "problem": "Donos de animais de estimação que procuram otimizar a gestão da saúde e bem-estar dos seus companheiros, especialmente com novas tecnologias emergentes, necessitam de uma aplicação para organizar informações e recordações.",
+      "monetization": "Freemium com funcionalidades básicas gratuitas e uma subscrição premium (2.99 USD/mês) para funcionalidades avançadas de registo e lembretes.",
+      "theme": "Pet Care",
+      "trends_context": "[tech] Judge Bans Meta Glasses Effective Immediately in the Netherlands\n[tech] Jensen Huang says Nvidia will now be a frontier AI model company\n[tech] Meta Glasses Banned in the Netherlands\n[tech] Neutrino-2: Frontier 26B Reasoning in 4.8 GB\n[tech] Sale of Meta glasses banned in the Netherlands\n[tech] Loyal Puli 1.5\n[tech] New technology can diagnose four deadly diseases in an hour with little blood\n[tech] Samsung moves SmartThings API access behind paywall",
       "created_at": ""
     }
   ]
