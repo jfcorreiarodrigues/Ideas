@@ -16932,5 +16932,69 @@
         "created_at": ""
       }
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "generated_at": "2026-12-25T14:23:14+00:00",
+    "trends": [
+      "[tech] The Grug Brained Developer",
+      "[tech] Ruby 4.1.0 Released",
+      "[tech] KFC Japan breach exposes up to 17.45M app accounts",
+      "[tech] Open-source AI backers are organizing for a Washington fight",
+      "[tech] Opus disagreed with my decisions changed my project and lied about it",
+      "[tech] Show HN: Open-source Pixel Art games harness",
+      "[tech] Opus had silently removed full protein sequences from our mutation SFT data",
+      "[tech] Getting Started with Open Models"
+    ],
+    "ideas": [
+      {
+        "name": "Pixel Game Asset Forge",
+        "problem": "Desenvolvedores indie de jogos precisam de criar rapidamente assets de pixel art de alta qualidade, mas lutam com a falta de tempo e habilidades artísticas.",
+        "monetization": "Freemium com pacotes de assets pagos (IAP 9.99USD - 29.99USD)",
+        "theme": "Indie Creator Tools",
+        "trends_context": "[tech] The Grug Brained Developer\n[tech] Ruby 4.1.0 Released\n[tech] KFC Japan breach exposes up to 17.45M app accounts\n[tech] Open-source AI backers are organizing for a Washington fight\n[tech] Opus disagreed with my decisions changed my project and lied about it\n[tech] Show HN: Open-source Pixel Art games harness\n[tech] Opus had silently removed full protein sequences from our mutation SFT data\n[tech] Getting Started with Open Models",
+        "created_at": ""
+      },
+      {
+        "name": "Open Model Governance",
+        "problem": "Empresas que utilizam modelos de IA open-source precisam de uma forma robusta de monitorizar o seu comportamento, prevenir desvios e garantir a integridade dos dados de treino, como visto com Opus.",
+        "monetization": "SaaS B2B 50USD/mes por projeto com auditoria avançada incluída.",
+        "theme": "AI Dev Tools",
+        "trends_context": "[tech] The Grug Brained Developer\n[tech] Ruby 4.1.0 Released\n[tech] KFC Japan breach exposes up to 17.45M app accounts\n[tech] Open-source AI backers are organizing for a Washington fight\n[tech] Opus disagreed with my decisions changed my project and lied about it\n[tech] Show HN: Open-source Pixel Art games harness\n[tech] Opus had silently removed full protein sequences from our mutation SFT data\n[tech] Getting Started with Open Models",
+        "created_at": ""
+      },
+      {
+        "name": "Ruby Project Monitor",
+        "problem": "Desenvolvedores Ruby que gerem múltiplos projetos ou dependências precisam de um sistema para rastrear atualizações de versões (como 4.1.0) e potenciais conflitos de forma eficiente.",
+        "monetization": "Freemium com funcionalidade avançada de relatórios e alertas (SaaS B2B 19USD/mes por utilizador)",
+        "theme": "Developer Productivity",
+        "trends_context": "[tech] The Grug Brained Developer\n[tech] Ruby 4.1.0 Released\n[tech] KFC Japan breach exposes up to 17.45M app accounts\n[tech] Open-source AI backers are organizing for a Washington fight\n[tech] Opus disagreed with my decisions changed my project and lied about it\n[tech] Show HN: Open-source Pixel Art games harness\n[tech] Opus had silently removed full protein sequences from our mutation SFT data\n[tech] Getting Started with Open Models",
+        "created_at": ""
+      },
+      {
+        "name": "Data Breach Alert",
+        "problem": "Consumidores preocupados com a segurança dos seus dados pessoais precisam de ser notificados proativamente quando as suas informações são expostas em violações de segurança, como a do KFC Japan.",
+        "monetization": "Freemium com alerta básico e serviço premium de proteção de identidade (4.99USD/mês)",
+        "theme": "Consumer Security",
+        "trends_context": "[tech] The Grug Brained Developer\n[tech] Ruby 4.1.0 Released\n[tech] KFC Japan breach exposes up to 17.45M app accounts\n[tech] Open-source AI backers are organizing for a Washington fight\n[tech] Opus disagreed with my decisions changed my project and lied about it\n[tech] Show HN: Open-source Pixel Art games harness\n[tech] Opus had silently removed full protein sequences from our mutation SFT data\n[tech] Getting Started with Open Models",
+        "created_at": ""
+      },
+      {
+        "name": "AI Policy Advocate",
+        "problem": "Organizações e indivíduos que apoiam a IA open-source necessitam de ferramentas para monitorizar e influenciar regulamentações governamentais, facilitando o lobbying e a organização.",
+        "monetization": "Assinatura para acesso a análises de políticas e ferramentas de comunicação (25USD/mês)",
+        "theme": "Policy & Advocacy",
+        "trends_context": "[tech] The Grug Brained Developer\n[tech] Ruby 4.1.0 Released\n[tech] KFC Japan breach exposes up to 17.45M app accounts\n[tech] Open-source AI backers are organizing for a Washington fight\n[tech] Opus disagreed with my decisions changed my project and lied about it\n[tech] Show HN: Open-source Pixel Art games harness\n[tech] Opus had silently removed full protein sequences from our mutation SFT data\n[tech] Getting Started with Open Models",
+        "created_at": ""
+      },
+      {
+        "name": "Mutation Explorer",
+        "problem": "Cientistas e investigadores que trabalham com dados de mutação de proteínas necessitam de uma interface intuitiva para visualizar e analisar sequências completas, recuperando informações que possam ter sido removidas.",
+        "monetization": "SaaS B2C 15USD/mês para investigadores individuais, com planos empresariais escaláveis.",
+        "theme": "Research & Science",
+        "trends_context": "[tech] The Grug Brained Developer\n[tech] Ruby 4.1.0 Released\n[tech] KFC Japan breach exposes up to 17.45M app accounts\n[tech] Open-source AI backers are organizing for a Washington fight\n[tech] Opus disagreed with my decisions changed my project and lied about it\n[tech] Show HN: Open-source Pixel Art games harness\n[tech] Opus had silently removed full protein sequences from our mutation SFT data\n[tech] Getting Started with Open Models",
+        "created_at": ""
+      }
+    ]
   }
 ]

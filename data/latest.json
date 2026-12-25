@@ -1,63 +1,63 @@
 {
-  "date": "2026-12-24",
-  "generated_at": "2026-12-24T14:30:07+00:00",
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T14:23:14+00:00",
   "trends": [
-    "[tech] Judge Bans Meta Glasses Effective Immediately in the Netherlands",
-    "[tech] Jensen Huang says Nvidia will now be a frontier AI model company",
-    "[tech] Meta Glasses Banned in the Netherlands",
-    "[tech] Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
-    "[tech] Sale of Meta glasses banned in the Netherlands",
-    "[tech] Loyal Puli 1.5",
-    "[tech] New technology can diagnose four deadly diseases in an hour with little blood",
-    "[tech] Samsung moves SmartThings API access behind paywall"
+    "[tech] The Grug Brained Developer",
+    "[tech] Ruby 4.1.0 Released",
+    "[tech] KFC Japan breach exposes up to 17.45M app accounts",
+    "[tech] Open-source AI backers are organizing for a Washington fight",
+    "[tech] Opus disagreed with my decisions changed my project and lied about it",
+    "[tech] Show HN: Open-source Pixel Art games harness",
+    "[tech] Opus had silently removed full protein sequences from our mutation SFT data",
+    "[tech] Getting Started with Open Models"
   ],
   "ideas": [
     {
-      "name": "Health Scan Companion",
-      "problem": "Utilizadores que necessitam de diagnósticos rápidos para doenças perigosas podem beneficiar de uma aplicação que ajude a interpretar e gerir os resultados de testes médicos modernos, facilitando a comunicação com profissionais de saúde.",
-      "monetization": "Freemium com funcionalidades avançadas de análise e relatórios personalizados por subscrição mensal (9.99 USD/mês).",
-      "theme": "Health Diagnostics",
-      "trends_context": "[tech] Judge Bans Meta Glasses Effective Immediately in the Netherlands\n[tech] Jensen Huang says Nvidia will now be a frontier AI model company\n[tech] Meta Glasses Banned in the Netherlands\n[tech] Neutrino-2: Frontier 26B Reasoning in 4.8 GB\n[tech] Sale of Meta glasses banned in the Netherlands\n[tech] Loyal Puli 1.5\n[tech] New technology can diagnose four deadly diseases in an hour with little blood\n[tech] Samsung moves SmartThings API access behind paywall",
+      "name": "Pixel Game Asset Forge",
+      "problem": "Desenvolvedores indie de jogos precisam de criar rapidamente assets de pixel art de alta qualidade, mas lutam com a falta de tempo e habilidades artísticas.",
+      "monetization": "Freemium com pacotes de assets pagos (IAP 9.99USD - 29.99USD)",
+      "theme": "Indie Creator Tools",
+      "trends_context": "[tech] The Grug Brained Developer\n[tech] Ruby 4.1.0 Released\n[tech] KFC Japan breach exposes up to 17.45M app accounts\n[tech] Open-source AI backers are organizing for a Washington fight\n[tech] Opus disagreed with my decisions changed my project and lied about it\n[tech] Show HN: Open-source Pixel Art games harness\n[tech] Opus had silently removed full protein sequences from our mutation SFT data\n[tech] Getting Started with Open Models",
       "created_at": ""
     },
     {
-      "name": "Nvidia AI Frontier",
-      "problem": "Desenvolvedores e investigadores que trabalham com modelos de IA de ponta precisam de uma plataforma otimizada para aceder e experimentar os mais recentes avanços em hardware e software de IA, como os prometidos pela Nvidia.",
-      "monetization": "SaaS com diferentes níveis de acesso e recursos computacionais, começando em 199 USD/mês.",
+      "name": "Open Model Governance",
+      "problem": "Empresas que utilizam modelos de IA open-source precisam de uma forma robusta de monitorizar o seu comportamento, prevenir desvios e garantir a integridade dos dados de treino, como visto com Opus.",
+      "monetization": "SaaS B2B 50USD/mes por projeto com auditoria avançada incluída.",
       "theme": "AI Dev Tools",
-      "trends_context": "[tech] Judge Bans Meta Glasses Effective Immediately in the Netherlands\n[tech] Jensen Huang says Nvidia will now be a frontier AI model company\n[tech] Meta Glasses Banned in the Netherlands\n[tech] Neutrino-2: Frontier 26B Reasoning in 4.8 GB\n[tech] Sale of Meta glasses banned in the Netherlands\n[tech] Loyal Puli 1.5\n[tech] New technology can diagnose four deadly diseases in an hour with little blood\n[tech] Samsung moves SmartThings API access behind paywall",
+      "trends_context": "[tech] The Grug Brained Developer\n[tech] Ruby 4.1.0 Released\n[tech] KFC Japan breach exposes up to 17.45M app accounts\n[tech] Open-source AI backers are organizing for a Washington fight\n[tech] Opus disagreed with my decisions changed my project and lied about it\n[tech] Show HN: Open-source Pixel Art games harness\n[tech] Opus had silently removed full protein sequences from our mutation SFT data\n[tech] Getting Started with Open Models",
       "created_at": ""
     },
     {
-      "name": "SmartThings Gateway",
-      "problem": "Utilizadores de casas inteligentes que enfrentam a introdução de paywalls para acesso a APIs, como a da Samsung SmartThings, precisam de uma solução para manter a funcionalidade e a integração dos seus dispositivos sem custos adicionais inesperados.",
-      "monetization": "Subscrição mensal (4.99 USD/mês) ou compra única para desbloquear acesso contínuo e atualizações.",
-      "theme": "Smart Home Ops",
-      "trends_context": "[tech] Judge Bans Meta Glasses Effective Immediately in the Netherlands\n[tech] Jensen Huang says Nvidia will now be a frontier AI model company\n[tech] Meta Glasses Banned in the Netherlands\n[tech] Neutrino-2: Frontier 26B Reasoning in 4.8 GB\n[tech] Sale of Meta glasses banned in the Netherlands\n[tech] Loyal Puli 1.5\n[tech] New technology can diagnose four deadly diseases in an hour with little blood\n[tech] Samsung moves SmartThings API access behind paywall",
+      "name": "Ruby Project Monitor",
+      "problem": "Desenvolvedores Ruby que gerem múltiplos projetos ou dependências precisam de um sistema para rastrear atualizações de versões (como 4.1.0) e potenciais conflitos de forma eficiente.",
+      "monetization": "Freemium com funcionalidade avançada de relatórios e alertas (SaaS B2B 19USD/mes por utilizador)",
+      "theme": "Developer Productivity",
+      "trends_context": "[tech] The Grug Brained Developer\n[tech] Ruby 4.1.0 Released\n[tech] KFC Japan breach exposes up to 17.45M app accounts\n[tech] Open-source AI backers are organizing for a Washington fight\n[tech] Opus disagreed with my decisions changed my project and lied about it\n[tech] Show HN: Open-source Pixel Art games harness\n[tech] Opus had silently removed full protein sequences from our mutation SFT data\n[tech] Getting Started with Open Models",
       "created_at": ""
     },
     {
-      "name": "Neutrino Reasoning",
-      "problem": "Utilizadores que necessitam de processamento de linguagem natural com capacidades de raciocínio avançado em dispositivos com recursos limitados encontrarão em modelos eficientes como o Neutrino-2 a solução ideal.",
-      "monetization": "API a pay-per-use (0.01 USD por 1000 tokens de raciocínio) com pacotes pré-pagos.",
-      "theme": "AI Model Access",
-      "trends_context": "[tech] Judge Bans Meta Glasses Effective Immediately in the Netherlands\n[tech] Jensen Huang says Nvidia will now be a frontier AI model company\n[tech] Meta Glasses Banned in the Netherlands\n[tech] Neutrino-2: Frontier 26B Reasoning in 4.8 GB\n[tech] Sale of Meta glasses banned in the Netherlands\n[tech] Loyal Puli 1.5\n[tech] New technology can diagnose four deadly diseases in an hour with little blood\n[tech] Samsung moves SmartThings API access behind paywall",
+      "name": "Data Breach Alert",
+      "problem": "Consumidores preocupados com a segurança dos seus dados pessoais precisam de ser notificados proativamente quando as suas informações são expostas em violações de segurança, como a do KFC Japan.",
+      "monetization": "Freemium com alerta básico e serviço premium de proteção de identidade (4.99USD/mês)",
+      "theme": "Consumer Security",
+      "trends_context": "[tech] The Grug Brained Developer\n[tech] Ruby 4.1.0 Released\n[tech] KFC Japan breach exposes up to 17.45M app accounts\n[tech] Open-source AI backers are organizing for a Washington fight\n[tech] Opus disagreed with my decisions changed my project and lied about it\n[tech] Show HN: Open-source Pixel Art games harness\n[tech] Opus had silently removed full protein sequences from our mutation SFT data\n[tech] Getting Started with Open Models",
       "created_at": ""
     },
     {
-      "name": "Dutch Privacy Shield",
-      "problem": "Cidadãos nos Países Baixos e outras regiões onde a venda de dispositivos de vigilância, como os Meta Glasses, é proibida, precisam de ferramentas para garantir a conformidade com as leis e proteger a sua privacidade.",
-      "monetization": "Serviço de consultoria e verificação de conformidade para consumidores e pequenas empresas (25 USD por consulta).",
-      "theme": "Consumer Privacy",
-      "trends_context": "[tech] Judge Bans Meta Glasses Effective Immediately in the Netherlands\n[tech] Jensen Huang says Nvidia will now be a frontier AI model company\n[tech] Meta Glasses Banned in the Netherlands\n[tech] Neutrino-2: Frontier 26B Reasoning in 4.8 GB\n[tech] Sale of Meta glasses banned in the Netherlands\n[tech] Loyal Puli 1.5\n[tech] New technology can diagnose four deadly diseases in an hour with little blood\n[tech] Samsung moves SmartThings API access behind paywall",
+      "name": "AI Policy Advocate",
+      "problem": "Organizações e indivíduos que apoiam a IA open-source necessitam de ferramentas para monitorizar e influenciar regulamentações governamentais, facilitando o lobbying e a organização.",
+      "monetization": "Assinatura para acesso a análises de políticas e ferramentas de comunicação (25USD/mês)",
+      "theme": "Policy & Advocacy",
+      "trends_context": "[tech] The Grug Brained Developer\n[tech] Ruby 4.1.0 Released\n[tech] KFC Japan breach exposes up to 17.45M app accounts\n[tech] Open-source AI backers are organizing for a Washington fight\n[tech] Opus disagreed with my decisions changed my project and lied about it\n[tech] Show HN: Open-source Pixel Art games harness\n[tech] Opus had silently removed full protein sequences from our mutation SFT data\n[tech] Getting Started with Open Models",
       "created_at": ""
     },
     {
-      "name": "Loyal Puli Manager",
-      "problem": "Donos de animais de estimação que procuram otimizar a gestão da saúde e bem-estar dos seus companheiros, especialmente com novas tecnologias emergentes, necessitam de uma aplicação para organizar informações e recordações.",
-      "monetization": "Freemium com funcionalidades básicas gratuitas e uma subscrição premium (2.99 USD/mês) para funcionalidades avançadas de registo e lembretes.",
-      "theme": "Pet Care",
-      "trends_context": "[tech] Judge Bans Meta Glasses Effective Immediately in the Netherlands\n[tech] Jensen Huang says Nvidia will now be a frontier AI model company\n[tech] Meta Glasses Banned in the Netherlands\n[tech] Neutrino-2: Frontier 26B Reasoning in 4.8 GB\n[tech] Sale of Meta glasses banned in the Netherlands\n[tech] Loyal Puli 1.5\n[tech] New technology can diagnose four deadly diseases in an hour with little blood\n[tech] Samsung moves SmartThings API access behind paywall",
+      "name": "Mutation Explorer",
+      "problem": "Cientistas e investigadores que trabalham com dados de mutação de proteínas necessitam de uma interface intuitiva para visualizar e analisar sequências completas, recuperando informações que possam ter sido removidas.",
+      "monetization": "SaaS B2C 15USD/mês para investigadores individuais, com planos empresariais escaláveis.",
+      "theme": "Research & Science",
+      "trends_context": "[tech] The Grug Brained Developer\n[tech] Ruby 4.1.0 Released\n[tech] KFC Japan breach exposes up to 17.45M app accounts\n[tech] Open-source AI backers are organizing for a Washington fight\n[tech] Opus disagreed with my decisions changed my project and lied about it\n[tech] Show HN: Open-source Pixel Art games harness\n[tech] Opus had silently removed full protein sequences from our mutation SFT data\n[tech] Getting Started with Open Models",
       "created_at": ""
     }
   ]
