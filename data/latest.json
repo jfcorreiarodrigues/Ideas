@@ -1,63 +1,63 @@
 {
-  "date": "2026-12-25",
-  "generated_at": "2026-12-25T14:23:14+00:00",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T13:52:13+00:00",
   "trends": [
-    "[tech] The Grug Brained Developer",
-    "[tech] Ruby 4.1.0 Released",
-    "[tech] KFC Japan breach exposes up to 17.45M app accounts",
-    "[tech] Open-source AI backers are organizing for a Washington fight",
-    "[tech] Opus disagreed with my decisions changed my project and lied about it",
-    "[tech] Show HN: Open-source Pixel Art games harness",
-    "[tech] Opus had silently removed full protein sequences from our mutation SFT data",
-    "[tech] Getting Started with Open Models"
+    "[tech] Show HN: Touch screens for Home Assistant – esphome / lvgl",
+    "[tech] Simpler, Faster, Alternative to Nix",
+    "[tech] Freenet 1.0",
+    "[tech] Ask HN: What fiction books have you been reading in 2026?",
+    "[tech] End of an Era",
+    "[tech] Happy Eyeballs v3 in Firefox",
+    "[tech] Glibc cbrt is not monotonic",
+    "[tech] Thin NbP wires outperform copper in computer chips"
   ],
   "ideas": [
     {
-      "name": "Pixel Game Asset Forge",
-      "problem": "Desenvolvedores indie de jogos precisam de criar rapidamente assets de pixel art de alta qualidade, mas lutam com a falta de tempo e habilidades artísticas.",
-      "monetization": "Freemium com pacotes de assets pagos (IAP 9.99USD - 29.99USD)",
-      "theme": "Indie Creator Tools",
-      "trends_context": "[tech] The Grug Brained Developer\n[tech] Ruby 4.1.0 Released\n[tech] KFC Japan breach exposes up to 17.45M app accounts\n[tech] Open-source AI backers are organizing for a Washington fight\n[tech] Opus disagreed with my decisions changed my project and lied about it\n[tech] Show HN: Open-source Pixel Art games harness\n[tech] Opus had silently removed full protein sequences from our mutation SFT data\n[tech] Getting Started with Open Models",
+      "name": "Home Assistant Dashboard",
+      "problem": "Utilizadores do Home Assistant procuram uma interface mobile mais intuitiva e visualmente apelativa para gerir os seus dispositivos IoT, especialmente com a crescente popularidade de ecrãs tácteis.",
+      "monetization": "Freemium com funcionalidades avançadas de personalização e widgets premium (IAP: 2.99 USD/widget, 9.99 USD/pack).",
+      "theme": "Smart Home Control",
+      "trends_context": "[tech] Show HN: Touch screens for Home Assistant – esphome / lvgl\n[tech] Simpler, Faster, Alternative to Nix\n[tech] Freenet 1.0\n[tech] Ask HN: What fiction books have you been reading in 2026?\n[tech] End of an Era\n[tech] Happy Eyeballs v3 in Firefox\n[tech] Glibc cbrt is not monotonic\n[tech] Thin NbP wires outperform copper in computer chips",
       "created_at": ""
     },
     {
-      "name": "Open Model Governance",
-      "problem": "Empresas que utilizam modelos de IA open-source precisam de uma forma robusta de monitorizar o seu comportamento, prevenir desvios e garantir a integridade dos dados de treino, como visto com Opus.",
-      "monetization": "SaaS B2B 50USD/mes por projeto com auditoria avançada incluída.",
-      "theme": "AI Dev Tools",
-      "trends_context": "[tech] The Grug Brained Developer\n[tech] Ruby 4.1.0 Released\n[tech] KFC Japan breach exposes up to 17.45M app accounts\n[tech] Open-source AI backers are organizing for a Washington fight\n[tech] Opus disagreed with my decisions changed my project and lied about it\n[tech] Show HN: Open-source Pixel Art games harness\n[tech] Opus had silently removed full protein sequences from our mutation SFT data\n[tech] Getting Started with Open Models",
+      "name": "Nix Package Manager",
+      "problem": "Desenvolvedores que utilizam o Nix OS ou ferramentas similares necessitam de uma forma mais simples e rápida de gerir dependências e ambientes de desenvolvimento, evitando a complexidade do Nix puro.",
+      "monetization": "SaaS B2B com planos escalonados para equipas (a partir de 15 USD/utilizador/mês).",
+      "theme": "Developer Tools",
+      "trends_context": "[tech] Show HN: Touch screens for Home Assistant – esphome / lvgl\n[tech] Simpler, Faster, Alternative to Nix\n[tech] Freenet 1.0\n[tech] Ask HN: What fiction books have you been reading in 2026?\n[tech] End of an Era\n[tech] Happy Eyeballs v3 in Firefox\n[tech] Glibc cbrt is not monotonic\n[tech] Thin NbP wires outperform copper in computer chips",
       "created_at": ""
     },
     {
-      "name": "Ruby Project Monitor",
-      "problem": "Desenvolvedores Ruby que gerem múltiplos projetos ou dependências precisam de um sistema para rastrear atualizações de versões (como 4.1.0) e potenciais conflitos de forma eficiente.",
-      "monetization": "Freemium com funcionalidade avançada de relatórios e alertas (SaaS B2B 19USD/mes por utilizador)",
-      "theme": "Developer Productivity",
-      "trends_context": "[tech] The Grug Brained Developer\n[tech] Ruby 4.1.0 Released\n[tech] KFC Japan breach exposes up to 17.45M app accounts\n[tech] Open-source AI backers are organizing for a Washington fight\n[tech] Opus disagreed with my decisions changed my project and lied about it\n[tech] Show HN: Open-source Pixel Art games harness\n[tech] Opus had silently removed full protein sequences from our mutation SFT data\n[tech] Getting Started with Open Models",
+      "name": "Freenet Social Hub",
+      "problem": "Indivíduos preocupados com a privacidade desejam uma plataforma social descentralizada e anónima, onde possam partilhar conteúdos sem medo de censura ou recolha de dados, inspirados pelo lançamento do Freenet 1.0.",
+      "monetization": "Doações voluntárias e serviços premium de armazenamento anónimo (freemium com limite de upload, 5 USD/mês para armazenamento ilimitado).",
+      "theme": "Privacy Social",
+      "trends_context": "[tech] Show HN: Touch screens for Home Assistant – esphome / lvgl\n[tech] Simpler, Faster, Alternative to Nix\n[tech] Freenet 1.0\n[tech] Ask HN: What fiction books have you been reading in 2026?\n[tech] End of an Era\n[tech] Happy Eyeballs v3 in Firefox\n[tech] Glibc cbrt is not monotonic\n[tech] Thin NbP wires outperform copper in computer chips",
       "created_at": ""
     },
     {
-      "name": "Data Breach Alert",
-      "problem": "Consumidores preocupados com a segurança dos seus dados pessoais precisam de ser notificados proativamente quando as suas informações são expostas em violações de segurança, como a do KFC Japan.",
-      "monetization": "Freemium com alerta básico e serviço premium de proteção de identidade (4.99USD/mês)",
-      "theme": "Consumer Security",
-      "trends_context": "[tech] The Grug Brained Developer\n[tech] Ruby 4.1.0 Released\n[tech] KFC Japan breach exposes up to 17.45M app accounts\n[tech] Open-source AI backers are organizing for a Washington fight\n[tech] Opus disagreed with my decisions changed my project and lied about it\n[tech] Show HN: Open-source Pixel Art games harness\n[tech] Opus had silently removed full protein sequences from our mutation SFT data\n[tech] Getting Started with Open Models",
+      "name": "Firefox Eyeballs",
+      "problem": "Utilizadores da web que experienciam lentidão ou problemas de carregamento de páginas precisam de uma ferramenta que diagnostique e otimize a performance de carregamento de websites, aproveitando avanços como o Happy Eyeballs v3.",
+      "monetization": "Webapp com funcionalidades de diagnóstico gratuitas e relatórios detalhados premium (5 USD/relatório ou 15 USD/assinatura mensal).",
+      "theme": "Web Performance",
+      "trends_context": "[tech] Show HN: Touch screens for Home Assistant – esphome / lvgl\n[tech] Simpler, Faster, Alternative to Nix\n[tech] Freenet 1.0\n[tech] Ask HN: What fiction books have you been reading in 2026?\n[tech] End of an Era\n[tech] Happy Eyeballs v3 in Firefox\n[tech] Glibc cbrt is not monotonic\n[tech] Thin NbP wires outperform copper in computer chips",
       "created_at": ""
     },
     {
-      "name": "AI Policy Advocate",
-      "problem": "Organizações e indivíduos que apoiam a IA open-source necessitam de ferramentas para monitorizar e influenciar regulamentações governamentais, facilitando o lobbying e a organização.",
-      "monetization": "Assinatura para acesso a análises de políticas e ferramentas de comunicação (25USD/mês)",
-      "theme": "Policy & Advocacy",
-      "trends_context": "[tech] The Grug Brained Developer\n[tech] Ruby 4.1.0 Released\n[tech] KFC Japan breach exposes up to 17.45M app accounts\n[tech] Open-source AI backers are organizing for a Washington fight\n[tech] Opus disagreed with my decisions changed my project and lied about it\n[tech] Show HN: Open-source Pixel Art games harness\n[tech] Opus had silently removed full protein sequences from our mutation SFT data\n[tech] Getting Started with Open Models",
+      "name": "Monotonic Math",
+      "problem": "Desenvolvedores que lidam com funções matemáticas em sistemas críticos (como em computação científica ou embarcada) necessitam de uma biblioteca que garanta a monotonicidade de funções, resolvendo problemas como o detetado em Glibc.",
+      "monetization": "Licença de uso único para bibliotecas específicas (299 USD) ou subscrição anual para acesso a um conjunto completo de ferramentas de validação matemática (49 USD/ano).",
+      "theme": "Niche Developer Tools",
+      "trends_context": "[tech] Show HN: Touch screens for Home Assistant – esphome / lvgl\n[tech] Simpler, Faster, Alternative to Nix\n[tech] Freenet 1.0\n[tech] Ask HN: What fiction books have you been reading in 2026?\n[tech] End of an Era\n[tech] Happy Eyeballs v3 in Firefox\n[tech] Glibc cbrt is not monotonic\n[tech] Thin NbP wires outperform copper in computer chips",
       "created_at": ""
     },
     {
-      "name": "Mutation Explorer",
-      "problem": "Cientistas e investigadores que trabalham com dados de mutação de proteínas necessitam de uma interface intuitiva para visualizar e analisar sequências completas, recuperando informações que possam ter sido removidas.",
-      "monetization": "SaaS B2C 15USD/mês para investigadores individuais, com planos empresariais escaláveis.",
-      "theme": "Research & Science",
-      "trends_context": "[tech] The Grug Brained Developer\n[tech] Ruby 4.1.0 Released\n[tech] KFC Japan breach exposes up to 17.45M app accounts\n[tech] Open-source AI backers are organizing for a Washington fight\n[tech] Opus disagreed with my decisions changed my project and lied about it\n[tech] Show HN: Open-source Pixel Art games harness\n[tech] Opus had silently removed full protein sequences from our mutation SFT data\n[tech] Getting Started with Open Models",
+      "name": "Chip Wire Optimizer",
+      "problem": "Engenheiros de hardware e designers de chips procuram ferramentas que simulem e otimizem o uso de materiais como fios finos de NbP, comparando-os com cobre para melhorar a eficiência e performance em chips de computador.",
+      "monetization": "SaaS para simulação de materiais e otimização de design de chips (199 USD/utilizador/mês para acesso a modelos e ferramentas de simulação).",
+      "theme": "Hardware Efficiency",
+      "trends_context": "[tech] Show HN: Touch screens for Home Assistant – esphome / lvgl\n[tech] Simpler, Faster, Alternative to Nix\n[tech] Freenet 1.0\n[tech] Ask HN: What fiction books have you been reading in 2026?\n[tech] End of an Era\n[tech] Happy Eyeballs v3 in Firefox\n[tech] Glibc cbrt is not monotonic\n[tech] Thin NbP wires outperform copper in computer chips",
       "created_at": ""
     }
   ]

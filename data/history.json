@@ -16996,5 +16996,69 @@
         "created_at": ""
       }
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "generated_at": "2026-12-26T13:52:13+00:00",
+    "trends": [
+      "[tech] Show HN: Touch screens for Home Assistant – esphome / lvgl",
+      "[tech] Simpler, Faster, Alternative to Nix",
+      "[tech] Freenet 1.0",
+      "[tech] Ask HN: What fiction books have you been reading in 2026?",
+      "[tech] End of an Era",
+      "[tech] Happy Eyeballs v3 in Firefox",
+      "[tech] Glibc cbrt is not monotonic",
+      "[tech] Thin NbP wires outperform copper in computer chips"
+    ],
+    "ideas": [
+      {
+        "name": "Home Assistant Dashboard",
+        "problem": "Utilizadores do Home Assistant procuram uma interface mobile mais intuitiva e visualmente apelativa para gerir os seus dispositivos IoT, especialmente com a crescente popularidade de ecrãs tácteis.",
+        "monetization": "Freemium com funcionalidades avançadas de personalização e widgets premium (IAP: 2.99 USD/widget, 9.99 USD/pack).",
+        "theme": "Smart Home Control",
+        "trends_context": "[tech] Show HN: Touch screens for Home Assistant – esphome / lvgl\n[tech] Simpler, Faster, Alternative to Nix\n[tech] Freenet 1.0\n[tech] Ask HN: What fiction books have you been reading in 2026?\n[tech] End of an Era\n[tech] Happy Eyeballs v3 in Firefox\n[tech] Glibc cbrt is not monotonic\n[tech] Thin NbP wires outperform copper in computer chips",
+        "created_at": ""
+      },
+      {
+        "name": "Nix Package Manager",
+        "problem": "Desenvolvedores que utilizam o Nix OS ou ferramentas similares necessitam de uma forma mais simples e rápida de gerir dependências e ambientes de desenvolvimento, evitando a complexidade do Nix puro.",
+        "monetization": "SaaS B2B com planos escalonados para equipas (a partir de 15 USD/utilizador/mês).",
+        "theme": "Developer Tools",
+        "trends_context": "[tech] Show HN: Touch screens for Home Assistant – esphome / lvgl\n[tech] Simpler, Faster, Alternative to Nix\n[tech] Freenet 1.0\n[tech] Ask HN: What fiction books have you been reading in 2026?\n[tech] End of an Era\n[tech] Happy Eyeballs v3 in Firefox\n[tech] Glibc cbrt is not monotonic\n[tech] Thin NbP wires outperform copper in computer chips",
+        "created_at": ""
+      },
+      {
+        "name": "Freenet Social Hub",
+        "problem": "Indivíduos preocupados com a privacidade desejam uma plataforma social descentralizada e anónima, onde possam partilhar conteúdos sem medo de censura ou recolha de dados, inspirados pelo lançamento do Freenet 1.0.",
+        "monetization": "Doações voluntárias e serviços premium de armazenamento anónimo (freemium com limite de upload, 5 USD/mês para armazenamento ilimitado).",
+        "theme": "Privacy Social",
+        "trends_context": "[tech] Show HN: Touch screens for Home Assistant – esphome / lvgl\n[tech] Simpler, Faster, Alternative to Nix\n[tech] Freenet 1.0\n[tech] Ask HN: What fiction books have you been reading in 2026?\n[tech] End of an Era\n[tech] Happy Eyeballs v3 in Firefox\n[tech] Glibc cbrt is not monotonic\n[tech] Thin NbP wires outperform copper in computer chips",
+        "created_at": ""
+      },
+      {
+        "name": "Firefox Eyeballs",
+        "problem": "Utilizadores da web que experienciam lentidão ou problemas de carregamento de páginas precisam de uma ferramenta que diagnostique e otimize a performance de carregamento de websites, aproveitando avanços como o Happy Eyeballs v3.",
+        "monetization": "Webapp com funcionalidades de diagnóstico gratuitas e relatórios detalhados premium (5 USD/relatório ou 15 USD/assinatura mensal).",
+        "theme": "Web Performance",
+        "trends_context": "[tech] Show HN: Touch screens for Home Assistant – esphome / lvgl\n[tech] Simpler, Faster, Alternative to Nix\n[tech] Freenet 1.0\n[tech] Ask HN: What fiction books have you been reading in 2026?\n[tech] End of an Era\n[tech] Happy Eyeballs v3 in Firefox\n[tech] Glibc cbrt is not monotonic\n[tech] Thin NbP wires outperform copper in computer chips",
+        "created_at": ""
+      },
+      {
+        "name": "Monotonic Math",
+        "problem": "Desenvolvedores que lidam com funções matemáticas em sistemas críticos (como em computação científica ou embarcada) necessitam de uma biblioteca que garanta a monotonicidade de funções, resolvendo problemas como o detetado em Glibc.",
+        "monetization": "Licença de uso único para bibliotecas específicas (299 USD) ou subscrição anual para acesso a um conjunto completo de ferramentas de validação matemática (49 USD/ano).",
+        "theme": "Niche Developer Tools",
+        "trends_context": "[tech] Show HN: Touch screens for Home Assistant – esphome / lvgl\n[tech] Simpler, Faster, Alternative to Nix\n[tech] Freenet 1.0\n[tech] Ask HN: What fiction books have you been reading in 2026?\n[tech] End of an Era\n[tech] Happy Eyeballs v3 in Firefox\n[tech] Glibc cbrt is not monotonic\n[tech] Thin NbP wires outperform copper in computer chips",
+        "created_at": ""
+      },
+      {
+        "name": "Chip Wire Optimizer",
+        "problem": "Engenheiros de hardware e designers de chips procuram ferramentas que simulem e otimizem o uso de materiais como fios finos de NbP, comparando-os com cobre para melhorar a eficiência e performance em chips de computador.",
+        "monetization": "SaaS para simulação de materiais e otimização de design de chips (199 USD/utilizador/mês para acesso a modelos e ferramentas de simulação).",
+        "theme": "Hardware Efficiency",
+        "trends_context": "[tech] Show HN: Touch screens for Home Assistant – esphome / lvgl\n[tech] Simpler, Faster, Alternative to Nix\n[tech] Freenet 1.0\n[tech] Ask HN: What fiction books have you been reading in 2026?\n[tech] End of an Era\n[tech] Happy Eyeballs v3 in Firefox\n[tech] Glibc cbrt is not monotonic\n[tech] Thin NbP wires outperform copper in computer chips",
+        "created_at": ""
+      }
+    ]
   }
 ]
