@@ -17060,5 +17060,69 @@
         "created_at": ""
       }
     ]
+  },
+  {
+    "date": "2026-12-27",
+    "generated_at": "2026-12-27T14:05:42+00:00",
+    "trends": [
+      "[tech] New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+      "[tech] Asahi Linux Progress Linux 7.4",
+      "[tech] Dav1d 1.6.0 Concorde",
+      "[tech] Agents write code faster than your pipeline can check it",
+      "[tech] Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "[tech] I spent 4 days trying to fake a human mouse",
+      "[tech] He was one of the World's most wanted men. So he bought a west African country",
+      "[tech] Japan's word of the year is 'gyurareru', a term for losing your job to AI"
+    ],
+    "ideas": [
+      {
+        "name": "AI Proofing Assistant",
+        "problem": "Developers struggle to keep pace with AI advancements that automate coding tasks. This tool helps identify and adapt workflows to maintain human relevance in software development.",
+        "monetization": "SaaS B2B - Tiered subscription based on team size and features, from $49/month.",
+        "theme": "AI Dev Tools",
+        "trends_context": "[tech] New Collision Attacks on SHA-512 (37- and 38-step practical collisions)\n[tech] Asahi Linux Progress Linux 7.4\n[tech] Dav1d 1.6.0 Concorde\n[tech] Agents write code faster than your pipeline can check it\n[tech] Filling arbitrary shapes with non-overlapping procedural floral patterns\n[tech] I spent 4 days trying to fake a human mouse\n[tech] He was one of the World's most wanted men. So he bought a west African country\n[tech] Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+        "created_at": ""
+      },
+      {
+        "name": "Floral Pattern Creator",
+        "problem": "Artists and designers need unique, non-overlapping procedural patterns for digital art and print. This app generates intricate floral designs for various applications.",
+        "monetization": "Freemium with Pro features - Basic generation free, advanced customization and export options for $9.99 one-time purchase or $4.99/month subscription.",
+        "theme": "Creator Productivity",
+        "trends_context": "[tech] New Collision Attacks on SHA-512 (37- and 38-step practical collisions)\n[tech] Asahi Linux Progress Linux 7.4\n[tech] Dav1d 1.6.0 Concorde\n[tech] Agents write code faster than your pipeline can check it\n[tech] Filling arbitrary shapes with non-overlapping procedural floral patterns\n[tech] I spent 4 days trying to fake a human mouse\n[tech] He was one of the World's most wanted men. So he bought a west African country\n[tech] Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+        "created_at": ""
+      },
+      {
+        "name": "Job Loss Predictor",
+        "problem": "Individuals are concerned about job displacement due to AI. This app analyzes industry trends and individual skill sets to provide personalized risk assessments and suggest reskilling opportunities.",
+        "monetization": "Subscription service - $7.99/month for personalized reports and recommendations.",
+        "theme": "Career Resilience",
+        "trends_context": "[tech] New Collision Attacks on SHA-512 (37- and 38-step practical collisions)\n[tech] Asahi Linux Progress Linux 7.4\n[tech] Dav1d 1.6.0 Concorde\n[tech] Agents write code faster than your pipeline can check it\n[tech] Filling arbitrary shapes with non-overlapping procedural floral patterns\n[tech] I spent 4 days trying to fake a human mouse\n[tech] He was one of the World's most wanted men. So he bought a west African country\n[tech] Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+        "created_at": ""
+      },
+      {
+        "name": "Secure SHA-512 Auditor",
+        "problem": "Organizations need to ensure the integrity of their data hashing algorithms against emerging collision attacks. This tool provides rapid vulnerability scanning and reporting for SHA-512 implementations.",
+        "monetization": "SaaS B2B - Per-scan fee starting at $99, with enterprise-level subscription packages for continuous monitoring.",
+        "theme": "Cybersecurity Audit",
+        "trends_context": "[tech] New Collision Attacks on SHA-512 (37- and 38-step practical collisions)\n[tech] Asahi Linux Progress Linux 7.4\n[tech] Dav1d 1.6.0 Concorde\n[tech] Agents write code faster than your pipeline can check it\n[tech] Filling arbitrary shapes with non-overlapping procedural floral patterns\n[tech] I spent 4 days trying to fake a human mouse\n[tech] He was one of the World's most wanted men. So he bought a west African country\n[tech] Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+        "created_at": ""
+      },
+      {
+        "name": "Human Mouse Simulator",
+        "problem": "AI researchers and QA testers need to evaluate human-like interaction patterns for bots and agents. This app simulates realistic, non-bot-like mouse movements for A/B testing and behavioral analysis.",
+        "monetization": "Developer License - $199 one-time purchase per developer or $499 for team license.",
+        "theme": "User Experience Testing",
+        "trends_context": "[tech] New Collision Attacks on SHA-512 (37- and 38-step practical collisions)\n[tech] Asahi Linux Progress Linux 7.4\n[tech] Dav1d 1.6.0 Concorde\n[tech] Agents write code faster than your pipeline can check it\n[tech] Filling arbitrary shapes with non-overlapping procedural floral patterns\n[tech] I spent 4 days trying to fake a human mouse\n[tech] He was one of the World's most wanted men. So he bought a west African country\n[tech] Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+        "created_at": ""
+      },
+      {
+        "name": "Local Country Advisor",
+        "problem": "Businesses and individuals seeking to establish a presence in specific, less common economic regions need tailored advice and support. This platform connects users with local experts and resources for navigating unique market dynamics.",
+        "monetization": "Consultation Marketplace - Commission on successful connections and advisory services, averaging 15% of transaction value.",
+        "theme": "Niche Business Growth",
+        "trends_context": "[tech] New Collision Attacks on SHA-512 (37- and 38-step practical collisions)\n[tech] Asahi Linux Progress Linux 7.4\n[tech] Dav1d 1.6.0 Concorde\n[tech] Agents write code faster than your pipeline can check it\n[tech] Filling arbitrary shapes with non-overlapping procedural floral patterns\n[tech] I spent 4 days trying to fake a human mouse\n[tech] He was one of the World's most wanted men. So he bought a west African country\n[tech] Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+        "created_at": ""
+      }
+    ]
   }
 ]
