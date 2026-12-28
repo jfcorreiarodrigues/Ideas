@@ -17124,5 +17124,69 @@
         "created_at": ""
       }
     ]
+  },
+  {
+    "date": "2026-12-28",
+    "generated_at": "2026-12-28T17:21:33+00:00",
+    "trends": [
+      "[tech] OpenSSH 10.7",
+      "[tech] Claymation with Three.js",
+      "[tech] A SpaceX Odyssey: Hacking the Starlink User Terminal",
+      "[tech] Anthropic is stealing researchers' work and banning their accounts?",
+      "[tech] A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
+      "[tech] QBasically",
+      "[tech] Magic the Gathering and D&D staff have unionized",
+      "[tech] Writing Leads to Thinking"
+    ],
+    "ideas": [
+      {
+        "name": "Space Odyssey Tracker",
+        "problem": "Usuários fascinados pela exploração espacial e projetos como Starlink desejam um agregador centralizado de notícias, atualizações de missões e conteúdo visual imersivo. Voltado para entusiastas da astronomia e futurismo.",
+        "monetization": "Freemium com conteúdo premium para assinantes (9.99USD/mês) e venda de mercadorias temáticas.",
+        "theme": "Space Exploration Consumer",
+        "trends_context": "[tech] OpenSSH 10.7\n[tech] Claymation with Three.js\n[tech] A SpaceX Odyssey: Hacking the Starlink User Terminal\n[tech] Anthropic is stealing researchers' work and banning their accounts?\n[tech] A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test\n[tech] QBasically\n[tech] Magic the Gathering and D&D staff have unionized\n[tech] Writing Leads to Thinking",
+        "created_at": ""
+      },
+      {
+        "name": "Union Voice Platform",
+        "problem": "Trabalhadores em empresas que estão a formar ou já formaram sindicatos precisam de uma plataforma segura e privada para comunicação, organização e partilha de informações. Ideal para membros de sindicatos e ativistas trabalhistas.",
+        "monetization": "Modelo de assinatura para organizações sindicais (planos escalonados baseados no número de membros) e recursos avançados opcionais.",
+        "theme": "Worker Advocacy Consumer",
+        "trends_context": "[tech] OpenSSH 10.7\n[tech] Claymation with Three.js\n[tech] A SpaceX Odyssey: Hacking the Starlink User Terminal\n[tech] Anthropic is stealing researchers' work and banning their accounts?\n[tech] A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test\n[tech] QBasically\n[tech] Magic the Gathering and D&D staff have unionized\n[tech] Writing Leads to Thinking",
+        "created_at": ""
+      },
+      {
+        "name": "Visual Thinking Canvas",
+        "problem": "Profissionais criativos, estudantes e pensadores que se beneficiam de representações visuais para organizar ideias e aprimorar o pensamento, mas que acham as ferramentas existentes complexas ou limitadas. Focado em brainstorming e gestão de conhecimento.",
+        "monetization": "SaaS com planos freemium e premium (a partir de 15USD/mês) com recursos de colaboração e armazenamento expandido.",
+        "theme": "Productivity Creator",
+        "trends_context": "[tech] OpenSSH 10.7\n[tech] Claymation with Three.js\n[tech] A SpaceX Odyssey: Hacking the Starlink User Terminal\n[tech] Anthropic is stealing researchers' work and banning their accounts?\n[tech] A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test\n[tech] QBasically\n[tech] Magic the Gathering and D&D staff have unionized\n[tech] Writing Leads to Thinking",
+        "created_at": ""
+      },
+      {
+        "name": "AI Research Guard",
+        "problem": "Pesquisadores de IA que estão preocupados com a propriedade intelectual e potenciais usos indevidos de seu trabalho, necessitando de ferramentas para monitorar e gerir o acesso às suas publicações e dados de pesquisa. Para laboratórios de IA e pesquisadores individuais.",
+        "monetization": "SaaS B2B com planos baseados no volume de pesquisa e número de usuários (a partir de 99USD/mês).",
+        "theme": "AI Dev Tools",
+        "trends_context": "[tech] OpenSSH 10.7\n[tech] Claymation with Three.js\n[tech] A SpaceX Odyssey: Hacking the Starlink User Terminal\n[tech] Anthropic is stealing researchers' work and banning their accounts?\n[tech] A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test\n[tech] QBasically\n[tech] Magic the Gathering and D&D staff have unionized\n[tech] Writing Leads to Thinking",
+        "created_at": ""
+      },
+      {
+        "name": "Nuclear Flash Detector",
+        "problem": "Agências governamentais, ONGs e acadêmicos que monitoram atividades nucleares e buscam fontes de dados confiáveis e análises automáticas sobre detecções históricas e potenciais. Focado em segurança global e histórico.",
+        "monetization": "Assinatura para acesso a dados e análises (planos corporativos e de pesquisa, a partir de 299USD/mês).",
+        "theme": "Security Intelligence",
+        "trends_context": "[tech] OpenSSH 10.7\n[tech] Claymation with Three.js\n[tech] A SpaceX Odyssey: Hacking the Starlink User Terminal\n[tech] Anthropic is stealing researchers' work and banning their accounts?\n[tech] A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test\n[tech] QBasically\n[tech] Magic the Gathering and D&D staff have unionized\n[tech] Writing Leads to Thinking",
+        "created_at": ""
+      },
+      {
+        "name": "Three.js Art Studio",
+        "problem": "Artistas e desenvolvedores indie que desejam criar e partilhar experiências visuais 3D imersivas e interativas usando Three.js, mas precisam de um ambiente de desenvolvimento simplificado e ferramentas de exportação fáceis. Para criadores de conteúdo digital e artistas 3D.",
+        "monetization": "Freemium com recursos avançados (plugins, templates) e uma loja de assets (taxa de 15% sobre vendas).",
+        "theme": "Creator Economy Visual",
+        "trends_context": "[tech] OpenSSH 10.7\n[tech] Claymation with Three.js\n[tech] A SpaceX Odyssey: Hacking the Starlink User Terminal\n[tech] Anthropic is stealing researchers' work and banning their accounts?\n[tech] A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test\n[tech] QBasically\n[tech] Magic the Gathering and D&D staff have unionized\n[tech] Writing Leads to Thinking",
+        "created_at": ""
+      }
+    ]
   }
 ]
