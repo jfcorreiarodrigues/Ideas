@@ -1,63 +1,55 @@
 {
-  "date": "2026-12-29",
-  "generated_at": "2026-12-29T15:30:27+00:00",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T14:46:57+00:00",
   "trends": [
-    "[tech] Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-    "[tech] Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-    "[tech] Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
-    "[tech] Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
-    "[tech] Taming Reward Seeking in Inkling 2 Small and Mini",
-    "[tech] Those times the US military tried to shoot down the planet Venus",
-    "[tech] Removing a fraud prevention test from Claude",
-    "[tech] I'm starting to feel like I need a lawyer present when talking to Claude"
+    "[tech] Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+    "[tech] Show HN: Websites that closed for the holidays for security reasons",
+    "[tech] A 26-year-old glibc bug that gives you root without a password",
+    "[tech] Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+    "[tech] A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
+    "[tech] Ask HN: Best short but information dense books?",
+    "[tech] A fast, formally verified, and trustworthy Wasm compiler",
+    "[tech] Beating Neural Nets with Code"
   ],
   "ideas": [
     {
-      "name": "AI Code Security Check",
-      "problem": "Developers are concerned about the security of code generated or processed by AI models, especially given recent reports of code copying. This tool would analyze AI-generated or AI-assisted code for potential vulnerabilities and adherence to secure coding practices.",
-      "monetization": "SaaS B2B 49 USD/mes por equipa",
-      "theme": "AI Dev Tools",
-      "trends_context": "[tech] Google says attacker copied Gemini 4 Hydrogen and Carbon code\n[tech] Sony updates PlayStation privacy policy with AI rules users can't opt out of\n[tech] Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.\n[tech] Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model\n[tech] Taming Reward Seeking in Inkling 2 Small and Mini\n[tech] Those times the US military tried to shoot down the planet Venus\n[tech] Removing a fraud prevention test from Claude\n[tech] I'm starting to feel like I need a lawyer present when talking to Claude",
+      "name": "Secure Coding Habits",
+      "problem": "Developers often struggle to understand and implement robust security practices beyond basic requirements. This app provides bite-sized, actionable security training and checks tailored for everyday coding tasks.",
+      "monetization": "Freemium with premium features (advanced checks, team collaboration) at $15/month",
+      "theme": "Tech Security",
+      "trends_context": "[tech] Ask HN: Is requiring Full Disk Access for a coding test normal now?\n[tech] Show HN: Websites that closed for the holidays for security reasons\n[tech] A 26-year-old glibc bug that gives you root without a password\n[tech] Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]\n[tech] A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank\n[tech] Ask HN: Best short but information dense books?\n[tech] A fast, formally verified, and trustworthy Wasm compiler\n[tech] Beating Neural Nets with Code",
       "created_at": ""
     },
     {
-      "name": "Personal Privacy Shield",
-      "problem": "Users are increasingly worried about how their data is being used, especially with new AI policies from large tech companies that offer no opt-out. This app would help users manage and understand their digital footprint across services, providing alerts and simplified control over privacy settings.",
-      "monetization": "Freemium + Premium Subscription 2.99 USD/mes",
-      "theme": "Consumer Privacy",
-      "trends_context": "[tech] Google says attacker copied Gemini 4 Hydrogen and Carbon code\n[tech] Sony updates PlayStation privacy policy with AI rules users can't opt out of\n[tech] Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.\n[tech] Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model\n[tech] Taming Reward Seeking in Inkling 2 Small and Mini\n[tech] Those times the US military tried to shoot down the planet Venus\n[tech] Removing a fraud prevention test from Claude\n[tech] I'm starting to feel like I need a lawyer present when talking to Claude",
+      "name": "Niche Book Finder",
+      "problem": "Readers looking for highly specific or information-dense books beyond mainstream recommendations find it difficult to discover relevant titles. This app uses advanced filtering and community suggestions to surface niche literary gems.",
+      "monetization": "Affiliate marketing with book retailers (commission on sales), premium subscription for ad-free experience and personalized recommendations ($3.99/month).",
+      "theme": "Consumer Discovery",
+      "trends_context": "[tech] Ask HN: Is requiring Full Disk Access for a coding test normal now?\n[tech] Show HN: Websites that closed for the holidays for security reasons\n[tech] A 26-year-old glibc bug that gives you root without a password\n[tech] Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]\n[tech] A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank\n[tech] Ask HN: Best short but information dense books?\n[tech] A fast, formally verified, and trustworthy Wasm compiler\n[tech] Beating Neural Nets with Code",
       "created_at": ""
     },
     {
-      "name": "Academic Proof Verifier",
-      "problem": "The claim of 'Lean Proofs' for complex mathematical theorems like Langlands Reciprocity raises questions about verification and accessibility for the broader academic community. This tool would provide a platform for semi-automated verification and explanation of advanced mathematical proofs.",
-      "monetization": "SaaS B2D (Academia) 199 USD/ano por instituição",
-      "theme": "Research Support",
-      "trends_context": "[tech] Google says attacker copied Gemini 4 Hydrogen and Carbon code\n[tech] Sony updates PlayStation privacy policy with AI rules users can't opt out of\n[tech] Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.\n[tech] Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model\n[tech] Taming Reward Seeking in Inkling 2 Small and Mini\n[tech] Those times the US military tried to shoot down the planet Venus\n[tech] Removing a fraud prevention test from Claude\n[tech] I'm starting to feel like I need a lawyer present when talking to Claude",
-      "created_at": ""
-    },
-    {
-      "name": "Open Source TTS Studio",
-      "problem": "High-quality Text-to-Speech models are often proprietary or resource-intensive. This app, inspired by open-source models like Kanti TTS, would offer an easy-to-use interface for creators to generate custom voiceovers with various open-source TTS engines, allowing for local and cloud-based processing.",
-      "monetization": "Freemium + Pay-per-use for advanced features 0.50 USD por minuto de áudio",
-      "theme": "Creator Economy",
-      "trends_context": "[tech] Google says attacker copied Gemini 4 Hydrogen and Carbon code\n[tech] Sony updates PlayStation privacy policy with AI rules users can't opt out of\n[tech] Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.\n[tech] Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model\n[tech] Taming Reward Seeking in Inkling 2 Small and Mini\n[tech] Those times the US military tried to shoot down the planet Venus\n[tech] Removing a fraud prevention test from Claude\n[tech] I'm starting to feel like I need a lawyer present when talking to Claude",
-      "created_at": ""
-    },
-    {
-      "name": "Local Business Review Guardian",
-      "problem": "Small businesses, particularly those not tech-savvy, struggle with managing online reviews and detecting fraudulent activity that could harm their reputation. This app would monitor reviews across platforms, flag suspicious entries, and offer simple tools for responding.",
-      "monetization": "SaaS B2B 39 USD/mes por negócio",
+      "name": "Small Business Security Audit",
+      "problem": "Small businesses often lack the budget or expertise for comprehensive cybersecurity assessments, leaving them vulnerable to attacks. This app provides an accessible, automated security audit tool for common business vulnerabilities.",
+      "monetization": "SaaS B2B with tiered pricing based on business size and features, starting at $99/month.",
       "theme": "Small Business Ops",
-      "trends_context": "[tech] Google says attacker copied Gemini 4 Hydrogen and Carbon code\n[tech] Sony updates PlayStation privacy policy with AI rules users can't opt out of\n[tech] Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.\n[tech] Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model\n[tech] Taming Reward Seeking in Inkling 2 Small and Mini\n[tech] Those times the US military tried to shoot down the planet Venus\n[tech] Removing a fraud prevention test from Claude\n[tech] I'm starting to feel like I need a lawyer present when talking to Claude",
+      "trends_context": "[tech] Ask HN: Is requiring Full Disk Access for a coding test normal now?\n[tech] Show HN: Websites that closed for the holidays for security reasons\n[tech] A 26-year-old glibc bug that gives you root without a password\n[tech] Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]\n[tech] A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank\n[tech] Ask HN: Best short but information dense books?\n[tech] A fast, formally verified, and trustworthy Wasm compiler\n[tech] Beating Neural Nets with Code",
       "created_at": ""
     },
     {
-      "name": "AI Ethics Navigator",
-      "problem": "As AI becomes more integrated into daily life, consumers are grappling with ethical implications, such as AI making decisions they can't opt out of or feeling the need for legal counsel when interacting with AI. This app provides educational content and tools to help users understand and navigate the ethical considerations of AI interactions.",
-      "monetization": "Freemium + In-app purchases for premium courses 19.99 USD por curso",
-      "theme": "Consumer Education",
-      "trends_context": "[tech] Google says attacker copied Gemini 4 Hydrogen and Carbon code\n[tech] Sony updates PlayStation privacy policy with AI rules users can't opt out of\n[tech] Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.\n[tech] Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model\n[tech] Taming Reward Seeking in Inkling 2 Small and Mini\n[tech] Those times the US military tried to shoot down the planet Venus\n[tech] Removing a fraud prevention test from Claude\n[tech] I'm starting to feel like I need a lawyer present when talking to Claude",
+      "name": "Formal Verification Assistant",
+      "problem": "Developers working with formal verification tools can find the learning curve steep and the process cumbersome. This AI-powered assistant streamlines the creation and management of formally verified code, offering intelligent suggestions and error detection.",
+      "monetization": "SaaS B2B for developers and teams, $49/user/month with volume discounts.",
+      "theme": "AI Dev Tools",
+      "trends_context": "[tech] Ask HN: Is requiring Full Disk Access for a coding test normal now?\n[tech] Show HN: Websites that closed for the holidays for security reasons\n[tech] A 26-year-old glibc bug that gives you root without a password\n[tech] Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]\n[tech] A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank\n[tech] Ask HN: Best short but information dense books?\n[tech] A fast, formally verified, and trustworthy Wasm compiler\n[tech] Beating Neural Nets with Code",
+      "created_at": ""
+    },
+    {
+      "name": "Holiday Closure Planner",
+      "problem": "Businesses, especially smaller ones, often overlook the logistical and communication aspects of planned closures (holidays, maintenance). This app helps manage notification schedules, out-of-office responses, and internal task assignments for seamless breaks.",
+      "monetization": "Freemium with paid tiers for advanced scheduling, team access, and custom branding for business announcements ($10/month for basic, $30/month for pro).",
+      "theme": "Small Business Ops",
+      "trends_context": "[tech] Ask HN: Is requiring Full Disk Access for a coding test normal now?\n[tech] Show HN: Websites that closed for the holidays for security reasons\n[tech] A 26-year-old glibc bug that gives you root without a password\n[tech] Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]\n[tech] A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank\n[tech] Ask HN: Best short but information dense books?\n[tech] A fast, formally verified, and trustworthy Wasm compiler\n[tech] Beating Neural Nets with Code",
       "created_at": ""
     }
   ]
