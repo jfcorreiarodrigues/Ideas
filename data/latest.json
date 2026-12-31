@@ -1,55 +1,55 @@
 {
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30T14:46:57+00:00",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T14:58:27+00:00",
   "trends": [
-    "[tech] Ask HN: Is requiring Full Disk Access for a coding test normal now?",
-    "[tech] Show HN: Websites that closed for the holidays for security reasons",
-    "[tech] A 26-year-old glibc bug that gives you root without a password",
-    "[tech] Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
-    "[tech] A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
-    "[tech] Ask HN: Best short but information dense books?",
-    "[tech] A fast, formally verified, and trustworthy Wasm compiler",
-    "[tech] Beating Neural Nets with Code"
+    "[tech] Claude Sift Beacon Evidence",
+    "[tech] Performance Prompts",
+    "[tech] Tell HN: Happy New Year",
+    "[tech] JD.com to train 100k engineers to run robots remotely",
+    "[tech] 9,502 programming languages in one self-reproducing loop",
+    "[tech] Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+    "[tech] Maybe We're All a Bit Liable?",
+    "[tech] 4chan has now banned real pornography site-wide"
   ],
   "ideas": [
     {
-      "name": "Secure Coding Habits",
-      "problem": "Developers often struggle to understand and implement robust security practices beyond basic requirements. This app provides bite-sized, actionable security training and checks tailored for everyday coding tasks.",
-      "monetization": "Freemium with premium features (advanced checks, team collaboration) at $15/month",
-      "theme": "Tech Security",
-      "trends_context": "[tech] Ask HN: Is requiring Full Disk Access for a coding test normal now?\n[tech] Show HN: Websites that closed for the holidays for security reasons\n[tech] A 26-year-old glibc bug that gives you root without a password\n[tech] Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]\n[tech] A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank\n[tech] Ask HN: Best short but information dense books?\n[tech] A fast, formally verified, and trustworthy Wasm compiler\n[tech] Beating Neural Nets with Code",
+      "name": "Robot Ops Hub",
+      "problem": "Empresas que utilizam robótica remota para operações precisam de uma plataforma centralizada para gerenciar, monitorar e treinar operadores, otimizando a eficiência e minimizando erros humanos em ambientes complexos.",
+      "monetization": "SaaS B2B com tiers baseados em número de robôs e usuários (e.g., $500/mês para 10 robôs).",
+      "theme": "Industrial Automation",
+      "trends_context": "[tech] Claude Sift Beacon Evidence\n[tech] Performance Prompts\n[tech] Tell HN: Happy New Year\n[tech] JD.com to train 100k engineers to run robots remotely\n[tech] 9,502 programming languages in one self-reproducing loop\n[tech] Chromium, The open-source web browser Google Chrome is built from, is in F-Droid\n[tech] Maybe We're All a Bit Liable?\n[tech] 4chan has now banned real pornography site-wide",
       "created_at": ""
     },
     {
-      "name": "Niche Book Finder",
-      "problem": "Readers looking for highly specific or information-dense books beyond mainstream recommendations find it difficult to discover relevant titles. This app uses advanced filtering and community suggestions to surface niche literary gems.",
-      "monetization": "Affiliate marketing with book retailers (commission on sales), premium subscription for ad-free experience and personalized recommendations ($3.99/month).",
-      "theme": "Consumer Discovery",
-      "trends_context": "[tech] Ask HN: Is requiring Full Disk Access for a coding test normal now?\n[tech] Show HN: Websites that closed for the holidays for security reasons\n[tech] A 26-year-old glibc bug that gives you root without a password\n[tech] Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]\n[tech] A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank\n[tech] Ask HN: Best short but information dense books?\n[tech] A fast, formally verified, and trustworthy Wasm compiler\n[tech] Beating Neural Nets with Code",
-      "created_at": ""
-    },
-    {
-      "name": "Small Business Security Audit",
-      "problem": "Small businesses often lack the budget or expertise for comprehensive cybersecurity assessments, leaving them vulnerable to attacks. This app provides an accessible, automated security audit tool for common business vulnerabilities.",
-      "monetization": "SaaS B2B with tiered pricing based on business size and features, starting at $99/month.",
-      "theme": "Small Business Ops",
-      "trends_context": "[tech] Ask HN: Is requiring Full Disk Access for a coding test normal now?\n[tech] Show HN: Websites that closed for the holidays for security reasons\n[tech] A 26-year-old glibc bug that gives you root without a password\n[tech] Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]\n[tech] A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank\n[tech] Ask HN: Best short but information dense books?\n[tech] A fast, formally verified, and trustworthy Wasm compiler\n[tech] Beating Neural Nets with Code",
-      "created_at": ""
-    },
-    {
-      "name": "Formal Verification Assistant",
-      "problem": "Developers working with formal verification tools can find the learning curve steep and the process cumbersome. This AI-powered assistant streamlines the creation and management of formally verified code, offering intelligent suggestions and error detection.",
-      "monetization": "SaaS B2B for developers and teams, $49/user/month with volume discounts.",
+      "name": "Code Loop Analyzer",
+      "problem": "Desenvolvedores que trabalham com um grande número de linguagens de programação e estruturas de código auto-reprodutivas necessitam de uma ferramenta para visualizar, analisar e depurar loops complexos, garantindo a integridade e o comportamento esperado.",
+      "monetization": "Freemium com funcionalidades avançadas de análise e colaboração em planos pagos (e.g., $15/mês para Pro).",
       "theme": "AI Dev Tools",
-      "trends_context": "[tech] Ask HN: Is requiring Full Disk Access for a coding test normal now?\n[tech] Show HN: Websites that closed for the holidays for security reasons\n[tech] A 26-year-old glibc bug that gives you root without a password\n[tech] Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]\n[tech] A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank\n[tech] Ask HN: Best short but information dense books?\n[tech] A fast, formally verified, and trustworthy Wasm compiler\n[tech] Beating Neural Nets with Code",
+      "trends_context": "[tech] Claude Sift Beacon Evidence\n[tech] Performance Prompts\n[tech] Tell HN: Happy New Year\n[tech] JD.com to train 100k engineers to run robots remotely\n[tech] 9,502 programming languages in one self-reproducing loop\n[tech] Chromium, The open-source web browser Google Chrome is built from, is in F-Droid\n[tech] Maybe We're All a Bit Liable?\n[tech] 4chan has now banned real pornography site-wide",
       "created_at": ""
     },
     {
-      "name": "Holiday Closure Planner",
-      "problem": "Businesses, especially smaller ones, often overlook the logistical and communication aspects of planned closures (holidays, maintenance). This app helps manage notification schedules, out-of-office responses, and internal task assignments for seamless breaks.",
-      "monetization": "Freemium with paid tiers for advanced scheduling, team access, and custom branding for business announcements ($10/month for basic, $30/month for pro).",
+      "name": "Open Source App Store",
+      "problem": "Usuários de dispositivos Android que preferem software de código aberto e gratuito (como o F-Droid) precisam de uma alternativa mais curada e com melhor usabilidade para descobrir e instalar aplicativos seguros e confiáveis.",
+      "monetization": "Freemium com opções de doação e parcerias para destacados desenvolvedores de código aberto.",
+      "theme": "Consumer Tech",
+      "trends_context": "[tech] Claude Sift Beacon Evidence\n[tech] Performance Prompts\n[tech] Tell HN: Happy New Year\n[tech] JD.com to train 100k engineers to run robots remotely\n[tech] 9,502 programming languages in one self-reproducing loop\n[tech] Chromium, The open-source web browser Google Chrome is built from, is in F-Droid\n[tech] Maybe We're All a Bit Liable?\n[tech] 4chan has now banned real pornography site-wide",
+      "created_at": ""
+    },
+    {
+      "name": "AI Performance Coach",
+      "problem": "Indivíduos e equipes que buscam otimizar seu desempenho em tarefas digitais (como escrita ou codificação) precisam de feedback em tempo real e sugestões personalizadas baseadas em análise de seus prompts e resultados.",
+      "monetization": "Freemium com recursos avançados de análise e personalização em assinatura mensal (e.g., $9.99/mês).",
+      "theme": "Productivity Consumer",
+      "trends_context": "[tech] Claude Sift Beacon Evidence\n[tech] Performance Prompts\n[tech] Tell HN: Happy New Year\n[tech] JD.com to train 100k engineers to run robots remotely\n[tech] 9,502 programming languages in one self-reproducing loop\n[tech] Chromium, The open-source web browser Google Chrome is built from, is in F-Droid\n[tech] Maybe We're All a Bit Liable?\n[tech] 4chan has now banned real pornography site-wide",
+      "created_at": ""
+    },
+    {
+      "name": "Privacy Compliance Manager",
+      "problem": "Pequenas empresas que lidam com dados de clientes e precisam cumprir regulamentações de privacidade (como GDPR ou LGPD) necessitam de uma ferramenta simplificada para gerenciar consentimentos, políticas e auditorias de dados.",
+      "monetization": "SaaS B2B com preços escalonados com base no número de funcionários e volume de dados (e.g., $29/mês para microempresas).",
       "theme": "Small Business Ops",
-      "trends_context": "[tech] Ask HN: Is requiring Full Disk Access for a coding test normal now?\n[tech] Show HN: Websites that closed for the holidays for security reasons\n[tech] A 26-year-old glibc bug that gives you root without a password\n[tech] Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]\n[tech] A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank\n[tech] Ask HN: Best short but information dense books?\n[tech] A fast, formally verified, and trustworthy Wasm compiler\n[tech] Beating Neural Nets with Code",
+      "trends_context": "[tech] Claude Sift Beacon Evidence\n[tech] Performance Prompts\n[tech] Tell HN: Happy New Year\n[tech] JD.com to train 100k engineers to run robots remotely\n[tech] 9,502 programming languages in one self-reproducing loop\n[tech] Chromium, The open-source web browser Google Chrome is built from, is in F-Droid\n[tech] Maybe We're All a Bit Liable?\n[tech] 4chan has now banned real pornography site-wide",
       "created_at": ""
     }
   ]
