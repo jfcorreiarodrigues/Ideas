@@ -1,55 +1,63 @@
 {
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T14:58:27+00:00",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T15:28:16+00:00",
   "trends": [
-    "[tech] Claude Sift Beacon Evidence",
-    "[tech] Performance Prompts",
-    "[tech] Tell HN: Happy New Year",
-    "[tech] JD.com to train 100k engineers to run robots remotely",
-    "[tech] 9,502 programming languages in one self-reproducing loop",
-    "[tech] Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
-    "[tech] Maybe We're All a Bit Liable?",
-    "[tech] 4chan has now banned real pornography site-wide"
+    "[tech] localhost has automatic subdomains",
+    "[tech] Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+    "[tech] The Last Shelf – A Project to Decentralize Anna's Archive",
+    "[tech] Tell HN: You can't ever change your Anthropic email",
+    "[tech] Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+    "[tech] A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+    "[tech] How not to release historic source code (2024)",
+    "[tech] River-1-Base: 2.66T-parameter open-weight model"
   ],
   "ideas": [
     {
-      "name": "Robot Ops Hub",
-      "problem": "Empresas que utilizam robótica remota para operações precisam de uma plataforma centralizada para gerenciar, monitorar e treinar operadores, otimizando a eficiência e minimizando erros humanos em ambientes complexos.",
-      "monetization": "SaaS B2B com tiers baseados em número de robôs e usuários (e.g., $500/mês para 10 robôs).",
-      "theme": "Industrial Automation",
-      "trends_context": "[tech] Claude Sift Beacon Evidence\n[tech] Performance Prompts\n[tech] Tell HN: Happy New Year\n[tech] JD.com to train 100k engineers to run robots remotely\n[tech] 9,502 programming languages in one self-reproducing loop\n[tech] Chromium, The open-source web browser Google Chrome is built from, is in F-Droid\n[tech] Maybe We're All a Bit Liable?\n[tech] 4chan has now banned real pornography site-wide",
+      "name": "Decentralized Archive Manager",
+      "problem": "Users struggle with the long-term accessibility and control of digital content, fearing censorship or loss. This app provides a user-friendly interface to manage decentralized archives like Anna's Archive.",
+      "monetization": "Freemium with premium features for enhanced storage, advanced search, and collaborative archiving. Subscription tiers at $5/month and $15/month.",
+      "theme": "Digital Preservation",
+      "trends_context": "[tech] localhost has automatic subdomains\n[tech] Codex Desktop sends raw Git diffs to analytics with analytics disabled\n[tech] The Last Shelf – A Project to Decentralize Anna's Archive\n[tech] Tell HN: You can't ever change your Anthropic email\n[tech] Dow dumped record amount of likely cancer-causing toxin into Mississippi River\n[tech] A toy phone sold on Amazon had a hidden program in it to check in and send texts\n[tech] How not to release historic source code (2024)\n[tech] River-1-Base: 2.66T-parameter open-weight model",
       "created_at": ""
     },
     {
-      "name": "Code Loop Analyzer",
-      "problem": "Desenvolvedores que trabalham com um grande número de linguagens de programação e estruturas de código auto-reprodutivas necessitam de uma ferramenta para visualizar, analisar e depurar loops complexos, garantindo a integridade e o comportamento esperado.",
-      "monetization": "Freemium com funcionalidades avançadas de análise e colaboração em planos pagos (e.g., $15/mês para Pro).",
-      "theme": "AI Dev Tools",
-      "trends_context": "[tech] Claude Sift Beacon Evidence\n[tech] Performance Prompts\n[tech] Tell HN: Happy New Year\n[tech] JD.com to train 100k engineers to run robots remotely\n[tech] 9,502 programming languages in one self-reproducing loop\n[tech] Chromium, The open-source web browser Google Chrome is built from, is in F-Droid\n[tech] Maybe We're All a Bit Liable?\n[tech] 4chan has now banned real pornography site-wide",
+      "name": "Smart Device Auditor",
+      "problem": "Consumers are unaware of the data being collected by their smart devices, especially potentially harmful hidden programs. This app scans connected devices for suspicious activity and data exfiltration.",
+      "monetization": "One-time purchase of $9.99 for basic scanning. Subscription for advanced threat detection and continuous monitoring at $3.99/month.",
+      "theme": "Consumer Privacy",
+      "trends_context": "[tech] localhost has automatic subdomains\n[tech] Codex Desktop sends raw Git diffs to analytics with analytics disabled\n[tech] The Last Shelf – A Project to Decentralize Anna's Archive\n[tech] Tell HN: You can't ever change your Anthropic email\n[tech] Dow dumped record amount of likely cancer-causing toxin into Mississippi River\n[tech] A toy phone sold on Amazon had a hidden program in it to check in and send texts\n[tech] How not to release historic source code (2024)\n[tech] River-1-Base: 2.66T-parameter open-weight model",
       "created_at": ""
     },
     {
-      "name": "Open Source App Store",
-      "problem": "Usuários de dispositivos Android que preferem software de código aberto e gratuito (como o F-Droid) precisam de uma alternativa mais curada e com melhor usabilidade para descobrir e instalar aplicativos seguros e confiáveis.",
-      "monetization": "Freemium com opções de doação e parcerias para destacados desenvolvedores de código aberto.",
-      "theme": "Consumer Tech",
-      "trends_context": "[tech] Claude Sift Beacon Evidence\n[tech] Performance Prompts\n[tech] Tell HN: Happy New Year\n[tech] JD.com to train 100k engineers to run robots remotely\n[tech] 9,502 programming languages in one self-reproducing loop\n[tech] Chromium, The open-source web browser Google Chrome is built from, is in F-Droid\n[tech] Maybe We're All a Bit Liable?\n[tech] 4chan has now banned real pornography site-wide",
+      "name": "Git Diff Insights",
+      "problem": "Developers need to understand what data is being sent for analytics, especially concerning sensitive Git diffs, even when analytics are supposedly disabled. This tool visualizes and alerts on outgoing Git diff data.",
+      "monetization": "SaaS for developers and teams. Free tier for individual use. Paid tiers for team collaboration and advanced reporting starting at $10/month per developer.",
+      "theme": "Developer Analytics",
+      "trends_context": "[tech] localhost has automatic subdomains\n[tech] Codex Desktop sends raw Git diffs to analytics with analytics disabled\n[tech] The Last Shelf – A Project to Decentralize Anna's Archive\n[tech] Tell HN: You can't ever change your Anthropic email\n[tech] Dow dumped record amount of likely cancer-causing toxin into Mississippi River\n[tech] A toy phone sold on Amazon had a hidden program in it to check in and send texts\n[tech] How not to release historic source code (2024)\n[tech] River-1-Base: 2.66T-parameter open-weight model",
       "created_at": ""
     },
     {
-      "name": "AI Performance Coach",
-      "problem": "Indivíduos e equipes que buscam otimizar seu desempenho em tarefas digitais (como escrita ou codificação) precisam de feedback em tempo real e sugestões personalizadas baseadas em análise de seus prompts e resultados.",
-      "monetization": "Freemium com recursos avançados de análise e personalização em assinatura mensal (e.g., $9.99/mês).",
-      "theme": "Productivity Consumer",
-      "trends_context": "[tech] Claude Sift Beacon Evidence\n[tech] Performance Prompts\n[tech] Tell HN: Happy New Year\n[tech] JD.com to train 100k engineers to run robots remotely\n[tech] 9,502 programming languages in one self-reproducing loop\n[tech] Chromium, The open-source web browser Google Chrome is built from, is in F-Droid\n[tech] Maybe We're All a Bit Liable?\n[tech] 4chan has now banned real pornography site-wide",
+      "name": "Toxic Release Tracker",
+      "problem": "Individuals and communities lack easy access to information about industrial pollution impacting their local environments, such as toxic releases into rivers. This app aggregates and presents this data clearly.",
+      "monetization": "Freemium model. Basic access to local data is free. Premium subscription ($2.99/month) for personalized alerts, historical data analysis, and detailed reports on specific industrial sites.",
+      "theme": "Environmental Awareness",
+      "trends_context": "[tech] localhost has automatic subdomains\n[tech] Codex Desktop sends raw Git diffs to analytics with analytics disabled\n[tech] The Last Shelf – A Project to Decentralize Anna's Archive\n[tech] Tell HN: You can't ever change your Anthropic email\n[tech] Dow dumped record amount of likely cancer-causing toxin into Mississippi River\n[tech] A toy phone sold on Amazon had a hidden program in it to check in and send texts\n[tech] How not to release historic source code (2024)\n[tech] River-1-Base: 2.66T-parameter open-weight model",
       "created_at": ""
     },
     {
-      "name": "Privacy Compliance Manager",
-      "problem": "Pequenas empresas que lidam com dados de clientes e precisam cumprir regulamentações de privacidade (como GDPR ou LGPD) necessitam de uma ferramenta simplificada para gerenciar consentimentos, políticas e auditorias de dados.",
-      "monetization": "SaaS B2B com preços escalonados com base no número de funcionários e volume de dados (e.g., $29/mês para microempresas).",
-      "theme": "Small Business Ops",
-      "trends_context": "[tech] Claude Sift Beacon Evidence\n[tech] Performance Prompts\n[tech] Tell HN: Happy New Year\n[tech] JD.com to train 100k engineers to run robots remotely\n[tech] 9,502 programming languages in one self-reproducing loop\n[tech] Chromium, The open-source web browser Google Chrome is built from, is in F-Droid\n[tech] Maybe We're All a Bit Liable?\n[tech] 4chan has now banned real pornography site-wide",
+      "name": "Open Source Model Explorer",
+      "problem": "Researchers and developers find it challenging to discover, evaluate, and utilize the vast array of open-weight AI models available. This platform acts as a curated marketplace and research hub for models like River-1-Base.",
+      "monetization": "Marketplace commission on model usage/licensing. Subscription tiers for advanced search filters, model benchmarking tools, and private model hosting for enterprises ($50+/month).",
+      "theme": "AI Research",
+      "trends_context": "[tech] localhost has automatic subdomains\n[tech] Codex Desktop sends raw Git diffs to analytics with analytics disabled\n[tech] The Last Shelf – A Project to Decentralize Anna's Archive\n[tech] Tell HN: You can't ever change your Anthropic email\n[tech] Dow dumped record amount of likely cancer-causing toxin into Mississippi River\n[tech] A toy phone sold on Amazon had a hidden program in it to check in and send texts\n[tech] How not to release historic source code (2024)\n[tech] River-1-Base: 2.66T-parameter open-weight model",
+      "created_at": ""
+    },
+    {
+      "name": "Anthropic Account Manager",
+      "problem": "Users are frustrated by the inability to change critical account information like email addresses with certain tech services, leading to account lockouts or ownership issues. This app helps manage and document account details and provides guidance on service policies.",
+      "monetization": "One-time purchase of $7.99 for basic account tracking. Premium subscription ($1.99/month) for automated policy checks, secure credential storage, and proactive account recovery assistance.",
+      "theme": "User Account Control",
+      "trends_context": "[tech] localhost has automatic subdomains\n[tech] Codex Desktop sends raw Git diffs to analytics with analytics disabled\n[tech] The Last Shelf – A Project to Decentralize Anna's Archive\n[tech] Tell HN: You can't ever change your Anthropic email\n[tech] Dow dumped record amount of likely cancer-causing toxin into Mississippi River\n[tech] A toy phone sold on Amazon had a hidden program in it to check in and send texts\n[tech] How not to release historic source code (2024)\n[tech] River-1-Base: 2.66T-parameter open-weight model",
       "created_at": ""
     }
   ]
