@@ -1,63 +1,63 @@
 {
-  "date": "2027-01-01",
-  "generated_at": "2027-01-01T15:28:16+00:00",
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T14:09:49+00:00",
   "trends": [
-    "[tech] localhost has automatic subdomains",
-    "[tech] Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-    "[tech] The Last Shelf – A Project to Decentralize Anna's Archive",
-    "[tech] Tell HN: You can't ever change your Anthropic email",
-    "[tech] Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
-    "[tech] A toy phone sold on Amazon had a hidden program in it to check in and send texts",
-    "[tech] How not to release historic source code (2024)",
-    "[tech] River-1-Base: 2.66T-parameter open-weight model"
+    "[tech] CoMaps release 2026.12.27 – Indoor maps",
+    "[tech] 3D cutaway of the USS Enterprise (NCC-1701-D)",
+    "[tech] Stewart Brand has died",
+    "[tech] Blood language: More sweat and tears than proper benchmarking",
+    "[tech] Semaglutide linked to 5 kg weight loss but no increase in daily steps",
+    "[tech] Maple Mono 8: open-source rounded monospace font with variable weight",
+    "[tech] Ask HN: What tools are you using to avoid AI lock in?",
+    "[tech] Teaching Novice Computing and Programming in the Agentic AI Era"
   ],
   "ideas": [
     {
-      "name": "Decentralized Archive Manager",
-      "problem": "Users struggle with the long-term accessibility and control of digital content, fearing censorship or loss. This app provides a user-friendly interface to manage decentralized archives like Anna's Archive.",
-      "monetization": "Freemium with premium features for enhanced storage, advanced search, and collaborative archiving. Subscription tiers at $5/month and $15/month.",
-      "theme": "Digital Preservation",
-      "trends_context": "[tech] localhost has automatic subdomains\n[tech] Codex Desktop sends raw Git diffs to analytics with analytics disabled\n[tech] The Last Shelf – A Project to Decentralize Anna's Archive\n[tech] Tell HN: You can't ever change your Anthropic email\n[tech] Dow dumped record amount of likely cancer-causing toxin into Mississippi River\n[tech] A toy phone sold on Amazon had a hidden program in it to check in and send texts\n[tech] How not to release historic source code (2024)\n[tech] River-1-Base: 2.66T-parameter open-weight model",
+      "name": "Indoor Navigation Assistant",
+      "problem": "Utilizadores que se perdem em grandes espaços internos, como centros comerciais ou aeroportos, precisam de uma forma intuitiva de encontrar o seu destino. Esta app ofereceria navegação passo-a-passo em tempo real dentro destes locais.",
+      "monetization": "Freemium com compras in-app para mapas premium de locais específicos ou acesso offline. Parcerias com estabelecimentos para mapeamento e ofertas.",
+      "theme": "Consumer Utility",
+      "trends_context": "[tech] CoMaps release 2026.12.27 – Indoor maps\n[tech] 3D cutaway of the USS Enterprise (NCC-1701-D)\n[tech] Stewart Brand has died\n[tech] Blood language: More sweat and tears than proper benchmarking\n[tech] Semaglutide linked to 5 kg weight loss but no increase in daily steps\n[tech] Maple Mono 8: open-source rounded monospace font with variable weight\n[tech] Ask HN: What tools are you using to avoid AI lock in?\n[tech] Teaching Novice Computing and Programming in the Agentic AI Era",
       "created_at": ""
     },
     {
-      "name": "Smart Device Auditor",
-      "problem": "Consumers are unaware of the data being collected by their smart devices, especially potentially harmful hidden programs. This app scans connected devices for suspicious activity and data exfiltration.",
-      "monetization": "One-time purchase of $9.99 for basic scanning. Subscription for advanced threat detection and continuous monitoring at $3.99/month.",
-      "theme": "Consumer Privacy",
-      "trends_context": "[tech] localhost has automatic subdomains\n[tech] Codex Desktop sends raw Git diffs to analytics with analytics disabled\n[tech] The Last Shelf – A Project to Decentralize Anna's Archive\n[tech] Tell HN: You can't ever change your Anthropic email\n[tech] Dow dumped record amount of likely cancer-causing toxin into Mississippi River\n[tech] A toy phone sold on Amazon had a hidden program in it to check in and send texts\n[tech] How not to release historic source code (2024)\n[tech] River-1-Base: 2.66T-parameter open-weight model",
+      "name": "AI Proofreading Plus",
+      "problem": "Desenvolvedores e criadores de conteúdo que utilizam IA para gerar texto ou código precisam de uma ferramenta para verificar a exatidão, o estilo e a originalidade do conteúdo gerado, evitando problemas de 'blood language' e 'lock-in'.",
+      "monetization": "SaaS B2B com planos escalonados baseados no volume de processamento e funcionalidades avançadas, desde 19.99 USD/mês.",
+      "theme": "AI Dev Tools",
+      "trends_context": "[tech] CoMaps release 2026.12.27 – Indoor maps\n[tech] 3D cutaway of the USS Enterprise (NCC-1701-D)\n[tech] Stewart Brand has died\n[tech] Blood language: More sweat and tears than proper benchmarking\n[tech] Semaglutide linked to 5 kg weight loss but no increase in daily steps\n[tech] Maple Mono 8: open-source rounded monospace font with variable weight\n[tech] Ask HN: What tools are you using to avoid AI lock in?\n[tech] Teaching Novice Computing and Programming in the Agentic AI Era",
       "created_at": ""
     },
     {
-      "name": "Git Diff Insights",
-      "problem": "Developers need to understand what data is being sent for analytics, especially concerning sensitive Git diffs, even when analytics are supposedly disabled. This tool visualizes and alerts on outgoing Git diff data.",
-      "monetization": "SaaS for developers and teams. Free tier for individual use. Paid tiers for team collaboration and advanced reporting starting at $10/month per developer.",
-      "theme": "Developer Analytics",
-      "trends_context": "[tech] localhost has automatic subdomains\n[tech] Codex Desktop sends raw Git diffs to analytics with analytics disabled\n[tech] The Last Shelf – A Project to Decentralize Anna's Archive\n[tech] Tell HN: You can't ever change your Anthropic email\n[tech] Dow dumped record amount of likely cancer-causing toxin into Mississippi River\n[tech] A toy phone sold on Amazon had a hidden program in it to check in and send texts\n[tech] How not to release historic source code (2024)\n[tech] River-1-Base: 2.66T-parameter open-weight model",
+      "name": "Vintage Font Catalog",
+      "problem": "Designers gráficos e criativos que procuram fontes únicas e estilizadas, como as inspiradas em designs antigos ou com características específicas (ex: 'Maple Mono 8'), sentem dificuldade em encontrar um repositório organizado e com pré-visualização avançada.",
+      "monetization": "Marketplace com comissão de 15% sobre as vendas de fontes premium. Possibilidade de assinatura para acesso ilimitado a uma coleção curada.",
+      "theme": "Creator Economy",
+      "trends_context": "[tech] CoMaps release 2026.12.27 – Indoor maps\n[tech] 3D cutaway of the USS Enterprise (NCC-1701-D)\n[tech] Stewart Brand has died\n[tech] Blood language: More sweat and tears than proper benchmarking\n[tech] Semaglutide linked to 5 kg weight loss but no increase in daily steps\n[tech] Maple Mono 8: open-source rounded monospace font with variable weight\n[tech] Ask HN: What tools are you using to avoid AI lock in?\n[tech] Teaching Novice Computing and Programming in the Agentic AI Era",
       "created_at": ""
     },
     {
-      "name": "Toxic Release Tracker",
-      "problem": "Individuals and communities lack easy access to information about industrial pollution impacting their local environments, such as toxic releases into rivers. This app aggregates and presents this data clearly.",
-      "monetization": "Freemium model. Basic access to local data is free. Premium subscription ($2.99/month) for personalized alerts, historical data analysis, and detailed reports on specific industrial sites.",
-      "theme": "Environmental Awareness",
-      "trends_context": "[tech] localhost has automatic subdomains\n[tech] Codex Desktop sends raw Git diffs to analytics with analytics disabled\n[tech] The Last Shelf – A Project to Decentralize Anna's Archive\n[tech] Tell HN: You can't ever change your Anthropic email\n[tech] Dow dumped record amount of likely cancer-causing toxin into Mississippi River\n[tech] A toy phone sold on Amazon had a hidden program in it to check in and send texts\n[tech] How not to release historic source code (2024)\n[tech] River-1-Base: 2.66T-parameter open-weight model",
+      "name": "Personal Health Tracker Pro",
+      "problem": "Indivíduos que monitorizam o seu bem-estar físico, como perda de peso ou níveis de atividade ('Semaglutide linked to 5 kg weight loss but no increase in daily steps'), necessitam de uma ferramenta que integre dados de várias fontes e ofereça insights acionáveis e personalizados, sem ser excessivamente técnico.",
+      "monetization": "Freemium com desbloqueio de funcionalidades de análise avançada e relatórios personalizados por 7.99 USD/mês. Integração com wearables.",
+      "theme": "Health Tracking",
+      "trends_context": "[tech] CoMaps release 2026.12.27 – Indoor maps\n[tech] 3D cutaway of the USS Enterprise (NCC-1701-D)\n[tech] Stewart Brand has died\n[tech] Blood language: More sweat and tears than proper benchmarking\n[tech] Semaglutide linked to 5 kg weight loss but no increase in daily steps\n[tech] Maple Mono 8: open-source rounded monospace font with variable weight\n[tech] Ask HN: What tools are you using to avoid AI lock in?\n[tech] Teaching Novice Computing and Programming in the Agentic AI Era",
       "created_at": ""
     },
     {
-      "name": "Open Source Model Explorer",
-      "problem": "Researchers and developers find it challenging to discover, evaluate, and utilize the vast array of open-weight AI models available. This platform acts as a curated marketplace and research hub for models like River-1-Base.",
-      "monetization": "Marketplace commission on model usage/licensing. Subscription tiers for advanced search filters, model benchmarking tools, and private model hosting for enterprises ($50+/month).",
-      "theme": "AI Research",
-      "trends_context": "[tech] localhost has automatic subdomains\n[tech] Codex Desktop sends raw Git diffs to analytics with analytics disabled\n[tech] The Last Shelf – A Project to Decentralize Anna's Archive\n[tech] Tell HN: You can't ever change your Anthropic email\n[tech] Dow dumped record amount of likely cancer-causing toxin into Mississippi River\n[tech] A toy phone sold on Amazon had a hidden program in it to check in and send texts\n[tech] How not to release historic source code (2024)\n[tech] River-1-Base: 2.66T-parameter open-weight model",
+      "name": "Project History Explorer",
+      "problem": "Pequenas empresas e equipas de projeto que gerem múltiplos artefactos (código, documentos, design) precisam de uma forma visual e intuitiva de explorar o histórico de alterações e a evolução dos seus projetos, facilitando a colaboração e a resolução de problemas.",
+      "monetization": "SaaS B2B com planos para equipas a partir de 25 USD/mês. Funcionalidades adicionais para auditoria e controlo de versões.",
+      "theme": "Small Business Ops",
+      "trends_context": "[tech] CoMaps release 2026.12.27 – Indoor maps\n[tech] 3D cutaway of the USS Enterprise (NCC-1701-D)\n[tech] Stewart Brand has died\n[tech] Blood language: More sweat and tears than proper benchmarking\n[tech] Semaglutide linked to 5 kg weight loss but no increase in daily steps\n[tech] Maple Mono 8: open-source rounded monospace font with variable weight\n[tech] Ask HN: What tools are you using to avoid AI lock in?\n[tech] Teaching Novice Computing and Programming in the Agentic AI Era",
       "created_at": ""
     },
     {
-      "name": "Anthropic Account Manager",
-      "problem": "Users are frustrated by the inability to change critical account information like email addresses with certain tech services, leading to account lockouts or ownership issues. This app helps manage and document account details and provides guidance on service policies.",
-      "monetization": "One-time purchase of $7.99 for basic account tracking. Premium subscription ($1.99/month) for automated policy checks, secure credential storage, and proactive account recovery assistance.",
-      "theme": "User Account Control",
-      "trends_context": "[tech] localhost has automatic subdomains\n[tech] Codex Desktop sends raw Git diffs to analytics with analytics disabled\n[tech] The Last Shelf – A Project to Decentralize Anna's Archive\n[tech] Tell HN: You can't ever change your Anthropic email\n[tech] Dow dumped record amount of likely cancer-causing toxin into Mississippi River\n[tech] A toy phone sold on Amazon had a hidden program in it to check in and send texts\n[tech] How not to release historic source code (2024)\n[tech] River-1-Base: 2.66T-parameter open-weight model",
+      "name": "AI Ethics Advisor",
+      "problem": "Consumidores e utilizadores de tecnologia que se preocupam com o impacto ético das suas interações digitais ('Teaching Novice Computing and Programming in the Agentic AI Era') precisam de um guia acessível para entender as implicações, tomar decisões informadas e aprender sobre práticas responsáveis.",
+      "monetization": "Assinatura freemium com acesso a conteúdos básicos. Conteúdos premium, webinars e consultoria personalizada por 9.99 USD/mês.",
+      "theme": "Consumer Guidance",
+      "trends_context": "[tech] CoMaps release 2026.12.27 – Indoor maps\n[tech] 3D cutaway of the USS Enterprise (NCC-1701-D)\n[tech] Stewart Brand has died\n[tech] Blood language: More sweat and tears than proper benchmarking\n[tech] Semaglutide linked to 5 kg weight loss but no increase in daily steps\n[tech] Maple Mono 8: open-source rounded monospace font with variable weight\n[tech] Ask HN: What tools are you using to avoid AI lock in?\n[tech] Teaching Novice Computing and Programming in the Agentic AI Era",
       "created_at": ""
     }
   ]

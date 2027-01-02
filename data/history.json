@@ -17428,5 +17428,69 @@
         "created_at": ""
       }
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "generated_at": "2027-01-02T14:09:49+00:00",
+    "trends": [
+      "[tech] CoMaps release 2026.12.27 – Indoor maps",
+      "[tech] 3D cutaway of the USS Enterprise (NCC-1701-D)",
+      "[tech] Stewart Brand has died",
+      "[tech] Blood language: More sweat and tears than proper benchmarking",
+      "[tech] Semaglutide linked to 5 kg weight loss but no increase in daily steps",
+      "[tech] Maple Mono 8: open-source rounded monospace font with variable weight",
+      "[tech] Ask HN: What tools are you using to avoid AI lock in?",
+      "[tech] Teaching Novice Computing and Programming in the Agentic AI Era"
+    ],
+    "ideas": [
+      {
+        "name": "Indoor Navigation Assistant",
+        "problem": "Utilizadores que se perdem em grandes espaços internos, como centros comerciais ou aeroportos, precisam de uma forma intuitiva de encontrar o seu destino. Esta app ofereceria navegação passo-a-passo em tempo real dentro destes locais.",
+        "monetization": "Freemium com compras in-app para mapas premium de locais específicos ou acesso offline. Parcerias com estabelecimentos para mapeamento e ofertas.",
+        "theme": "Consumer Utility",
+        "trends_context": "[tech] CoMaps release 2026.12.27 – Indoor maps\n[tech] 3D cutaway of the USS Enterprise (NCC-1701-D)\n[tech] Stewart Brand has died\n[tech] Blood language: More sweat and tears than proper benchmarking\n[tech] Semaglutide linked to 5 kg weight loss but no increase in daily steps\n[tech] Maple Mono 8: open-source rounded monospace font with variable weight\n[tech] Ask HN: What tools are you using to avoid AI lock in?\n[tech] Teaching Novice Computing and Programming in the Agentic AI Era",
+        "created_at": ""
+      },
+      {
+        "name": "AI Proofreading Plus",
+        "problem": "Desenvolvedores e criadores de conteúdo que utilizam IA para gerar texto ou código precisam de uma ferramenta para verificar a exatidão, o estilo e a originalidade do conteúdo gerado, evitando problemas de 'blood language' e 'lock-in'.",
+        "monetization": "SaaS B2B com planos escalonados baseados no volume de processamento e funcionalidades avançadas, desde 19.99 USD/mês.",
+        "theme": "AI Dev Tools",
+        "trends_context": "[tech] CoMaps release 2026.12.27 – Indoor maps\n[tech] 3D cutaway of the USS Enterprise (NCC-1701-D)\n[tech] Stewart Brand has died\n[tech] Blood language: More sweat and tears than proper benchmarking\n[tech] Semaglutide linked to 5 kg weight loss but no increase in daily steps\n[tech] Maple Mono 8: open-source rounded monospace font with variable weight\n[tech] Ask HN: What tools are you using to avoid AI lock in?\n[tech] Teaching Novice Computing and Programming in the Agentic AI Era",
+        "created_at": ""
+      },
+      {
+        "name": "Vintage Font Catalog",
+        "problem": "Designers gráficos e criativos que procuram fontes únicas e estilizadas, como as inspiradas em designs antigos ou com características específicas (ex: 'Maple Mono 8'), sentem dificuldade em encontrar um repositório organizado e com pré-visualização avançada.",
+        "monetization": "Marketplace com comissão de 15% sobre as vendas de fontes premium. Possibilidade de assinatura para acesso ilimitado a uma coleção curada.",
+        "theme": "Creator Economy",
+        "trends_context": "[tech] CoMaps release 2026.12.27 – Indoor maps\n[tech] 3D cutaway of the USS Enterprise (NCC-1701-D)\n[tech] Stewart Brand has died\n[tech] Blood language: More sweat and tears than proper benchmarking\n[tech] Semaglutide linked to 5 kg weight loss but no increase in daily steps\n[tech] Maple Mono 8: open-source rounded monospace font with variable weight\n[tech] Ask HN: What tools are you using to avoid AI lock in?\n[tech] Teaching Novice Computing and Programming in the Agentic AI Era",
+        "created_at": ""
+      },
+      {
+        "name": "Personal Health Tracker Pro",
+        "problem": "Indivíduos que monitorizam o seu bem-estar físico, como perda de peso ou níveis de atividade ('Semaglutide linked to 5 kg weight loss but no increase in daily steps'), necessitam de uma ferramenta que integre dados de várias fontes e ofereça insights acionáveis e personalizados, sem ser excessivamente técnico.",
+        "monetization": "Freemium com desbloqueio de funcionalidades de análise avançada e relatórios personalizados por 7.99 USD/mês. Integração com wearables.",
+        "theme": "Health Tracking",
+        "trends_context": "[tech] CoMaps release 2026.12.27 – Indoor maps\n[tech] 3D cutaway of the USS Enterprise (NCC-1701-D)\n[tech] Stewart Brand has died\n[tech] Blood language: More sweat and tears than proper benchmarking\n[tech] Semaglutide linked to 5 kg weight loss but no increase in daily steps\n[tech] Maple Mono 8: open-source rounded monospace font with variable weight\n[tech] Ask HN: What tools are you using to avoid AI lock in?\n[tech] Teaching Novice Computing and Programming in the Agentic AI Era",
+        "created_at": ""
+      },
+      {
+        "name": "Project History Explorer",
+        "problem": "Pequenas empresas e equipas de projeto que gerem múltiplos artefactos (código, documentos, design) precisam de uma forma visual e intuitiva de explorar o histórico de alterações e a evolução dos seus projetos, facilitando a colaboração e a resolução de problemas.",
+        "monetization": "SaaS B2B com planos para equipas a partir de 25 USD/mês. Funcionalidades adicionais para auditoria e controlo de versões.",
+        "theme": "Small Business Ops",
+        "trends_context": "[tech] CoMaps release 2026.12.27 – Indoor maps\n[tech] 3D cutaway of the USS Enterprise (NCC-1701-D)\n[tech] Stewart Brand has died\n[tech] Blood language: More sweat and tears than proper benchmarking\n[tech] Semaglutide linked to 5 kg weight loss but no increase in daily steps\n[tech] Maple Mono 8: open-source rounded monospace font with variable weight\n[tech] Ask HN: What tools are you using to avoid AI lock in?\n[tech] Teaching Novice Computing and Programming in the Agentic AI Era",
+        "created_at": ""
+      },
+      {
+        "name": "AI Ethics Advisor",
+        "problem": "Consumidores e utilizadores de tecnologia que se preocupam com o impacto ético das suas interações digitais ('Teaching Novice Computing and Programming in the Agentic AI Era') precisam de um guia acessível para entender as implicações, tomar decisões informadas e aprender sobre práticas responsáveis.",
+        "monetization": "Assinatura freemium com acesso a conteúdos básicos. Conteúdos premium, webinars e consultoria personalizada por 9.99 USD/mês.",
+        "theme": "Consumer Guidance",
+        "trends_context": "[tech] CoMaps release 2026.12.27 – Indoor maps\n[tech] 3D cutaway of the USS Enterprise (NCC-1701-D)\n[tech] Stewart Brand has died\n[tech] Blood language: More sweat and tears than proper benchmarking\n[tech] Semaglutide linked to 5 kg weight loss but no increase in daily steps\n[tech] Maple Mono 8: open-source rounded monospace font with variable weight\n[tech] Ask HN: What tools are you using to avoid AI lock in?\n[tech] Teaching Novice Computing and Programming in the Agentic AI Era",
+        "created_at": ""
+      }
+    ]
   }
 ]
